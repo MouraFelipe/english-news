@@ -1,6 +1,32 @@
 {
   "editions": [
     {
+      "date": "2026-12-27",
+      "articles": [
+        {
+          "id": "how-ai-is-changing-holiday-shopping",
+          "category": "Economy",
+          "title": "How AI changes holiday shopping",
+          "source": "Futurity",
+          "url": "https://www.futurity.org/how-ai-is-changing-holiday-shopping-3356852"
+        },
+        {
+          "id": "ecuador-led-latin-america-on-food-labels-now-it-s-time-for",
+          "category": "Health",
+          "title": "Experts talk about food labels at a meeting",
+          "source": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step"
+        },
+        {
+          "id": "nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+          "category": "Science",
+          "title": "NASA is making drones for the Moon",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "articles": [
         {

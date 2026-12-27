@@ -1,0 +1,1120 @@
+{
+  "date": "2026-12-27",
+  "articles": [
+    {
+      "id": "how-ai-is-changing-holiday-shopping",
+      "category": "Economy",
+      "source": {
+        "name": "Futurity",
+        "title": "How AI is changing holiday shopping",
+        "url": "https://www.futurity.org/how-ai-is-changing-holiday-shopping-3356852",
+        "author": "Georgia Tech",
+        "published": "2026-12-22",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "AI changes holiday shopping",
+          "title_pt": "A IA está mudando as compras de fim de ano",
+          "paragraphs": [
+            [
+              {
+                "en": "Holiday sales might reach $1 trillion.",
+                "pt": "As vendas de fim de ano podem atingir US$ 1 trilhão."
+              },
+              {
+                "en": "Cyber Week spending was $48.6 billion.",
+                "pt": "Os gastos na Cyber Week foram de US$ 48,6 bilhões."
+              },
+              {
+                "en": "Inflation caused about half of the growth.",
+                "pt": "A inflação causou cerca de metade do crescimento."
+              },
+              {
+                "en": "People bought basic things on Cyber Monday.",
+                "pt": "As pessoas compraram itens básicos na Cyber Monday."
+              }
+            ],
+            [
+              {
+                "en": "Shoppers use AI to find gifts.",
+                "pt": "Consumidores usam IA para encontrar presentes."
+              },
+              {
+                "en": "One in five shoppers used AI to start shopping.",
+                "pt": "Um em cada cinco compradores usou IA para iniciar as compras."
+              },
+              {
+                "en": "AI helps people save but spend more.",
+                "pt": "A IA ajuda as pessoas a economizar, mas faz com que gastem mais."
+              }
+            ],
+            [
+              {
+                "en": "Retailers change prices often.",
+                "pt": "Os varejistas alteram os preços com frequência."
+              },
+              {
+                "en": "FedEx says retailers want orders by December 18.",
+                "pt": "A FedEx afirma que os varejistas querem os pedidos até 18 de dezembro."
+              },
+              {
+                "en": "A cyberattack can delay deliveries.",
+                "pt": "Um ataque cibernético pode atrasar as entregas."
+              },
+              {
+                "en": "A short outage creates delays.",
+                "pt": "Uma interrupção curta gera atrasos."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "reach",
+              "pt": "atingir",
+              "example": "The car can reach high speeds."
+            },
+            {
+              "word": "spending",
+              "pt": "gastos",
+              "example": "Her monthly spending is low."
+            },
+            {
+              "word": "growth",
+              "pt": "crescimento",
+              "example": "The company has big growth."
+            },
+            {
+              "word": "shoppers",
+              "pt": "consumidores",
+              "example": "The shoppers are in the mall."
+            },
+            {
+              "word": "save",
+              "pt": "economizar",
+              "example": "I want to save money."
+            }
+          ],
+          "questions": [
+            {
+              "question": "How much might holiday sales reach?",
+              "options": [
+                "$1 trillion",
+                "$48.6 billion",
+                "$50 billion"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que as vendas podem atingir 1 trilhão de dólares."
+            },
+            {
+              "question": "What did people buy on Cyber Monday?",
+              "options": [
+                "expensive gifts",
+                "basic things",
+                "new clothes"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto afirma que as pessoas compraram itens básicos."
+            },
+            {
+              "question": "How many shoppers used AI to start shopping?",
+              "options": [
+                "one in ten",
+                "one in four",
+                "one in five"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que um em cada cinco compradores usou IA."
+            }
+          ]
+        },
+        "A2": {
+          "title": "How AI changes holiday shopping",
+          "title_pt": "Como a IA está mudando as compras de fim de ano",
+          "paragraphs": [
+            [
+              {
+                "en": "Holiday sales might reach $1 trillion for the first time.",
+                "pt": "As vendas de fim de ano podem atingir US$ 1 trilhão pela primeira vez."
+              },
+              {
+                "en": "Cyber Week online spending was $48.6 billion.",
+                "pt": "Os gastos online durante a Cyber Week foram de US$ 48,6 bilhões."
+              },
+              {
+                "en": "Chris Gaffney says inflation was responsible for about half of the growth.",
+                "pt": "Chris Gaffney afirma que a inflação foi responsável por cerca de metade do crescimento."
+              },
+              {
+                "en": "Gaffney says people bought more basic things on Cyber Monday.",
+                "pt": "Gaffney diz que as pessoas compraram mais itens básicos na Cyber Monday."
+              }
+            ],
+            [
+              {
+                "en": "Shoppers use AI to find gifts and deals fast.",
+                "pt": "Consumidores usam IA para encontrar presentes e ofertas rapidamente."
+              },
+              {
+                "en": "Salesforce says one in five shoppers used AI.",
+                "pt": "A Salesforce afirma que um em cada cinco compradores usou IA."
+              },
+              {
+                "en": "Pattabhiramaiah says shoppers who used a retailer's AI assistant spent 54% more.",
+                "pt": "Pattabhiramaiah diz que os consumidores que usaram o assistente de IA de um varejista gastaram 54% a mais."
+              },
+              {
+                "en": "Halloran says AI helps people save but spend more.",
+                "pt": "Halloran afirma que a IA ajuda as pessoas a economizar, mas faz com que gastem mais."
+              }
+            ],
+            [
+              {
+                "en": "Halloran says retailers change prices based on the market.",
+                "pt": "Halloran diz que os varejistas alteram os preços com base no mercado."
+              },
+              {
+                "en": "Gaffney says retailers want orders by December 18.",
+                "pt": "Gaffney afirma que os varejistas querem os pedidos até 18 de dezembro."
+              },
+              {
+                "en": "Zonouz says a cyberattack could delay deliveries.",
+                "pt": "Zonouz diz que um ataque cibernético pode atrasar as entregas."
+              },
+              {
+                "en": "Zonouz says a short outage creates many delays.",
+                "pt": "Zonouz afirma que uma interrupção curta gera muitos atrasos."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "reach",
+              "pt": "atingir",
+              "example": "The mountain is high enough to reach the clouds."
+            },
+            {
+              "word": "spending",
+              "pt": "gastos",
+              "example": "Her monthly spending is very low."
+            },
+            {
+              "word": "responsible",
+              "pt": "responsável",
+              "example": "The rain was responsible for the accident."
+            },
+            {
+              "word": "growth",
+              "pt": "crescimento",
+              "example": "The company shows great growth this year."
+            },
+            {
+              "word": "deals",
+              "pt": "ofertas",
+              "example": "I am looking for good deals on shoes."
+            }
+          ],
+          "questions": [
+            {
+              "question": "How much might holiday sales reach?",
+              "options": [
+                "$54 billion",
+                "$1 trillion",
+                "$48.6 billion"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que as vendas podem atingir 1 trilhão de dólares."
+            },
+            {
+              "question": "What was responsible for half of the growth?",
+              "options": [
+                "online spending",
+                "cyberattacks",
+                "inflation"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que a inflação foi responsável por metade do crescimento."
+            },
+            {
+              "question": "How much more did shoppers spend using an AI assistant?",
+              "options": [
+                "48%",
+                "54%",
+                "20%"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que quem usou o assistente gastou 54% a mais."
+            }
+          ]
+        },
+        "B1": {
+          "title": "How AI is changing holiday shopping",
+          "title_pt": "Como a IA está mudando as compras de fim de ano",
+          "paragraphs": [
+            [
+              {
+                "en": "Retail sales during the holiday season might reach $1 trillion for the first time.",
+                "pt": "As vendas no varejo durante a temporada de festas podem atingir US$ 1 trilhão pela primeira vez."
+              },
+              {
+                "en": "Online spending during Cyber Week reached $48.6 billion, which is a 9.9% increase.",
+                "pt": "Os gastos online durante a Cyber Week chegaram a US$ 48,6 bilhões, um aumento de 9,9%."
+              },
+              {
+                "en": "Chris Gaffney says that inflation, which means rising prices, caused half of the growth.",
+                "pt": "Chris Gaffney afirma que a inflação, ou seja, o aumento dos preços, causou metade desse crescimento."
+              },
+              {
+                "en": "Gaffney says people bought more necessities, like clothes and cleaning supplies, on Cyber Monday.",
+                "pt": "Gaffney diz que as pessoas compraram mais itens de necessidade, como roupas e produtos de limpeza, na Cyber Monday."
+              }
+            ],
+            [
+              {
+                "en": "Today, shoppers use artificial intelligence, or AI, to find gifts and deals quickly.",
+                "pt": "Hoje, os consumidores utilizam inteligência artificial, ou IA, para encontrar presentes e ofertas rapidamente."
+              },
+              {
+                "en": "Salesforce says that one in five shoppers used a large language model to shop.",
+                "pt": "A Salesforce afirma que um em cada cinco consumidores usou um modelo de linguagem de grande escala para fazer compras."
+              },
+              {
+                "en": "Adithya Pattabhiramaiah says shoppers using AI assistants spent 54% more per order.",
+                "pt": "Adithya Pattabhiramaiah diz que os consumidores que usam assistentes de IA gastaram 54% a mais por pedido."
+              },
+              {
+                "en": "Tim Halloran says AI helps people save on single items but makes them spend more.",
+                "pt": "Tim Halloran afirma que a IA ajuda as pessoas a economizarem em itens individuais, mas as faz gastar mais."
+              }
+            ],
+            [
+              {
+                "en": "Halloran says retailers use dynamic pricing, which means changing prices based on the market.",
+                "pt": "Halloran diz que os varejistas utilizam preços dinâmicos, o que significa alterar os preços com base no mercado."
+              },
+              {
+                "en": "Chris Gaffney says FedEx research shows retailers want orders by December 18.",
+                "pt": "Chris Gaffney diz que uma pesquisa da FedEx mostra que os varejistas querem que os pedidos cheguem até 18 de dezembro."
+              },
+              {
+                "en": "Saman Zonouz says a cyberattack at a port could delay the delivery of goods.",
+                "pt": "Saman Zonouz afirma que um ataque cibernético em um porto pode atrasar a entrega de mercadorias."
+              },
+              {
+                "en": "Zonouz says a short outage during the busy season creates many backlogs.",
+                "pt": "Zonouz diz que uma interrupção curta durante a alta temporada gera muitos atrasos nos pedidos."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "retail",
+              "pt": "varejo",
+              "example": "Retail stores are very busy on Saturdays."
+            },
+            {
+              "word": "necessities",
+              "pt": "itens de necessidade",
+              "example": "Food and water are basic necessities."
+            },
+            {
+              "word": "deals",
+              "pt": "ofertas",
+              "example": "I am looking for good deals on electronics."
+            },
+            {
+              "word": "large language model",
+              "pt": "modelo de linguagem de grande escala",
+              "example": "The student used a large language model to help with writing."
+            },
+            {
+              "word": "dynamic pricing",
+              "pt": "preços dinâmicos",
+              "example": "Airlines often use dynamic pricing for tickets."
+            }
+          ],
+          "questions": [
+            {
+              "question": "How much did online spending increase during Cyber Week?",
+              "options": [
+                "9.9%",
+                "18.0%",
+                "5.4%"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto afirma que os gastos online aumentaram 9,9%."
+            },
+            {
+              "question": "What did shoppers use to find gifts and deals quickly?",
+              "options": [
+                "Social media",
+                "Newspapers",
+                "AI"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que os consumidores usam inteligência artificial para encontrar presentes e ofertas."
+            },
+            {
+              "question": "How much more did shoppers using AI assistants spend per order?",
+              "options": [
+                "64%",
+                "54%",
+                "48%"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto informa que quem usa assistentes de IA gastou 54% a mais por pedido."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ecuador-led-latin-america-on-food-labels-now-it-s-time-for",
+      "category": "Health",
+      "source": {
+        "name": "Global Voices",
+        "title": "Ecuador led Latin America on food labels; now it's time for the next step",
+        "url": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step",
+        "author": "Carlos E. Flores",
+        "published": "2026-12-20",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "Experts talk about food labels",
+          "title_pt": "Especialistas discutem rótulos de alimentos",
+          "paragraphs": [
+            [
+              {
+                "en": "A nutrition meeting happened in Chile in October.",
+                "pt": "Um congresso de nutrição aconteceu no Chile em outubro."
+              },
+              {
+                "en": "Researchers asked for better food labels.",
+                "pt": "Pesquisadores pediram por rótulos de alimentos melhores."
+              },
+              {
+                "en": "New rules might hurt consumers.",
+                "pt": "Novas regras podem prejudicar os consumidores."
+              },
+              {
+                "en": "Ecuador uses colored bars for food.",
+                "pt": "O Equador utiliza barras coloridas para alimentos."
+              }
+            ],
+            [
+              {
+                "en": "Ecuador started a color system in 2014.",
+                "pt": "O Equador iniciou um sistema de cores em 2014."
+              },
+              {
+                "en": "Many colors make it hard to compare food.",
+                "pt": "Muitas cores dificultam a comparação de alimentos."
+              },
+              {
+                "en": "Labels can be on the back of packages.",
+                "pt": "Os rótulos podem ficar na parte de trás das embalagens."
+              },
+              {
+                "en": "Some countries use black labels for unhealthy food.",
+                "pt": "Alguns países utilizam rótulos pretos para alimentos não saudáveis."
+              }
+            ],
+            [
+              {
+                "en": "The food industry tries to change rules.",
+                "pt": "A indústria de alimentos tenta mudar as regras."
+              },
+              {
+                "en": "Companies suggest voluntary rules instead of laws.",
+                "pt": "Empresas sugerem regras voluntárias em vez de leis."
+              },
+              {
+                "en": "Gomes talks about taxes on sugary drinks.",
+                "pt": "Gomes fala sobre impostos sobre bebidas açucaradas."
+              },
+              {
+                "en": "Taxes can make healthy food expensive.",
+                "pt": "Impostos podem tornar alimentos saudáveis caros."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "labels",
+              "pt": "rótulos",
+              "example": "The labels are on the box."
+            },
+            {
+              "word": "hurt",
+              "pt": "prejudicar",
+              "example": "Bad weather can hurt the plants."
+            },
+            {
+              "word": "hard",
+              "pt": "difícil",
+              "example": "The math test is very hard."
+            },
+            {
+              "word": "back",
+              "pt": "parte de trás",
+              "example": "The cat is on the back of the sofa."
+            },
+            {
+              "word": "unhealthy",
+              "pt": "não saudáveis",
+              "example": "Fast food is unhealthy."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Where did the nutrition meeting happen?",
+              "options": [
+                "In Brazil",
+                "In Ecuador",
+                "In Chile"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o congresso de nutrição aconteceu no Chile."
+            },
+            {
+              "question": "When did Ecuador start its color system?",
+              "options": [
+                "In 2010",
+                "In 2020",
+                "In 2014"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto informa que o Equador iniciou o sistema de cores em 2014."
+            },
+            {
+              "question": "What do some countries use for unhealthy food?",
+              "options": [
+                "Black labels",
+                "Red labels",
+                "Blue labels"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que alguns países usam rótulos pretos para alimentos não saudáveis."
+            }
+          ]
+        },
+        "A2": {
+          "title": "Experts talk about food labels at a meeting",
+          "title_pt": "Especialistas discutem rótulos de alimentos em encontro",
+          "paragraphs": [
+            [
+              {
+                "en": "The nutrition congress happened in Santiago, Chile, in October.",
+                "pt": "O congresso de nutrição ocorreu em Santiago, no Chile, em outubro."
+              },
+              {
+                "en": "Researchers and health professionals asked for better food labels.",
+                "pt": "Pesquisadores e profissionais da saúde pediram por rótulos de alimentos melhores."
+              },
+              {
+                "en": "They said new rules might hurt consumer protections.",
+                "pt": "Eles afirmaram que novas regras podem prejudicar a proteção ao consumidor."
+              },
+              {
+                "en": "Ecuador uses colored bars to show sugar, fat, and salt.",
+                "pt": "O Equador utiliza barras coloridas para indicar os níveis de açúcar, gordura e sal."
+              }
+            ],
+            [
+              {
+                "en": "Ecuador started a colored label system in 2014.",
+                "pt": "O Equador iniciou um sistema de rótulos coloridos em 2014."
+              },
+              {
+                "en": "Gomes says many colors make it hard to compare food.",
+                "pt": "Gomes diz que o excesso de cores dificulta a comparação de alimentos."
+              },
+              {
+                "en": "Gomes says labels can be on the back of packages.",
+                "pt": "Gomes diz que os rótulos podem ficar na parte de trás das embalagens."
+              },
+              {
+                "en": "Some countries use black octagonal labels for unhealthy food.",
+                "pt": "Alguns países utilizam selos pretos octogonais para alimentos não saudáveis."
+              }
+            ],
+            [
+              {
+                "en": "The food industry tries to change the new rules.",
+                "pt": "A indústria de alimentos tenta mudar as novas regras."
+              },
+              {
+                "en": "Companies suggest voluntary rules instead of laws.",
+                "pt": "As empresas sugerem regras voluntárias em vez de leis."
+              },
+              {
+                "en": "Gomes talks about taxes on sugary drinks.",
+                "pt": "Gomes fala sobre impostos sobre bebidas açucaradas."
+              },
+              {
+                "en": "He says taxes can make healthy food expensive.",
+                "pt": "Ele afirma que os impostos podem tornar os alimentos saudáveis caros."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "labels",
+              "pt": "rótulos",
+              "example": "The labels on the bottles are blue."
+            },
+            {
+              "word": "rules",
+              "pt": "regras",
+              "example": "We must follow the school rules."
+            },
+            {
+              "word": "hurt",
+              "pt": "prejudicar",
+              "example": "Bad weather can hurt the plants."
+            },
+            {
+              "word": "colored",
+              "pt": "coloridas",
+              "example": "She has many colored pencils."
+            },
+            {
+              "word": "back",
+              "pt": "parte de trás",
+              "example": "The cat is on the back of the sofa."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Where did the nutrition congress happen?",
+              "options": [
+                "Brazil",
+                "Santiago, Chile",
+                "Ecuador"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que o congresso ocorreu em Santiago, no Chile."
+            },
+            {
+              "question": "What does Ecuador use to show sugar, fat, and salt?",
+              "options": [
+                "colored bars",
+                "black labels",
+                "new laws"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que o Equador utiliza barras coloridas."
+            },
+            {
+              "question": "What do some countries use for unhealthy food?",
+              "options": [
+                "colored bars",
+                "black octagonal labels",
+                "voluntary rules"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que alguns países usam selos pretos octogonais."
+            }
+          ]
+        },
+        "B1": {
+          "title": "Experts discuss food labeling at a nutrition congress",
+          "title_pt": "Especialistas discutem rotulagem de alimentos em congresso de nutrição",
+          "paragraphs": [
+            [
+              {
+                "en": "The 21st Latin American Congress of Nutrition took place in Santiago, Chile, from October 25 to 29.",
+                "pt": "O 21º Congresso Latino-Americano de Nutrição foi realizado em Santiago, no Chile, de 25 a 29 de outubro."
+              },
+              {
+                "en": "During the event, researchers and health professionals asked to make nutrition labels on the front of packages stronger.",
+                "pt": "Durante o evento, pesquisadores e profissionais de saúde pediram o endurecimento dos rótulos nutricionais na parte frontal das embalagens."
+              },
+              {
+                "en": "They warned that making rules the same in Mercosur and SICA could reduce protections for consumers.",
+                "pt": "Eles alertaram que a padronização de regras no Mercosul e no SICA poderia reduzir a proteção aos consumidores."
+              },
+              {
+                "en": "In Ecuador, food packages use red, yellow, and green bars to show levels of sugar, fat, and salt.",
+                "pt": "No Equador, as embalagens de alimentos utilizam barras vermelhas, amarelas e verdes para indicar os níveis de açúcar, gordura e sal."
+              }
+            ],
+            [
+              {
+                "en": "Ecuador started a traffic-light system in 2014, making it the first Latin American country to use simple labels.",
+                "pt": "O Equador iniciou um sistema de semáforo em 2014, tornando-se o primeiro país latino-americano a utilizar rótulos simplificados."
+              },
+              {
+                "en": "Gomes says that research shows problems because many colors make it hard for people to compare products.",
+                "pt": "Gomes afirma que pesquisas mostram problemas, pois o excesso de cores dificulta a comparação entre os produtos."
+              },
+              {
+                "en": "Gomes also says that labels are less effective because they can be placed on the back of a package.",
+                "pt": "Gomes também diz que os rótulos são menos eficazes porque podem ser colocados na parte traseira da embalagem."
+              },
+              {
+                "en": "Chile, Uruguay, Argentina, Mexico, and Colombia use black octagonal warning labels for products with too much sugar, salt, or fat.",
+                "pt": "Chile, Uruguai, Argentina, México e Colômbia utilizam selos de advertência pretos em formato octogonal para produtos com excesso de açúcar, sal ou gordura."
+              }
+            ],
+            [
+              {
+                "en": "Gomes says the food industry tries to influence regulations because they want to protect their products.",
+                "pt": "Gomes afirma que a indústria de alimentos tenta influenciar as regulamentações para proteger seus produtos."
+              },
+              {
+                "en": "Gomes says companies may suggest voluntary measures instead of legally binding rules, which are laws that must be followed.",
+                "pt": "Gomes diz que as empresas podem sugerir medidas voluntárias em vez de regras juridicamente vinculantes, que são leis que devem ser seguidas."
+              },
+              {
+                "en": "Gomes mentions taxes on sugary drinks and the debate about using these taxes on other products.",
+                "pt": "Gomes menciona impostos sobre bebidas açucaradas e o debate sobre a aplicação desses impostos em outros produtos."
+              },
+              {
+                "en": "He warns that tax policies can make healthy foods more expensive in some countries.",
+                "pt": "Ele alerta que políticas tributárias podem tornar alimentos saudáveis mais caros em alguns países."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "front",
+              "pt": "parte frontal",
+              "example": "The store is at the front of the street."
+            },
+            {
+              "word": "warned",
+              "pt": "alertaram",
+              "example": "The teacher warned the students about the test."
+            },
+            {
+              "word": "sugar",
+              "pt": "açúcar",
+              "example": "Too much sugar is bad for your teeth."
+            },
+            {
+              "word": "fat",
+              "pt": "gordura",
+              "example": "Butter contains a lot of fat."
+            },
+            {
+              "word": "binding",
+              "pt": "vinculantes",
+              "example": "The contract is a legally binding document."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Where did the 21st Latin American Congress of Nutrition take place?",
+              "options": [
+                "In Mexico City",
+                "In Buenos Aires",
+                "In Santiago, Chile"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o congresso foi realizado em Santiago, no Chile."
+            },
+            {
+              "question": "What system does Ecuador use to show levels of sugar, fat, and salt?",
+              "options": [
+                "Black octagonal labels",
+                "Traffic-light system",
+                "Voluntary measures"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que o Equador utiliza um sistema de semáforo."
+            },
+            {
+              "question": "What shape do labels use in Chile, Uruguay, Argentina, Mexico, and Colombia?",
+              "options": [
+                "Red and green",
+                "Yellow bars",
+                "Black octagonal"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que esses países utilizam selos pretos em formato octogonal."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+      "category": "Science",
+      "source": {
+        "name": "NASA",
+        "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+        "author": "Jet Propulsion Laboratory",
+        "published": "2026-12-23",
+        "license": "domínio público",
+        "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "NASA makes drones for the Moon",
+          "title_pt": "NASA desenvolve drones para a Lua",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA makes drones for the Moon.",
+                "pt": "A NASA está desenvolvendo drones para a Lua."
+              },
+              {
+                "en": "It is for a base on the Moon.",
+                "pt": "O objetivo é a criação de uma base na Lua."
+              },
+              {
+                "en": "Three drones will fly to the Moon by the end of 2028.",
+                "pt": "Três drones voarão para a Lua até o final de 2028."
+              },
+              {
+                "en": "A rocket launches from Florida.",
+                "pt": "Um foguete será lançado da Flórida."
+              }
+            ],
+            [
+              {
+                "en": "Six engines help the drone land.",
+                "pt": "Seis motores ajudam o drone a pousar."
+              },
+              {
+                "en": "The drones can hop up to four times.",
+                "pt": "Os drones podem dar até quatro saltos."
+              },
+              {
+                "en": "Drones fly over new areas.",
+                "pt": "Os drones voam sobre novas áreas."
+              },
+              {
+                "en": "A camera takes many photos.",
+                "pt": "Uma câmera tira várias fotos."
+              }
+            ],
+            [
+              {
+                "en": "A system finds hydrogen to help find ice.",
+                "pt": "Um sistema detecta hidrogênio para ajudar a encontrar gelo."
+              },
+              {
+                "en": "An instrument checks radiation.",
+                "pt": "Um instrumento monitora a radiação."
+              },
+              {
+                "en": "Solar panels recharge the batteries.",
+                "pt": "Painéis solares recarregam as baterias."
+              },
+              {
+                "en": "The drones must hop again within 72 hours.",
+                "pt": "Os drones devem saltar novamente em até 72 horas."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "rocket",
+              "pt": "foguete",
+              "example": "The rocket goes to space."
+            },
+            {
+              "word": "engines",
+              "pt": "motores",
+              "example": "The car has two engines."
+            },
+            {
+              "word": "hop",
+              "pt": "dar saltos",
+              "example": "The rabbit can hop fast."
+            },
+            {
+              "word": "ice",
+              "pt": "gelo",
+              "example": "The water is ice."
+            },
+            {
+              "word": "radiation",
+              "pt": "radiação",
+              "example": "The sun has radiation."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What is NASA making for the Moon?",
+              "options": [
+                "drones",
+                "rockets",
+                "cameras"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que a NASA está fazendo drones para a Lua."
+            },
+            {
+              "question": "When will the drones fly to the Moon?",
+              "options": [
+                "by the end of 2028",
+                "in 2030",
+                "in 2025"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que os drones voarão até o final de 2028."
+            },
+            {
+              "question": "How many engines help the drone land?",
+              "options": [
+                "six",
+                "four",
+                "three"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que seis motores ajudam o drone a pousar."
+            }
+          ]
+        },
+        "A2": {
+          "title": "NASA is making drones for the Moon",
+          "title_pt": "NASA está fabricando drones para a Lua",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA is making drones for the MoonFall mission.",
+                "pt": "A NASA está fabricando drones para a missão MoonFall."
+              },
+              {
+                "en": "This mission is for a new base on the Moon.",
+                "pt": "Esta missão é para uma nova base na Lua."
+              },
+              {
+                "en": "Three drones will fly to the Moon by the end of 2028.",
+                "pt": "Três drones voarão para a Lua até o final de 2028."
+              },
+              {
+                "en": "A rocket will launch the mission from Florida.",
+                "pt": "Um foguete lançará a missão da Flórida."
+              }
+            ],
+            [
+              {
+                "en": "Each drone will use six engines to land by itself.",
+                "pt": "Cada drone usará seis motores para pousar por conta própria."
+              },
+              {
+                "en": "The drones will make up to four hops to travel five kilometers.",
+                "pt": "Os drones farão até quatro saltos para percorrer cinco quilômetros."
+              },
+              {
+                "en": "The drones fly over areas that astronauts cannot reach.",
+                "pt": "Os drones voarão sobre áreas que os astronautas não conseguem alcançar."
+              },
+              {
+                "en": "A new system of ten cameras takes many photos of the Moon.",
+                "pt": "Um novo sistema de dez câmeras tira muitas fotos da Lua."
+              }
+            ],
+            [
+              {
+                "en": "A system helps find ice by looking for hydrogen.",
+                "pt": "Um sistema ajuda a encontrar gelo procurando por hidrogênio."
+              },
+              {
+                "en": "An instrument checks radiation for astronauts.",
+                "pt": "Um instrumento verifica a radiação para os astronautas."
+              },
+              {
+                "en": "Solar panels recharge the batteries after each hop.",
+                "pt": "Painéis solares recarregam as baterias após cada salto."
+              },
+              {
+                "en": "The drones must hop again in 72 hours.",
+                "pt": "Os drones devem saltar novamente em 72 horas."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "rocket",
+              "pt": "foguete",
+              "example": "The rocket goes to the sky."
+            },
+            {
+              "word": "engines",
+              "pt": "motores",
+              "example": "The car has two engines."
+            },
+            {
+              "word": "hops",
+              "pt": "saltos",
+              "example": "The rabbit makes small hops."
+            },
+            {
+              "word": "ice",
+              "pt": "gelo",
+              "example": "The water turns into ice."
+            },
+            {
+              "word": "recharge",
+              "pt": "recarregam",
+              "example": "I need to recharge my phone."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What is NASA making for the MoonFall mission?",
+              "options": [
+                "rockets",
+                "cameras",
+                "drones"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que a NASA está fabricando drones para a missão."
+            },
+            {
+              "question": "When will the drones fly to the Moon?",
+              "options": [
+                "in 2030",
+                "in 2025",
+                "by the end of 2028"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que os drones voarão até o final de 2028."
+            },
+            {
+              "question": "How many engines will each drone use to land?",
+              "options": [
+                "six",
+                "four",
+                "ten"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que cada drone usará seis motores."
+            }
+          ]
+        },
+        "B1": {
+          "title": "NASA is developing lunar drones for the MoonFall mission",
+          "title_pt": "NASA está desenvolvendo drones lunares para a missão MoonFall",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA is currently developing lunar drones for the MoonFall mission at the Jet Propulsion Laboratory.",
+                "pt": "A NASA está desenvolvendo drones lunares para a missão MoonFall no Jet Propulsion Laboratory."
+              },
+              {
+                "en": "This mission is part of the first phase of building a human base on the Moon.",
+                "pt": "Esta missão faz parte da primeira fase da construção de uma base humana na Lua."
+              },
+              {
+                "en": "Three drones will fly to the Moon by the end of 2028.",
+                "pt": "Três drones viajarão para a Lua até o final de 2028."
+              },
+              {
+                "en": "A Blue Origin New Glenn rocket will launch the mission from Florida.",
+                "pt": "Um foguete New Glenn, da Blue Origin, lançará a missão da Flórida."
+              }
+            ],
+            [
+              {
+                "en": "Each drone uses six small rocket engines to land by itself in important places.",
+                "pt": "Cada drone utiliza seis pequenos motores de foguete para realizar pousos autônomos em locais importantes."
+              },
+              {
+                "en": "The drones will make up to four parabolic hops, which are curved jumps, to travel about five kilometers in total.",
+                "pt": "Os drones farão até quatro saltos parabólicos, que são saltos curvos, para percorrer cerca de cinco quilômetros no total."
+              },
+              {
+                "en": "The drones will fly over and survey areas that astronauts cannot reach.",
+                "pt": "Os drones voarão sobre e farão o levantamento de áreas que os astronautas não conseguem alcançar."
+              },
+              {
+                "en": "The mission uses a Lunar Dashcam to take time-lapse images of the Moon.",
+                "pt": "A missão utiliza uma Lunar Dashcam para tirar imagens em time-lapse da Lua."
+              }
+            ],
+            [
+              {
+                "en": "A special system will help find ice under the surface by detecting hydrogen.",
+                "pt": "Um sistema especial ajudará a encontrar gelo sob a superfície por meio da detecção de hidrogênio."
+              },
+              {
+                "en": "Another instrument will monitor radiation to help keep future astronauts safe.",
+                "pt": "Outro instrumento monitorará a radiação para ajudar a manter a segurança dos futuros astronautas."
+              },
+              {
+                "en": "Solar arrays will allow the drones to recharge their batteries after every hop.",
+                "pt": "Painéis solares permitirão que os drones recarreguem suas baterias após cada salto."
+              },
+              {
+                "en": "The drones must hop again within 72 hours because the Sun's angle changes.",
+                "pt": "Os drones devem saltar novamente dentro de 72 horas devido à mudança no ângulo do Sol."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "hops",
+              "pt": "saltos",
+              "example": "The rabbit makes small hops in the grass."
+            },
+            {
+              "word": "survey",
+              "pt": "fazer o levantamento",
+              "example": "Engineers survey the land before building."
+            },
+            {
+              "word": "ice",
+              "pt": "gelo",
+              "example": "Put some ice in your water."
+            },
+            {
+              "word": "surface",
+              "pt": "superfície",
+              "example": "The moon's surface is rocky."
+            },
+            {
+              "word": "arrays",
+              "pt": "painéis",
+              "example": "The solar arrays collect energy."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What is NASA developing for the MoonFall mission?",
+              "options": [
+                "rocket engines",
+                "human bases",
+                "lunar drones"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que a NASA está desenvolvendo drones lunares."
+            },
+            {
+              "question": "When will the three drones fly to the Moon?",
+              "options": [
+                "by the end of 2025",
+                "by the end of 2030",
+                "by the end of 2028"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que os drones viajarão até o final de 2028."
+            },
+            {
+              "question": "How many rocket engines does each drone use to land?",
+              "options": [
+                "eight",
+                "six",
+                "four"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que cada drone usa seis pequenos motores."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
