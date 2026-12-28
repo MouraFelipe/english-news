@@ -1,0 +1,1074 @@
+{
+  "date": "2026-12-28",
+  "articles": [
+    {
+      "id": "ai-race-and-a-new-alternative-for-democracy-a-serbian-story",
+      "category": "Technology",
+      "source": {
+        "name": "Global Voices",
+        "title": "AI race and a new alternative for democracy: A Serbian story",
+        "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story",
+        "author": "Guest Contributor",
+        "published": "2026-12-27",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "How Serbian protesters used AI",
+          "title_pt": "Como manifestantes sérvios usaram IA",
+          "paragraphs": [
+            [
+              {
+                "en": "A big crowd was in Belgrade.",
+                "pt": "Uma grande multidão estava em Belgrado."
+              },
+              {
+                "en": "The crowd split in two.",
+                "pt": "A multidão se dividiu em duas partes."
+              },
+              {
+                "en": "The government said there was no attack.",
+                "pt": "O governo disse que não houve ataque."
+              },
+              {
+                "en": "Six groups collected stories.",
+                "pt": "Seis grupos coletaram relatos."
+              }
+            ],
+            [
+              {
+                "en": "3,519 people sent their information.",
+                "pt": "3.519 pessoas enviaram suas informações."
+              },
+              {
+                "en": "They used AI and humans.",
+                "pt": "Eles utilizaram IA e seres humanos."
+              },
+              {
+                "en": "A court told Serbia to stop using sonic weapons against protesters.",
+                "pt": "Um tribunal ordenou que a Sérvia pare de usar armas sonoras contra manifestantes."
+              },
+              {
+                "en": "The office closed the case.",
+                "pt": "O órgão encerrou o caso."
+              }
+            ],
+            [
+              {
+                "en": "The foundation keeps the archive online.",
+                "pt": "A fundação mantém o arquivo online."
+              },
+              {
+                "en": "The foundation made two tools.",
+                "pt": "A fundação criou duas ferramentas."
+              },
+              {
+                "en": "MediaScope collected news texts.",
+                "pt": "O MediaScope coletou textos de notícias."
+              },
+              {
+                "en": "Computers analyzed the articles.",
+                "pt": "Computadores analisaram os artigos."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "crowd",
+              "pt": "multidão",
+              "example": "A large crowd waited for the bus."
+            },
+            {
+              "word": "split",
+              "pt": "se dividiu",
+              "example": "The group will split into two teams."
+            },
+            {
+              "word": "stories",
+              "pt": "relatos",
+              "example": "She tells funny stories."
+            },
+            {
+              "word": "court",
+              "pt": "tribunal",
+              "example": "The court decided the case."
+            },
+            {
+              "word": "tools",
+              "pt": "ferramentas",
+              "example": "Computers are useful tools."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Where was the big crowd?",
+              "options": [
+                "In Belgrade",
+                "In Serbia",
+                "In London"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que a multidão estava em Belgrado."
+            },
+            {
+              "question": "How many people sent information?",
+              "options": [
+                "Six people",
+                "3,519 people",
+                "Two people"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto informa que 3.519 pessoas enviaram informações."
+            },
+            {
+              "question": "What did the court tell Serbia to stop using?",
+              "options": [
+                "news texts",
+                "sonic weapons",
+                "AI tools"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que o tribunal ordenou que a Sérvia pare de usar armas sonoras."
+            }
+          ]
+        },
+        "A2": {
+          "title": "How Serbian protesters used AI for democracy",
+          "title_pt": "Como manifestantes sérvios usaram IA em prol da democracia",
+          "paragraphs": [
+            [
+              {
+                "en": "A big crowd was in Belgrade on March 15, 2025.",
+                "pt": "Uma grande multidão esteve em Belgrado em 15 de março de 2025."
+              },
+              {
+                "en": "The crowd split and left an empty line.",
+                "pt": "A multidão se dividiu e deixou uma linha vazia."
+              },
+              {
+                "en": "The government said there was no weapon or attack.",
+                "pt": "O governo afirmou que não houve ataque nem uso de armas."
+              },
+              {
+                "en": "Six groups collected stories by phone and email.",
+                "pt": "Seis grupos coletaram relatos por telefone e e-mail."
+              }
+            ],
+            [
+              {
+                "en": "In 30 hours, 3,519 people sent their information.",
+                "pt": "Em 30 horas, 3.519 pessoas enviaram suas informações."
+              },
+              {
+                "en": "They used AI and humans to organize the stories.",
+                "pt": "Eles utilizaram IA e seres humanos para organizar os relatos."
+              },
+              {
+                "en": "In April 2025, the European Court of Human Rights ordered Serbia to prevent sonic weapons against protesters.",
+                "pt": "Em abril de 2025, o Tribunal Europeu de Direitos Humanos ordenou que a Sérvia impedisse o uso de armas sonoras contra manifestantes."
+              },
+              {
+                "en": "In September 2026, the office closed the case.",
+                "pt": "Em setembro de 2026, o órgão encerrou o caso."
+              }
+            ],
+            [
+              {
+                "en": "The SHARE Foundation keeps the archive online.",
+                "pt": "A Fundação SHARE mantém o arquivo online."
+              },
+              {
+                "en": "The foundation created two tools to watch the internet.",
+                "pt": "A fundação criou duas ferramentas para monitorar a internet."
+              },
+              {
+                "en": "MediaScope collected texts from 25 news websites.",
+                "pt": "O MediaScope coletou textos de 25 sites de notícias."
+              },
+              {
+                "en": "Computers analyzed every article automatically.",
+                "pt": "Computadores analisaram cada artigo automaticamente."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "crowd",
+              "pt": "multidão",
+              "example": "A large crowd waited for the concert."
+            },
+            {
+              "word": "split",
+              "pt": "se dividiu",
+              "example": "The group split into two teams."
+            },
+            {
+              "word": "weapon",
+              "pt": "arma",
+              "example": "The police found a dangerous weapon."
+            },
+            {
+              "word": "stories",
+              "pt": "relatos",
+              "example": "She told many interesting stories."
+            },
+            {
+              "word": "ordered",
+              "pt": "ordenou",
+              "example": "The judge ordered the man to pay."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Where was the big crowd on March 15, 2025?",
+              "options": [
+                "Paris",
+                "London",
+                "Belgrade"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que a multidão estava em Belgrado."
+            },
+            {
+              "question": "How many people sent information in 30 hours?",
+              "options": [
+                "3,519 people",
+                "4,519 people",
+                "2,519 people"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto afirma que 3.519 pessoas enviaram informações."
+            },
+            {
+              "question": "What did the European Court of Human Rights order Serbia to prevent?",
+              "options": [
+                "sonic weapons",
+                "water cannons",
+                "gas attacks"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que a corte ordenou impedir armas sonoras."
+            }
+          ]
+        },
+        "B1": {
+          "title": "How Serbian protesters used AI for democracy",
+          "title_pt": "Como manifestantes sérvios usaram IA para a democracia",
+          "paragraphs": [
+            [
+              {
+                "en": "A large crowd gathered in Kralja Milana Street in Belgrade on March 15, 2025.",
+                "pt": "Uma grande multidão se reuniu na Rua Kralja Milana, em Belgrado, em 15 de março de 2025."
+              },
+              {
+                "en": "The crowd split into two parts, leaving an empty line in the middle of the street.",
+                "pt": "A multidão se dividiu em duas partes, deixando uma linha vazia no meio da rua."
+              },
+              {
+                "en": "The government said there was no attack and no sonic device, which is a weapon that uses sound.",
+                "pt": "O governo afirmou que não houve ataque nem uso de dispositivo sônico, que é uma arma que utiliza o som."
+              },
+              {
+                "en": "Six organizations started collecting stories from people using phones, emails, and a questionnaire.",
+                "pt": "Seis organizações começaram a coletar relatos de pessoas por meio de telefones, e-mails e um questionário."
+              }
+            ],
+            [
+              {
+                "en": "In 30 hours, 3,519 people responded, and most people left their names and contact details.",
+                "pt": "Em 30 horas, 3.519 pessoas responderam, e a maioria deixou nomes e dados de contato."
+              },
+              {
+                "en": "The organizations used AI-assisted categorization, which means computers organized the data, and humans checked it.",
+                "pt": "As organizações utilizaram categorização assistida por IA, o que significa que computadores organizaram os dados e humanos os conferiram."
+              },
+              {
+                "en": "In April 2025, the European Court of Human Rights ordered Serbia to prevent using sonic weapons against protesters.",
+                "pt": "Em abril de 2025, o Tribunal Europeu de Direitos Humanos ordenou que a Sérvia impedisse o uso de armas sônicas contra manifestantes."
+              },
+              {
+                "en": "In September 2026, the prosecutor's office closed the case because they said there was only a panic chain reaction.",
+                "pt": "Em setembro de 2026, a promotoria encerrou o caso alegando que houve apenas uma reação em cadeia de pânico."
+              }
+            ],
+            [
+              {
+                "en": "The SHARE Foundation keeps the archive online, and other international organizations have copied it.",
+                "pt": "A Fundação SHARE mantém o arquivo online, e outras organizações internacionais fizeram cópias dele."
+              },
+              {
+                "en": "The SHARE Foundation created two tools to monitor and analyze what happens online.",
+                "pt": "A Fundação SHARE criou duas ferramentas para monitorar e analisar o que acontece na internet."
+              },
+              {
+                "en": "A tool called MediaScope scraped, or collected, every text from 25 news websites.",
+                "pt": "Uma ferramenta chamada MediaScope realizou o scraping, ou coleta, de todos os textos de 25 sites de notícias."
+              },
+              {
+                "en": "Each article was analyzed automatically using large language models to study the content.",
+                "pt": "Cada artigo foi analisado automaticamente por meio de modelos de linguagem de grande escala para o estudo do conteúdo."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "crowd",
+              "pt": "multidão",
+              "example": "A large crowd waited for the concert to start."
+            },
+            {
+              "word": "protesters",
+              "pt": "manifestantes",
+              "example": "The protesters marched through the city streets."
+            },
+            {
+              "word": "scraped",
+              "pt": "realizou o scraping",
+              "example": "The program scraped data from the website."
+            },
+            {
+              "word": "large language models",
+              "pt": "modelos de linguagem de grande escala",
+              "example": "Companies use large language models to write text."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Where did the crowd gather on March 15, 2025?",
+              "options": [
+                "Kralja Milana Park",
+                "Kralja Milana Street",
+                "Belgrade Square"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que a multidão se reuniu na Rua Kralja Milana."
+            },
+            {
+              "question": "How many people responded to the organizations in 30 hours?",
+              "options": [
+                "3,500 people",
+                "3,519 people",
+                "3,520 people"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto afirma que 3.519 pessoas responderam."
+            },
+            {
+              "question": "What did the European Court of Human Rights order Serbia to do in April 2025?",
+              "options": [
+                "Stop all protests",
+                "Use sonic weapons",
+                "Prevent using sonic weapons"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o tribunal ordenou que a Sérvia impedisse o uso de armas sônicas."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "letting-your-kids-taste-alcohol-may-have-long-term",
+      "category": "Health",
+      "source": {
+        "name": "Futurity",
+        "title": "Letting your kids taste alcohol may have long-term consequences",
+        "url": "https://www.futurity.org/letting-kids-sip-alcohol-3356602",
+        "author": "U. Buffalo",
+        "published": "2026-12-21",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "Tasting alcohol can have long-term consequences for kids",
+          "title_pt": "Provar álcool pode trazer consequências de longo prazo para crianças",
+          "paragraphs": [
+            [
+              {
+                "en": "Craig Colder says kids might drink alone later.",
+                "pt": "Craig Colder afirma que as crianças podem vir a beber sozinhas no futuro."
+              },
+              {
+                "en": "It seems safe, but it is not.",
+                "pt": "Parece seguro, mas não é."
+              },
+              {
+                "en": "They studied 342 children in New York.",
+                "pt": "Eles estudaram 342 crianças em Nova York."
+              }
+            ],
+            [
+              {
+                "en": "These attitudes were linked to more unsupervised drinking.",
+                "pt": "Essas atitudes estavam ligadas ao aumento do consumo de álcool sem supervisão."
+              },
+              {
+                "en": "About one third of kids under 13 taste alcohol with permission.",
+                "pt": "Cerca de um terço das crianças menores de 13 anos prova álcool com permissão."
+              }
+            ],
+            [
+              {
+                "en": "He says parents should talk about rules.",
+                "pt": "Ele diz que os pais devem conversar sobre regras."
+              },
+              {
+                "en": "Children develop positive attitudes toward drinking.",
+                "pt": "As crianças desenvolvem atitudes positivas em relação ao consumo de álcool."
+              },
+              {
+                "en": "This is not a good way to help.",
+                "pt": "Esta não é uma boa forma de ajudar."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "alone",
+              "pt": "sozinhas",
+              "example": "The boy is alone at home."
+            },
+            {
+              "word": "unsupervised",
+              "pt": "sem supervisão",
+              "example": "The children are unsupervised."
+            },
+            {
+              "word": "about",
+              "pt": "cerca de",
+              "example": "It is about five kilometers."
+            },
+            {
+              "word": "rules",
+              "pt": "regras",
+              "example": "We must follow the rules."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What can tasting alcohol have for kids?",
+              "options": [
+                "positive feelings",
+                "long-term consequences",
+                "good results"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que provar álcool pode ter consequências a longo prazo."
+            },
+            {
+              "question": "Where did they study the children?",
+              "options": [
+                "in New York",
+                "in Paris",
+                "in London"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que eles estudaram 342 crianças em Nova York."
+            },
+            {
+              "question": "How many kids under 13 taste alcohol with permission?",
+              "options": [
+                "about one fourth",
+                "about one half",
+                "about one third"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que cerca de um terço das crianças menores de 13 anos prova álcool com permissão."
+            }
+          ]
+        },
+        "A2": {
+          "title": "Why letting kids taste alcohol is bad",
+          "title_pt": "Por que permitir que crianças provem álcool é prejudicial",
+          "paragraphs": [
+            [
+              {
+                "en": "Professor Craig Colder says that kids who taste alcohol might drink alone later.",
+                "pt": "O professor Craig Colder afirma que crianças que provam álcool podem beber sozinhas futuramente."
+              },
+              {
+                "en": "He says this increases the risk of kids drinking more later.",
+                "pt": "Ele diz que isso aumenta o risco de as crianças beberem mais no futuro."
+              },
+              {
+                "en": "The study followed 342 children in New York for six years.",
+                "pt": "O estudo acompanhou 342 crianças em Nova York durante seis anos."
+              }
+            ],
+            [
+              {
+                "en": "These children often had positive views about drinking and did not see its bad effects.",
+                "pt": "Essas crianças frequentemente tinham uma visão positiva sobre o consumo de álcool e não percebiam seus efeitos negativos."
+              },
+              {
+                "en": "These attitudes were linked to more unsupervised drinking and more alcohol use later.",
+                "pt": "Essas atitudes estavam ligadas ao consumo sem supervisão e ao maior uso de álcool posteriormente."
+              },
+              {
+                "en": "About one third of children under 13 taste alcohol with permission.",
+                "pt": "Cerca de um terço das crianças menores de 13 anos prova álcool com permissão."
+              }
+            ],
+            [
+              {
+                "en": "Colder suggests talking to children about rules for drinking.",
+                "pt": "Colder sugere conversar com as crianças sobre as regras para o consumo de bebidas."
+              },
+              {
+                "en": "He is worried that children might develop positive views about drinking.",
+                "pt": "Ele está preocupado que as crianças possam desenvolver uma visão positiva sobre o consumo de álcool."
+              },
+              {
+                "en": "He says this is not a good way to reduce harm.",
+                "pt": "Ele afirma que essa não é uma boa maneira de reduzir danos."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "taste",
+              "pt": "provam",
+              "example": "Children taste the sweet fruit."
+            },
+            {
+              "word": "risk",
+              "pt": "risco",
+              "example": "Smoking increases the risk of illness."
+            },
+            {
+              "word": "followed",
+              "pt": "acompanhou",
+              "example": "The doctor followed the patient for months."
+            },
+            {
+              "word": "views",
+              "pt": "visão",
+              "example": "She has positive views about life."
+            },
+            {
+              "word": "linked",
+              "pt": "ligadas",
+              "example": "The two problems are linked."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What might kids do if they taste alcohol?",
+              "options": [
+                "Drink with parents",
+                "Drink with friends",
+                "Drink alone later"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que crianças que provam álcool podem beber sozinhas futuramente."
+            },
+            {
+              "question": "How many children were in the study?",
+              "options": [
+                "342 children",
+                "400 children",
+                "300 children"
+              ],
+              "answer": 0,
+              "explanation_pt": "O estudo acompanhou 342 crianças."
+            },
+            {
+              "question": "How long did the study last?",
+              "options": [
+                "Six years",
+                "Five years",
+                "Seven years"
+              ],
+              "answer": 0,
+              "explanation_pt": "O estudo durou seis anos."
+            }
+          ]
+        },
+        "B1": {
+          "title": "Why letting kids taste alcohol is risky",
+          "title_pt": "Por que permitir que crianças provem álcool é arriscado",
+          "paragraphs": [
+            [
+              {
+                "en": "Professor Craig Colder says that letting children taste alcohol with parents predicts they will drink alone later.",
+                "pt": "O professor Craig Colder afirma que permitir que crianças provem álcool com os pais é um preditor de que elas beberão sozinhas no futuro."
+              },
+              {
+                "en": "He says this practice increases the risk of drinking alone earlier and drinking more heavily as young adults.",
+                "pt": "Ele diz que essa prática aumenta o risco de beber sozinho precocemente e de consumir quantidades maiores de álcool na vida adulta."
+              },
+              {
+                "en": "The study followed 342 children in New York for six years, and their average age was 11.5 years old.",
+                "pt": "O estudo acompanhou 342 crianças em Nova York durante seis anos, com idade média de 11,5 anos."
+              }
+            ],
+            [
+              {
+                "en": "The children developed positive attitudes toward alcohol and did not recognize its negative effects.",
+                "pt": "As crianças desenvolveram atitudes positivas em relação ao álcool e não reconheceram seus efeitos negativos."
+              },
+              {
+                "en": "These attitudes are linked to a higher chance of drinking without permission later, which can increase alcohol use.",
+                "pt": "Essas atitudes estão ligadas a uma chance maior de beber sem permissão futuramente, o que pode aumentar o consumo de álcool."
+              },
+              {
+                "en": "About one third of children taste alcohol with permission before they are 13.",
+                "pt": "Cerca de um terço das crianças prova álcool com permissão antes dos 13 anos."
+              }
+            ],
+            [
+              {
+                "en": "Colder suggests interventions, or actions to help, like talking to children about rules for drinking.",
+                "pt": "Colder sugere intervenções, ou ações de auxílio, como conversar com as crianças sobre regras para o consumo de bebidas."
+              },
+              {
+                "en": "He is concerned that children develop positive beliefs about drinking without seeing the negative consequences.",
+                "pt": "Ele está preocupado que as crianças desenvolvam crenças positivas sobre o ato de beber sem ver as consequências negativas."
+              },
+              {
+                "en": "He says that sipping and tasting alcohol is not an effective way to reduce the harms of drinking.",
+                "pt": "Ele afirma que beber apenas um gole ou provar o álcool não é uma forma eficaz de reduzir os danos causados pelo consumo de bebidas alcoólicas."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "predicts",
+              "pt": "é um preditor",
+              "example": "The weather forecast predicts rain for tomorrow."
+            },
+            {
+              "word": "heavily",
+              "pt": "quantidades maiores",
+              "example": "He drinks coffee heavily in the morning."
+            },
+            {
+              "word": "followed",
+              "pt": "acompanhou",
+              "example": "The doctor followed the patient's progress."
+            },
+            {
+              "word": "linked",
+              "pt": "ligadas",
+              "example": "Smoking is linked to many health problems."
+            },
+            {
+              "word": "sipping",
+              "pt": "beber apenas um gole",
+              "example": "She was sipping her tea slowly."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What does letting children taste alcohol predict?",
+              "options": [
+                "Drinking more water",
+                "Drinking with friends",
+                "Drinking alone later"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que permitir que crianças provem álcool prevê que elas beberão sozinhas no futuro."
+            },
+            {
+              "question": "How many children were in the study?",
+              "options": [
+                "342 children",
+                "324 children",
+                "340 children"
+              ],
+              "answer": 0,
+              "explanation_pt": "O estudo acompanhou 342 crianças."
+            },
+            {
+              "question": "At what age do many children taste alcohol with permission?",
+              "options": [
+                "Before 13",
+                "Before 15",
+                "Before 10"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto afirma que cerca de um terço das crianças prova álcool antes dos 13 anos."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nasas-curiosity-mars-rover-becomes-longest-operating-surface",
+      "category": "Science",
+      "source": {
+        "name": "NASA",
+        "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+        "author": "Jet Propulsion Laboratory",
+        "published": "2026-12-23",
+        "license": "domínio público",
+        "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "NASA's Curiosity rover breaks a record",
+          "title_pt": "O rover Curiosity, da NASA, quebra um recorde",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA's Curiosity rover broke a record on Wednesday.",
+                "pt": "O rover Curiosity, da NASA, quebrou um recorde nesta quarta-feira."
+              },
+              {
+                "en": "It landed in 2012. It worked for 5,112 Martian days.",
+                "pt": "Ele pousou em 2012. Ele operou por 5.112 dias marcianos."
+              },
+              {
+                "en": "The rover is in a valley.",
+                "pt": "O rover está em um vale."
+              },
+              {
+                "en": "Scientists found small flakes in a rock.",
+                "pt": "Cientistas encontraram pequenos fragmentos em uma rocha."
+              }
+            ],
+            [
+              {
+                "en": "It began to climb Mount Sharp.",
+                "pt": "Ele começou a subir o Monte Sharp."
+              },
+              {
+                "en": "It reached 1 kilometer high on August 26, 2026.",
+                "pt": "Ele atingiu 1 quilômetro de altitude em 26 de agosto de 2026."
+              },
+              {
+                "en": "A camera is on its robotic arm.",
+                "pt": "Há uma câmera em seu braço robótico."
+              },
+              {
+                "en": "It used 57 images from December 11.",
+                "pt": "Foram utilizadas 57 imagens de 11 de dezembro."
+              }
+            ],
+            [
+              {
+                "en": "Engineers use the arm for science.",
+                "pt": "Engenheiros utilizam o braço para fins científicos."
+              },
+              {
+                "en": "Joseph Carsten changed the process.",
+                "pt": "Joseph Carsten alterou o processo."
+              },
+              {
+                "en": "The rover did not take a selfie for five years.",
+                "pt": "O rover não tirava uma selfie há cinco anos."
+              },
+              {
+                "en": "JPL built the rover for NASA.",
+                "pt": "O JPL construiu o rover para a NASA."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "broke",
+              "pt": "quebrou",
+              "example": "He broke the glass."
+            },
+            {
+              "word": "landed",
+              "pt": "pousou",
+              "example": "The plane landed safely."
+            },
+            {
+              "word": "flakes",
+              "pt": "fragmentos",
+              "example": "There are small flakes of salt."
+            },
+            {
+              "word": "climb",
+              "pt": "subir",
+              "example": "They climb the hill."
+            },
+            {
+              "word": "reached",
+              "pt": "atingiu",
+              "example": "The car reached high speed."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When did the rover land?",
+              "options": [
+                "In 2020",
+                "In 2012",
+                "In 2015"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que ele pousou em 2012."
+            },
+            {
+              "question": "Where is the rover now?",
+              "options": [
+                "In a valley",
+                "In a cave",
+                "In a desert"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que o rover está em um vale."
+            },
+            {
+              "question": "How high did it reach?",
+              "options": [
+                "1 mile",
+                "1 meter",
+                "1 kilometer"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que ele atingiu 1 quilômetro de altitude."
+            }
+          ]
+        },
+        "A2": {
+          "title": "NASA's Curiosity rover breaks Mars mission record",
+          "title_pt": "Rover Curiosity da NASA quebra recorde de missão em Marte",
+          "paragraphs": [
+            [
+              {
+                "en": "On Wednesday, NASA's Curiosity rover broke the record for the longest operating mission on Mars.",
+                "pt": "Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão operacional mais longa em Marte."
+              },
+              {
+                "en": "It has worked for 5,112 Martian days since it landed in 2012.",
+                "pt": "Ele trabalha há 5.112 dias marcianos desde que pousou em 2012."
+              },
+              {
+                "en": "The selfie shows the dusty rover in a valley called Valle Grande.",
+                "pt": "A selfie mostra o rover empoeirado em um vale chamado Valle Grande."
+              },
+              {
+                "en": "Scientists found small flakes in a rock sample in that location.",
+                "pt": "Cientistas encontraram pequenos fragmentos em uma amostra de rocha naquele local."
+              }
+            ],
+            [
+              {
+                "en": "Two years after landing, it began climbing Mount Sharp.",
+                "pt": "Dois anos após o pouso, ele começou a subir o Monte Sharp."
+              },
+              {
+                "en": "On August 26, 2026, it reached 1 kilometer in height.",
+                "pt": "Em 26 de agosto de 2026, ele atingiu 1 quilômetro de altitude."
+              },
+              {
+                "en": "It takes selfies with a camera on its long robotic arm.",
+                "pt": "Ele tira selfies com uma câmera em seu longo braço robótico."
+              },
+              {
+                "en": "The selfie used 57 images from December 11 joined together on Earth.",
+                "pt": "A selfie utilizou 57 imagens de 11 de dezembro, que foram unidas na Terra."
+              }
+            ],
+            [
+              {
+                "en": "Engineers minimize wear on the brakes by using the arm for science.",
+                "pt": "Engenheiros minimizam o desgaste dos freios utilizando o braço para fins científicos."
+              },
+              {
+                "en": "The rover driver, Joseph Carsten, changed the process to protect the arm.",
+                "pt": "O operador do rover, Joseph Carsten, alterou o processo para proteger o braço."
+              },
+              {
+                "en": "The rover has not taken a selfie for five years.",
+                "pt": "O rover não tira uma selfie há cinco anos."
+              },
+              {
+                "en": "JPL built the rover and leads the mission for NASA.",
+                "pt": "O JPL construiu o rover e lidera a missão para a NASA."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "flakes",
+              "pt": "fragmentos",
+              "example": "There are small flakes of snow in the air."
+            },
+            {
+              "word": "climbing",
+              "pt": "subir",
+              "example": "They are climbing a big hill."
+            },
+            {
+              "word": "height",
+              "pt": "altitude",
+              "example": "The tree has a great height."
+            },
+            {
+              "word": "wear",
+              "pt": "desgaste",
+              "example": "The wear on the tires is bad."
+            },
+            {
+              "word": "brakes",
+              "pt": "freios",
+              "example": "The car brakes work well."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What record did the Curiosity rover break?",
+              "options": [
+                "Smallest rock sample",
+                "Fastest landing speed",
+                "Longest operating mission"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o rover quebrou o recorde de missão operacional mais longa em Marte."
+            },
+            {
+              "question": "Where did scientists find small flakes in a rock?",
+              "options": [
+                "Valle Grande",
+                "Earth",
+                "Mount Sharp"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que os cientistas encontraram fragmentos em um vale chamado Valle Grande."
+            },
+            {
+              "question": "How many images were used for the selfie?",
+              "options": [
+                "57",
+                "572",
+                "11"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que a selfie utilizou 57 imagens."
+            }
+          ]
+        },
+        "B1": {
+          "title": "NASA's Curiosity rover breaks Mars mission record",
+          "title_pt": "Rover Curiosity da NASA quebra recorde de missão em Marte",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA's Curiosity rover broke the record for the longest mission on Mars on Wednesday and took a selfie.",
+                "pt": "O rover Curiosity da NASA quebrou o recorde de missão mais longa em Marte nesta quarta-feira e tirou uma selfie."
+              },
+              {
+                "en": "The rover has worked for 5,112 sols, which are Martian days, since it landed in 2012.",
+                "pt": "O rover trabalhou por 5.112 sols, que são dias marcianos, desde que pousou em 2012."
+              },
+              {
+                "en": "The selfie shows the dusty rover in a valley called Valle Grande with a butte, or small hill, called Cordillera.",
+                "pt": "A selfie mostra o rover empoeirado em um vale chamado Valle Grande com um butte, ou colina pequena, chamado Cordillera."
+              },
+              {
+                "en": "Scientists noticed small flakes of sediment in a rock sample that the rover drilled in that place.",
+                "pt": "Cientistas notaram pequenos flocos de sedimento em uma amostra de rocha que o rover perfurou naquele local."
+              }
+            ],
+            [
+              {
+                "en": "Two years after landing, the rover began climbing the foothills of Mount Sharp, a large mountain.",
+                "pt": "Dois anos após o pouso, o rover começou a subir as encostas do Mount Sharp, uma grande montanha."
+              },
+              {
+                "en": "The rover set another record on August 26, 2026, when it climbed 1 kilometer high.",
+                "pt": "O rover estabeleceu outro recorde em 26 de agosto de 2026, quando subiu 1 quilômetro de altitude."
+              },
+              {
+                "en": "The rover takes selfies with the MAHLI, which is a camera on its long robotic arm.",
+                "pt": "O rover tira selfies com a MAHLI, que é uma câmera em seu longo braço robótico."
+              },
+              {
+                "en": "The selfie was made of 57 images from December 11 that were joined together on Earth.",
+                "pt": "A selfie foi feita de 57 imagens de 11 de dezembro que foram unidas na Terra."
+              }
+            ],
+            [
+              {
+                "en": "Engineers at NASA's Jet Propulsion Laboratory minimize wear on the arm's brakes by using it mainly for science.",
+                "pt": "Engenheiros do Jet Propulsion Laboratory da NASA minimizam o desgaste nos freios do braço usando-o principalmente para fins científicos."
+              },
+              {
+                "en": "Joseph Carsten, the rover driver, changed the process to reduce wear on the arm for this selfie.",
+                "pt": "Joseph Carsten, o operador do rover, mudou o processo para reduzir o desgaste do braço para esta selfie."
+              },
+              {
+                "en": "It has been five years since the rover took its last selfie.",
+                "pt": "Faz cinco anos que o rover tirou sua última selfie."
+              },
+              {
+                "en": "JPL built the rover and leads the mission for NASA's Science Mission Directorate.",
+                "pt": "O JPL construiu o rover e lidera a missão para o Science Mission Directorate da NASA."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "sols",
+              "pt": "dias marcianos",
+              "example": "One sol is longer than an Earth day."
+            },
+            {
+              "word": "butte",
+              "pt": "colina pequena",
+              "example": "The desert has a large butte."
+            },
+            {
+              "word": "flakes",
+              "pt": "flocos",
+              "example": "Small flakes of snow fell from the sky."
+            },
+            {
+              "word": "drilled",
+              "pt": "perfurou",
+              "example": "The worker drilled a hole in the wall."
+            },
+            {
+              "word": "wear",
+              "pt": "desgaste",
+              "example": "Too much use causes wear on the tires."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What record did the Curiosity rover break?",
+              "options": [
+                "Fastest travel on Mars",
+                "Highest climb on Mars",
+                "Longest mission on Mars"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o rover quebrou o recorde de missão mais longa em Marte."
+            },
+            {
+              "question": "Where was the rover when it took the selfie?",
+              "options": [
+                "In Cordillera",
+                "In Mount Sharp",
+                "In Valle Grande"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o rover estava em um vale chamado Valle Grande."
+            },
+            {
+              "question": "How high did the rover climb on August 26, 2026?",
+              "options": [
+                "1 kilometer",
+                "100 kilometers",
+                "10 kilometers"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que o rover subiu 1 quilômetro de altitude."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

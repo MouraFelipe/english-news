@@ -1,6 +1,32 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "articles": [
+        {
+          "id": "ai-race-and-a-new-alternative-for-democracy-a-serbian-story",
+          "category": "Technology",
+          "title": "How Serbian protesters used AI for democracy",
+          "source": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story"
+        },
+        {
+          "id": "letting-your-kids-taste-alcohol-may-have-long-term",
+          "category": "Health",
+          "title": "Why letting kids taste alcohol is bad",
+          "source": "Futurity",
+          "url": "https://www.futurity.org/letting-kids-sip-alcohol-3356602"
+        },
+        {
+          "id": "nasas-curiosity-mars-rover-becomes-longest-operating-surface",
+          "category": "Science",
+          "title": "NASA's Curiosity rover breaks Mars mission record",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "articles": [
         {
