@@ -1,0 +1,1097 @@
+{
+  "date": "2026-12-29",
+  "articles": [
+    {
+      "id": "why-do-you-procrastinate",
+      "category": "Science",
+      "source": {
+        "name": "Futurity",
+        "title": "Why do you procrastinate?",
+        "url": "https://www.futurity.org/what-drives-procrastination-3356622",
+        "author": "James Devitt-NYU",
+        "published": "2026-12-21",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "New study about procrastination",
+          "title_pt": "Novo estudo sobre procrastinação",
+          "paragraphs": [
+            [
+              {
+                "en": "A new study explains why people wait.",
+                "pt": "Um novo estudo explica por que as pessoas adiam tarefas."
+              },
+              {
+                "en": "Pei Yuan Zhang led the study.",
+                "pt": "Pei Yuan Zhang liderou o estudo."
+              },
+              {
+                "en": "Researchers say waiting can be a good choice.",
+                "pt": "Pesquisadores afirmam que esperar pode ser uma escolha acertada."
+              },
+              {
+                "en": "People want rewards now more than later.",
+                "pt": "As pessoas querem recompensas agora, mais do que depois."
+              }
+            ],
+            [
+              {
+                "en": "Perfectionism changes how people work.",
+                "pt": "O perfeccionismo altera a forma como as pessoas trabalham."
+              },
+              {
+                "en": "Perfectionism can make procrastination worse or better.",
+                "pt": "O perfeccionismo pode piorar ou melhorar a procrastinação."
+              },
+              {
+                "en": "But for others, it helps them finish.",
+                "pt": "Mas, para outros, ele ajuda a concluir as tarefas."
+              },
+              {
+                "en": "They studied rewards in the present.",
+                "pt": "Eles estudaram as recompensas no presente."
+              }
+            ],
+            [
+              {
+                "en": "Middle rewards can help people work.",
+                "pt": "Recompensas intermediárias podem ajudar as pessoas a trabalhar."
+              },
+              {
+                "en": "These are points for small parts.",
+                "pt": "Estas são pontuações por pequenas etapas."
+              },
+              {
+                "en": "Small deadlines can help people work.",
+                "pt": "Prazos menores podem ajudar as pessoas a trabalhar."
+              },
+              {
+                "en": "Procrastination affects many adults and causes tiredness.",
+                "pt": "A procrastinação afeta muitos adultos e causa cansaço."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "rewards",
+              "pt": "recompensas",
+              "example": "Children love small rewards."
+            },
+            {
+              "word": "procrastination",
+              "pt": "adiar tarefas",
+              "example": "Procrastination is a bad habit."
+            },
+            {
+              "word": "middle",
+              "pt": "intermediárias",
+              "example": "The middle part is hard."
+            },
+            {
+              "word": "deadlines",
+              "pt": "prazos",
+              "example": "The deadlines are very short."
+            },
+            {
+              "word": "affects",
+              "pt": "afeta",
+              "example": "Stress affects your health."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Who led the study?",
+              "options": [
+                "Pei Yuan Zhang",
+                "A teacher",
+                "A doctor"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que Pei Yuan Zhang liderou o estudo."
+            },
+            {
+              "question": "Why do people wait?",
+              "options": [
+                "They want sleep",
+                "They want food",
+                "They want rewards now"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que as pessoas querem recompensas agora."
+            },
+            {
+              "question": "How does perfectionism change work?",
+              "options": [
+                "It changes how people work",
+                "It stops all work",
+                "It makes work easy"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que o perfeccionismo altera a forma como as pessoas trabalham."
+            }
+          ]
+        },
+        "A2": {
+          "title": "New study explains why people delay tasks",
+          "title_pt": "Novo estudo explica por que as pessoas adiam tarefas",
+          "paragraphs": [
+            [
+              {
+                "en": "A new study explains why people delay their work and tasks.",
+                "pt": "Um novo estudo explica por que as pessoas adiam seus trabalhos e tarefas."
+              },
+              {
+                "en": "Pei Yuan Zhang from NYU led the study.",
+                "pt": "Pei Yuan Zhang, da NYU, liderou o estudo."
+              },
+              {
+                "en": "Researchers say delaying work can be a good choice.",
+                "pt": "Pesquisadores afirmam que adiar o trabalho pode ser uma escolha acertada."
+              },
+              {
+                "en": "People choose immediate rewards instead of rewards in the future.",
+                "pt": "As pessoas escolhem recompensas imediatas em vez de recompensas futuras."
+              }
+            ],
+            [
+              {
+                "en": "Perfectionism can change how much people procrastinate.",
+                "pt": "O perfeccionismo pode alterar o nível de procrastinação das pessoas."
+              },
+              {
+                "en": "For some people, perfectionism makes procrastination worse.",
+                "pt": "Para algumas pessoas, o perfeccionismo piora a procrastinação."
+              },
+              {
+                "en": "But for others, perfectionism helps them finish early.",
+                "pt": "Mas, para outras, o perfeccionismo as ajuda a terminar cedo."
+              },
+              {
+                "en": "They studied temporal discounting, or valuing rewards now.",
+                "pt": "Eles estudaram o desconto temporal, ou o ato de valorizar recompensas imediatas."
+              }
+            ],
+            [
+              {
+                "en": "Researchers say intermediate rewards can help people work.",
+                "pt": "Pesquisadores dizem que recompensas intermediárias podem ajudar as pessoas a trabalhar."
+              },
+              {
+                "en": "These could be points for finishing small parts.",
+                "pt": "Estas poderiam ser pontos por concluir pequenas etapas."
+              },
+              {
+                "en": "People can also set smaller deadlines to help.",
+                "pt": "As pessoas também podem estabelecer prazos menores para ajudar."
+              },
+              {
+                "en": "Zhang says procrastination affects many adults and causes exhaustion.",
+                "pt": "Zhang afirma que a procrastinação afeta muitos adultos e causa exaustão."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "delay",
+              "pt": "adiar",
+              "example": "I need to delay my trip."
+            },
+            {
+              "word": "rewards",
+              "pt": "recompensas",
+              "example": "Good grades are rewards."
+            },
+            {
+              "word": "temporal discounting",
+              "pt": "desconto temporal",
+              "example": "Temporal discounting affects our choices."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Who led the new study?",
+              "options": [
+                "A teacher",
+                "A doctor",
+                "Pei Yuan Zhang"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que Pei Yuan Zhang liderou o estudo."
+            },
+            {
+              "question": "Why do people delay their work?",
+              "options": [
+                "They feel very tired",
+                "They choose immediate rewards",
+                "They want more sleep"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que as pessoas escolhem recompensas imediatas."
+            },
+            {
+              "question": "How does perfectionism affect some people?",
+              "options": [
+                "It makes procrastination worse",
+                "It makes them happy",
+                "It makes them sleep"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que para algumas pessoas o perfeccionismo piora a procrastinação."
+            }
+          ]
+        },
+        "B1": {
+          "title": "New research explains why people procrastinate",
+          "title_pt": "Nova pesquisa explica por que as pessoas procrastinam",
+          "paragraphs": [
+            [
+              {
+                "en": "A new psychology analysis explains why people often put off their responsibilities, including perfectionism.",
+                "pt": "Uma nova análise psicológica explica por que as pessoas costumam adiar suas responsabilidades, incluindo o perfeccionismo."
+              },
+              {
+                "en": "Pei Yuan Zhang, a researcher at NYU, led this study in the journal Psychological Review.",
+                "pt": "Pei Yuan Zhang, pesquisador da NYU, liderou este estudo no periódico Psychological Review."
+              },
+              {
+                "en": "The researchers say that delaying work can sometimes be a sensible choice because people want immediate rewards.",
+                "pt": "Os pesquisadores afirmam que atrasar o trabalho pode, às vezes, ser uma escolha sensata porque as pessoas buscam recompensas imediatas."
+              },
+              {
+                "en": "People prefer immediate rewards, like seeing friends, instead of future rewards, like getting good test scores.",
+                "pt": "As pessoas preferem recompensas imediatas, como ver amigos, em vez de recompensas futuras, como tirar boas notas em testes."
+              }
+            ],
+            [
+              {
+                "en": "The study finds that perfectionism can increase or decrease procrastination, depending on the person.",
+                "pt": "O estudo revela que o perfeccionismo pode aumentar ou diminuir a procrastinação, dependendo da pessoa."
+              },
+              {
+                "en": "For people who cannot wait for fun experiences, being a perfectionist makes procrastination much worse.",
+                "pt": "Para pessoas que não conseguem esperar por experiências divertidas, ser perfeccionista torna a procrastinação muito pior."
+              },
+              {
+                "en": "But for other people, perfectionism helps them start their work early and finish it.",
+                "pt": "Mas, para outras pessoas, o perfeccionismo as ajuda a começar o trabalho cedo e a concluí-lo."
+              },
+              {
+                "en": "The researchers studied temporal discounting, which is when people value rewards they get now more than future ones.",
+                "pt": "Os pesquisadores estudaram o desconto temporal, que é quando as pessoas valorizam mais as recompensas que recebem agora do que as futuras."
+              }
+            ],
+            [
+              {
+                "en": "The researchers say that procrastination can be reduced by using intermediate rewards, which are rewards in the middle.",
+                "pt": "Os pesquisadores dizem que a procrastinação pode ser reduzida por meio do uso de recompensas intermediárias, que são recompensas de meio de caminho."
+              },
+              {
+                "en": "These rewards could be partial credit for a draft or points for finishing parts of a course.",
+                "pt": "Essas recompensas poderiam ser crédito parcial por um rascunho ou pontos por concluir partes de um curso."
+              },
+              {
+                "en": "Procrastination can also be stopped by setting intermediate deadlines, which are smaller goals to meet.",
+                "pt": "A procrastinação também pode ser interrompida estabelecendo prazos intermediários, que são metas menores a serem cumpridas."
+              },
+              {
+                "en": "Zhang observes that procrastination affects one in five adults and causes problems like exhaustion.",
+                "pt": "Zhang observa que a procrastinação afeta um em cada cinco adultos e causa problemas como o esgotamento."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "put off",
+              "pt": "adiar",
+              "example": "Don't put off your homework until tomorrow."
+            },
+            {
+              "word": "sensible",
+              "pt": "sensata",
+              "example": "It is a sensible decision to save money."
+            },
+            {
+              "word": "temporal discounting",
+              "pt": "desconto temporal",
+              "example": "Temporal discounting explains why we buy things now."
+            },
+            {
+              "word": "draft",
+              "pt": "rascunho",
+              "example": "I wrote a quick draft of my email."
+            },
+            {
+              "word": "exhaustion",
+              "pt": "esgotamento",
+              "example": "The long trip caused great exhaustion."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What does the new research explain?",
+              "options": [
+                "Why people procrastinate",
+                "How to study better",
+                "How to sleep more"
+              ],
+              "answer": 0,
+              "explanation_pt": "A pesquisa explica por que as pessoas procrastinam."
+            },
+            {
+              "question": "Why can delaying work be a sensible choice?",
+              "options": [
+                "Because people want sleep",
+                "Because people want money",
+                "Because people want immediate rewards"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que as pessoas buscam recompensas imediatas."
+            },
+            {
+              "question": "How does perfectionism affect people who cannot wait for fun?",
+              "options": [
+                "It makes procrastination worse",
+                "It makes them faster",
+                "It makes them happy"
+              ],
+              "answer": 0,
+              "explanation_pt": "Para quem não espera por diversão, o perfeccionismo piora a procrastinação."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "resisting-data-centers-a-shared-narrative-among-community",
+      "category": "Technology",
+      "source": {
+        "name": "Global Voices",
+        "title": "Resisting data centers: A shared narrative among community organizers",
+        "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers",
+        "author": "Civic Media Observatory",
+        "published": "2026-12-18",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "People fight data centers",
+          "title_pt": "Pessoas combatem centros de dados",
+          "paragraphs": [
+            [
+              {
+                "en": "People fight against data centers everywhere.",
+                "pt": "Pessoas lutam contra centros de dados em todos os lugares."
+              },
+              {
+                "en": "Companies say data centers are important.",
+                "pt": "Empresas afirmam que os centros de dados são importantes."
+              },
+              {
+                "en": "But people worry about nature and society.",
+                "pt": "Mas as pessoas se preocupam com a natureza e a sociedade."
+              },
+              {
+                "en": "Data centers increase electricity bills and use more water.",
+                "pt": "Centros de dados aumentam as contas de luz e consomem mais água."
+              }
+            ],
+            [
+              {
+                "en": "Many Americans do not want these centers.",
+                "pt": "Muitos americanos não querem esses centros."
+              },
+              {
+                "en": "European groups want to stop construction.",
+                "pt": "Grupos europeus querem interromper as construções."
+              },
+              {
+                "en": "People talk about this online.",
+                "pt": "As pessoas falam sobre isso na internet."
+              },
+              {
+                "en": "In Brazil, groups joined a project.",
+                "pt": "No Brasil, grupos aderiram a um projeto."
+              }
+            ],
+            [
+              {
+                "en": "The campaign wants sovereignty for Brazil and its people.",
+                "pt": "A campanha busca soberania para o Brasil e seu povo."
+              },
+              {
+                "en": "AI needs energy, so companies go to cheap places.",
+                "pt": "A IA precisa de energia, por isso as empresas buscam lugares baratos."
+              },
+              {
+                "en": "Activists want to stop these centers.",
+                "pt": "Ativistas querem interromper esses centros."
+              },
+              {
+                "en": "The website has a map of centers.",
+                "pt": "O site possui um mapa dos centros."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "fight against",
+              "pt": "lutam contra",
+              "example": "They fight against the bad weather."
+            },
+            {
+              "word": "worry about",
+              "pt": "se preocupam com",
+              "example": "Children worry about the dark."
+            },
+            {
+              "word": "electricity bills",
+              "pt": "contas de luz",
+              "example": "I pay my electricity bills every month."
+            },
+            {
+              "word": "stop",
+              "pt": "interromper",
+              "example": "Please stop the car."
+            },
+            {
+              "word": "joined",
+              "pt": "aderiram",
+              "example": "The students joined the club."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Why do people worry about data centers?",
+              "options": [
+                "Nature and society",
+                "Health and safety",
+                "Money and food"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que as pessoas se preocupam com a natureza e a sociedade."
+            },
+            {
+              "question": "What do data centers increase?",
+              "options": [
+                "Water bills",
+                "Food prices",
+                "Electricity bills"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que os centros de dados aumentam as contas de luz."
+            },
+            {
+              "question": "Where do groups want to stop construction?",
+              "options": [
+                "Brazil",
+                "Europe",
+                "America"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto menciona que grupos europeus querem interromper as construções."
+            }
+          ]
+        },
+        "A2": {
+          "title": "People are fighting against data centers",
+          "title_pt": "Pessoas estão combatendo os data centers",
+          "paragraphs": [
+            [
+              {
+                "en": "People around the world are organizing to fight data centers.",
+                "pt": "Pessoas ao redor do mundo estão se organizando para combater os data centers."
+              },
+              {
+                "en": "Companies say data centers are very important for the economy.",
+                "pt": "Empresas afirmam que os data centers são muito importantes para a economia."
+              },
+              {
+                "en": "But people worry about the environment and society.",
+                "pt": "Mas as pessoas se preocupam com o meio ambiente e com a sociedade."
+              },
+              {
+                "en": "High bills and less water caused people to oppose them.",
+                "pt": "Contas altas e a escassez de água fizeram com que as pessoas se opusessem a eles."
+              }
+            ],
+            [
+              {
+                "en": "A survey in March 2026 said many Americans oppose these centers.",
+                "pt": "Uma pesquisa em março de 2026 afirmou que muitos americanos são contra esses centros."
+              },
+              {
+                "en": "In November 2026, European groups wanted to stop construction.",
+                "pt": "Em novembro de 2026, grupos europeus quiseram interromper as construções."
+              },
+              {
+                "en": "People also talk about this on the internet.",
+                "pt": "As pessoas também discutem esse assunto na internet."
+              },
+              {
+                "en": "In Brazil, many groups joined a project led by Coding Rights.",
+                "pt": "No Brasil, muitos grupos aderiram a um projeto liderado pela Coding Rights."
+              }
+            ],
+            [
+              {
+                "en": "The campaign argued for the sovereignty of the country and its citizens.",
+                "pt": "A campanha defendia a soberania do país e de seus cidadãos."
+              },
+              {
+                "en": "AI needs much energy, so companies build centers in cheap places.",
+                "pt": "A IA precisa de muita energia, por isso as empresas constroem centros em locais baratos."
+              },
+              {
+                "en": "Activists think these centers take resources, so they want to stop them.",
+                "pt": "Ativistas acreditam que esses centros extraem recursos, por isso querem interrompê-los."
+              },
+              {
+                "en": "The website has a map of data centers in Brazil.",
+                "pt": "O site possui um mapa dos data centers no Brasil."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "bills",
+              "pt": "contas",
+              "example": "I need to pay my electricity bills."
+            },
+            {
+              "word": "survey",
+              "pt": "pesquisa",
+              "example": "The survey shows that people like coffee."
+            },
+            {
+              "word": "sovereignty",
+              "pt": "soberania",
+              "example": "The nation fought for its sovereignty."
+            },
+            {
+              "word": "citizens",
+              "pt": "cidadãos",
+              "example": "All citizens must follow the law."
+            },
+            {
+              "word": "resources",
+              "pt": "recursos",
+              "example": "We must protect our natural resources."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Why do people oppose data centers?",
+              "options": [
+                "Environment and society",
+                "Economy and jobs",
+                "Technology and speed"
+              ],
+              "answer": 0,
+              "explanation_pt": "As pessoas se preocupam com o meio ambiente e a sociedade."
+            },
+            {
+              "question": "When did many Americans oppose these centers?",
+              "options": [
+                "January 2026",
+                "May 2026",
+                "March 2026"
+              ],
+              "answer": 2,
+              "explanation_pt": "Uma pesquisa em março de 2026 afirmou que muitos americanos são contra."
+            },
+            {
+              "question": "What did European groups want to stop in November 2026?",
+              "options": [
+                "Construction",
+                "Economy",
+                "Internet"
+              ],
+              "answer": 0,
+              "explanation_pt": "Em novembro de 2026, grupos europeus quiseram interromper as construções."
+            }
+          ]
+        },
+        "B1": {
+          "title": "Communities around the world are fighting against data centers",
+          "title_pt": "Comunidades ao redor do mundo estão lutando contra centros de dados",
+          "paragraphs": [
+            [
+              {
+                "en": "Local communities around the world are organizing online and offline to resist new data centers.",
+                "pt": "Comunidades locais em todo o mundo estão se organizando, tanto online quanto offline, para resistir a novos centros de dados."
+              },
+              {
+                "en": "Companies say that data centers are critical infrastructure, which means they are very important for a country.",
+                "pt": "As empresas afirmam que os centros de dados são infraestruturas críticas, o que significa que são muito importantes para um país."
+              },
+              {
+                "en": "But the growth of these centers has caused people to worry about the environment and society.",
+                "pt": "Mas o crescimento desses centros tem causado preocupação em relação ao meio ambiente e à sociedade."
+              },
+              {
+                "en": "Problems like high electricity bills and water loss have caused people to oppose these projects.",
+                "pt": "Problemas como contas de luz altas e escassez de água têm levado as pessoas a se oporem a esses projetos."
+              }
+            ],
+            [
+              {
+                "en": "A survey in March 2026 shows that many Americans oppose building AI data centers nearby.",
+                "pt": "Uma pesquisa de março de 2026 mostra que muitos americanos são contra a construção de centros de dados de IA por perto."
+              },
+              {
+                "en": "In November 2026, many European groups demanded a moratorium, which is a temporary stop, on construction.",
+                "pt": "Em novembro de 2026, vários grupos europeus exigiram uma moratória, que é uma interrupção temporária, nas construções."
+              },
+              {
+                "en": "This feeling is also online, because people use digital spaces to share information about data centers.",
+                "pt": "Esse sentimento também se manifesta online, pois as pessoas utilizam espaços digitais para compartilhar informações sobre os centros de dados."
+              },
+              {
+                "en": "In Brazil, several groups joined the De olho nos data centers initiative, which is led by Coding Rights.",
+                "pt": "No Brasil, diversos grupos aderiram à iniciativa De olho nos data centers, liderada pela Coding Rights."
+              }
+            ],
+            [
+              {
+                "en": "The campaign uses a slogan to argue that Brazil needs more sovereignty, or control over itself.",
+                "pt": "A campanha utiliza um slogan para argumentar que o Brasil precisa de mais soberania, ou seja, de mais controle sobre si mesmo."
+              },
+              {
+                "en": "AI technology needs a lot of energy, so companies build centers where electricity and water are cheap.",
+                "pt": "A tecnologia de IA consome muita energia, por isso as empresas constroem centros onde a eletricidade e a água são baratas."
+              },
+              {
+                "en": "The activists believe mega data centers are a form of extractivism, so they want to stop them.",
+                "pt": "Os ativistas acreditam que os mega centros de dados são uma forma de extrativismo e, por isso, querem interrompê-los."
+              },
+              {
+                "en": "The website has a map showing data centers that already exist, are being built, or are planned.",
+                "pt": "O site possui um mapa que mostra os centros de dados que já existem, que estão sendo construídos ou que estão planejados."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "critical infrastructure",
+              "pt": "infraestruturas críticas",
+              "example": "The bridge is critical infrastructure for the city."
+            },
+            {
+              "word": "nearby",
+              "pt": "por perto",
+              "example": "Is there a supermarket nearby?"
+            },
+            {
+              "word": "demanded",
+              "pt": "exigiram",
+              "example": "The workers demanded higher salaries."
+            },
+            {
+              "word": "moratorium",
+              "pt": "interrupção temporária",
+              "example": "The government called for a moratorium on new building projects."
+            },
+            {
+              "word": "sovereignty",
+              "pt": "soberania",
+              "example": "The nation fought to protect its sovereignty."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Why are people worried about the growth of data centers?",
+              "options": [
+                "Environment and society",
+                "Money and jobs",
+                "Health and education"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que o crescimento causa preocupação com o meio ambiente e a sociedade."
+            },
+            {
+              "question": "What did European groups demand in November 2026?",
+              "options": [
+                "New laws",
+                "More energy",
+                "A moratorium"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que grupos europeus exigiram uma moratória em novembro de 2026."
+            },
+            {
+              "question": "What is the goal of the campaign in Brazil?",
+              "options": [
+                "Cheaper water",
+                "Lower taxes",
+                "More sovereignty"
+              ],
+              "answer": 2,
+              "explanation_pt": "A campanha argumenta que o Brasil precisa de mais soberania."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nasa-artemis-accords-partners-build-momentum-for-lunar",
+      "category": "Science",
+      "source": {
+        "name": "NASA",
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+        "author": "Elizabeth Shaw",
+        "published": "2026-12-28",
+        "license": "domínio público",
+        "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "NASA and partners grow the Accords",
+          "title_pt": "NASA e parceiros expandem os Acordos",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA will work with many nations in 2027.",
+                "pt": "A NASA trabalhará com diversas nações em 2027."
+              },
+              {
+                "en": "Twenty nations signed in 2026. Now there are 79.",
+                "pt": "Vinte nações assinaram em 2026. Agora são 79."
+              },
+              {
+                "en": "NASA lets partners use the rules on the Moon.",
+                "pt": "A NASA permite que os parceiros apliquem as regras na Lua."
+              },
+              {
+                "en": "NASA announced Moon Base plans in March.",
+                "pt": "A NASA anunciou planos para uma base lunar em março."
+              }
+            ],
+            [
+              {
+                "en": "Partners can send tools on landers in 2027.",
+                "pt": "Os parceiros poderão enviar ferramentas em módulos de pouso em 2027."
+              },
+              {
+                "en": "Four small satellites launched on Artemis II.",
+                "pt": "Quatro pequenos satélites foram lançados na missão Artemis II."
+              },
+              {
+                "en": "NASA, the U.S. Department of State and 30 countries met in Peru.",
+                "pt": "A NASA, o Departamento de Estado dos EUA e 30 países se reuniram no Peru."
+              },
+              {
+                "en": "They discussed lunar missions and working together.",
+                "pt": "Eles discutiram missões lunares e o trabalho conjunto."
+              }
+            ],
+            [
+              {
+                "en": "The work ended at a meeting in Antalya, Türkiye.",
+                "pt": "Os trabalhos foram encerrados em uma reunião em Antália, na Turquia."
+              },
+              {
+                "en": "The Accords help nations explore space safely.",
+                "pt": "Os Acordos ajudam as nações a explorar o espaço com segurança."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "rules",
+              "pt": "regras",
+              "example": "Follow the rules of the game."
+            },
+            {
+              "word": "tools",
+              "pt": "ferramentas",
+              "example": "He uses tools to fix the car."
+            },
+            {
+              "word": "landers",
+              "pt": "módulos de pouso",
+              "example": "The landers touch the ground softly."
+            },
+            {
+              "word": "small",
+              "pt": "pequenos",
+              "example": "I have a small dog."
+            },
+            {
+              "word": "safely",
+              "pt": "com segurança",
+              "example": "Please drive safely."
+            }
+          ],
+          "questions": [
+            {
+              "question": "How many nations signed in 2026?",
+              "options": [
+                "Thirty",
+                "Twenty",
+                "Seventy"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que vinte nações assinaram em 2026."
+            },
+            {
+              "question": "When can partners send tools on landers?",
+              "options": [
+                "In 2026",
+                "In 2028",
+                "In 2027"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que os parceiros podem enviar ferramentas em 2027."
+            },
+            {
+              "question": "How many small satellites launched on Artemis II?",
+              "options": [
+                "Six",
+                "Two",
+                "Four"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que quatro pequenos satélites foram lançados."
+            }
+          ]
+        },
+        "A2": {
+          "title": "More nations joined the Artemis Accords for Moon exploration",
+          "title_pt": "Mais nações aderem aos Acordos Artemis para exploração da Lua",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA says 40% of nations will work with them in 2027.",
+                "pt": "A NASA afirma que 40% das nações trabalharão com a agência em 2027."
+              },
+              {
+                "en": "Twenty nations signed in 2026, so there are 79 partners now.",
+                "pt": "Vinte nações assinaram em 2026, portanto, há 79 parceiros agora."
+              },
+              {
+                "en": "NASA let partners use the ten principles on its Moon Base.",
+                "pt": "A NASA permitiu que os parceiros aplicassem os dez princípios em sua Base Lunar."
+              },
+              {
+                "en": "NASA announced Moon Base plans in March.",
+                "pt": "A NASA anunciou os planos para a Base Lunar em março."
+              }
+            ],
+            [
+              {
+                "en": "NASA invited partners to suggest scientific tools for lunar landers in 2027.",
+                "pt": "A NASA convidou os parceiros a sugerirem ferramentas científicas para pousadores lunares em 2027."
+              },
+              {
+                "en": "Four small satellites from four nations launched on Artemis II.",
+                "pt": "Quatro pequenos satélites de quatro nações foram lançados na missão Artemis II."
+              },
+              {
+                "en": "In May, NASA, the U.S. Department of State and 30 countries met in Peru.",
+                "pt": "Em maio, a NASA, o Departamento de Estado dos EUA e 30 países se reuniram no Peru."
+              },
+              {
+                "en": "Participants discussed lunar missions and how to work together.",
+                "pt": "Os participantes discutiram missões lunares e como trabalhar em conjunto."
+              }
+            ],
+            [
+              {
+                "en": "NASA started training for nations to study living things in space.",
+                "pt": "A NASA iniciou treinamentos para que as nações estudem seres vivos no espaço."
+              },
+              {
+                "en": "The work ended in October at the fifth Artemis Accords meeting in Türkiye.",
+                "pt": "Os trabalhos foram encerrados em outubro na quinta reunião dos Acordos Artemis na Turquia."
+              },
+              {
+                "en": "More than 40 leaders reviewed progress and adopted rules to reduce space debris.",
+                "pt": "Mais de 40 líderes revisaram o progresso e adotaram regras para reduzir detritos espaciais."
+              },
+              {
+                "en": "The Accords are principles to help nations explore space safely.",
+                "pt": "Os Acordos são princípios para ajudar as nações a explorarem o espaço com segurança."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "suggest",
+              "pt": "sugerirem",
+              "example": "Please suggest a good movie for me."
+            },
+            {
+              "word": "tools",
+              "pt": "ferramentas",
+              "example": "He uses many tools to fix the car."
+            },
+            {
+              "word": "landers",
+              "pt": "pousadores",
+              "example": "The small landers arrived on the planet."
+            },
+            {
+              "word": "debris",
+              "pt": "detritos",
+              "example": "The street was full of plastic debris."
+            },
+            {
+              "word": "safely",
+              "pt": "com segurança",
+              "example": "You must drive safely on the road."
+            }
+          ],
+          "questions": [
+            {
+              "question": "How many partners are there now?",
+              "options": [
+                "79",
+                "20",
+                "40"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto afirma que há 79 parceiros agora."
+            },
+            {
+              "question": "When did NASA announce Moon Base plans?",
+              "options": [
+                "In May",
+                "In October",
+                "In March"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que a NASA anunciou os planos em março."
+            },
+            {
+              "question": "Where did NASA and 30 countries meet in May?",
+              "options": [
+                "In the U.S.",
+                "In Peru",
+                "In Türkiye"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que a reunião ocorreu no Peru."
+            }
+          ]
+        },
+        "B1": {
+          "title": "NASA and partners grow the Artemis Accords for lunar exploration",
+          "title_pt": "NASA e parceiros expandem os Acordos Artemis para a exploração lunar",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA says that 40% of the world's nations will work with the agency through the Artemis Accords in 2027.",
+                "pt": "A NASA afirma que 40% das nações do mundo trabalharão com a agência por meio dos Acordos Artemis em 2027."
+              },
+              {
+                "en": "Twenty nations signed the accords in 2026, so the total number of partners reached 79 in December.",
+                "pt": "Vinte nações assinaram os acordos em 2026, fazendo com que o número total de parceiros chegasse a 79 em dezembro."
+              },
+              {
+                "en": "NASA gave partners the chance to use the ten principles on its Moon Base, including debris mitigation, which means cleaning up space trash.",
+                "pt": "A NASA deu aos parceiros a oportunidade de aplicar os dez princípios em sua Base Lunar, incluindo a mitigação de detritos, o que significa a limpeza do lixo espacial."
+              },
+              {
+                "en": "In March, NASA announced plans for a Moon Base and invited all the partners to join.",
+                "pt": "Em março, a NASA anunciou planos para uma Base Lunar e convidou todos os parceiros a participarem."
+              }
+            ],
+            [
+              {
+                "en": "After this, NASA invited partners to send scientific payloads, which are tools for experiments, on lunar landers starting in 2027.",
+                "pt": "Após isso, a NASA convidou os parceiros a enviarem cargas úteis científicas, que são ferramentas para experimentos, em módulos de pouso lunar a partir de 2027."
+              },
+              {
+                "en": "In May, representatives from NASA, the U.S. Department of State and 30 countries met in Peru for a workshop.",
+                "pt": "Em maio, representantes da NASA, do Departamento de Estado dos EUA e de 30 países se reuniram no Peru para um workshop."
+              },
+              {
+                "en": "The participants discussed planned lunar missions and how to work together safely around the Moon.",
+                "pt": "Os participantes discutiram as missões lunares planejadas e como trabalhar juntos com segurança ao redor da Lua."
+              }
+            ],
+            [
+              {
+                "en": "NASA also started special training for nations to design biological investigations, which are studies of living things.",
+                "pt": "A NASA também iniciou um treinamento especial para que as nações projetem investigações biológicas, que são estudos de seres vivos."
+              },
+              {
+                "en": "The work in 2026 ended in October at a meeting in Türkiye.",
+                "pt": "Os trabalhos de 2026 foram encerrados em outubro, em uma reunião na Turquia."
+              },
+              {
+                "en": "More than 40 leaders reviewed progress and adopted recommendations to reduce debris in lunar orbit and on the Moon's surface.",
+                "pt": "Mais de 40 líderes revisaram o progresso e adotaram recomendações para reduzir detritos na órbita lunar e na superfície da Lua."
+              },
+              {
+                "en": "The Artemis Accords are the first principles to help nations work together safely to explore space.",
+                "pt": "Os Acordos Artemis são os primeiros princípios para ajudar as nações a trabalharem juntas com segurança na exploração do espaço."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "debris",
+              "pt": "detritos",
+              "example": "The street was covered in debris after the storm."
+            },
+            {
+              "word": "mitigation",
+              "pt": "mitigação",
+              "example": "The company worked on the mitigation of risks."
+            },
+            {
+              "word": "payloads",
+              "pt": "cargas úteis",
+              "example": "The rocket carries scientific payloads into space."
+            },
+            {
+              "word": "landers",
+              "pt": "módulos de pouso",
+              "example": "The lunar landers touched the surface gently."
+            }
+          ],
+          "questions": [
+            {
+              "question": "How many partners did the Artemis Accords reach in December?",
+              "options": [
+                "79",
+                "20",
+                "40"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto afirma que o número total de parceiros chegou a 79 em dezembro."
+            },
+            {
+              "question": "When can partners start sending scientific payloads on lunar landers?",
+              "options": [
+                "Starting in 2026",
+                "Starting in 2025",
+                "Starting in 2027"
+              ],
+              "answer": 2,
+              "explanation_pt": "A NASA convidou os parceiros a enviarem cargas úteis a partir de 2027."
+            },
+            {
+              "question": "Where did representatives meet in May for a workshop?",
+              "options": [
+                "Türkiye",
+                "USA",
+                "Peru"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que representantes se reuniram no Peru em maio."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

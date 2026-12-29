@@ -1,6 +1,32 @@
 {
   "editions": [
     {
+      "date": "2026-12-29",
+      "articles": [
+        {
+          "id": "why-do-you-procrastinate",
+          "category": "Science",
+          "title": "New study explains why people delay tasks",
+          "source": "Futurity",
+          "url": "https://www.futurity.org/what-drives-procrastination-3356622"
+        },
+        {
+          "id": "resisting-data-centers-a-shared-narrative-among-community",
+          "category": "Technology",
+          "title": "People are fighting against data centers",
+          "source": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+        },
+        {
+          "id": "nasa-artemis-accords-partners-build-momentum-for-lunar",
+          "category": "Science",
+          "title": "More nations joined the Artemis Accords for Moon exploration",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "articles": [
         {
