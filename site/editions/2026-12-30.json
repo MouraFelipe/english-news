@@ -1,0 +1,1114 @@
+{
+  "date": "2026-12-30",
+  "articles": [
+    {
+      "id": "how-romance-author-kit-rocha-turned-a-fandom-into-a-force",
+      "category": "Society",
+      "source": {
+        "name": "Global Voices",
+        "title": "How romance author Kit Rocha turned a fandom into a force for change",
+        "url": "https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change",
+        "author": "Malka Older",
+        "published": "2026-12-29",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "Kit Rocha's community became a force for change",
+          "title_pt": "A comunidade de Kit Rocha tornou-se uma força para a mudança",
+          "paragraphs": [
+            [
+              {
+                "en": "Kit Rocha created a group for readers, authors, and volunteers.",
+                "pt": "Kit Rocha criou um grupo para leitores, autores e voluntários."
+              },
+              {
+                "en": "She made rules for the group.",
+                "pt": "Ela estabeleceu regras para o grupo."
+              },
+              {
+                "en": "The rules say be kind to everyone.",
+                "pt": "As regras dizem para ser gentil com todos."
+              },
+              {
+                "en": "In 2020, the Discord group changed its focus.",
+                "pt": "Em 2020, o grupo do Discord mudou seu foco."
+              }
+            ],
+            [
+              {
+                "en": "They held an auction to raise money.",
+                "pt": "Eles realizaram um leilão para arrecadar dinheiro."
+              },
+              {
+                "en": "They sent 500,000 dollars to groups.",
+                "pt": "Eles enviaram 500.000 dólares para organizações."
+              },
+              {
+                "en": "Rocha helped with voting and whistles.",
+                "pt": "Rocha ajudou com o direito ao voto e com apitos."
+              },
+              {
+                "en": "She helped print and send whistles.",
+                "pt": "Ela ajudou a imprimir e enviar apitos."
+              }
+            ],
+            [
+              {
+                "en": "The books are about politics.",
+                "pt": "Os livros são sobre política."
+              },
+              {
+                "en": "The group looks for ways to help.",
+                "pt": "O grupo busca formas de ajudar."
+              },
+              {
+                "en": "People are surprised by the group.",
+                "pt": "As pessoas se surpreendem com o grupo."
+              },
+              {
+                "en": "They seem out of place.",
+                "pt": "Eles parecem deslocados."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "rules",
+              "pt": "regras",
+              "example": "The school has many rules."
+            },
+            {
+              "word": "kind",
+              "pt": "gentil",
+              "example": "Please be kind to animals."
+            },
+            {
+              "word": "auction",
+              "pt": "leilão",
+              "example": "They sold the car at an auction."
+            },
+            {
+              "word": "raise",
+              "pt": "arrecadar",
+              "example": "We need to raise money for food."
+            },
+            {
+              "word": "whistles",
+              "pt": "apitos",
+              "example": "The referee has two whistles."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Who did Kit Rocha create a group for?",
+              "options": [
+                "doctors and nurses",
+                "readers, authors, and volunteers",
+                "teachers and students"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que ela criou um grupo para leitores, autores e voluntários."
+            },
+            {
+              "question": "When did the Discord group change its focus?",
+              "options": [
+                "In 2019",
+                "In 2020",
+                "In 2021"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que o grupo mudou o foco em 2020."
+            },
+            {
+              "question": "How much money did they send to groups?",
+              "options": [
+                "50,000 dollars",
+                "500,000 dollars",
+                "500,000 euros"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que eles enviaram 500.000 dólares."
+            }
+          ]
+        },
+        "A2": {
+          "title": "How Kit Rocha turned a fandom into activism",
+          "title_pt": "Como Kit Rocha transformou um fandom em ativismo",
+          "paragraphs": [
+            [
+              {
+                "en": "Kit Rocha created a digital community of readers and volunteers.",
+                "pt": "Kit Rocha criou uma comunidade digital de leitores e voluntários."
+              },
+              {
+                "en": "She made rules to make the group a kind place.",
+                "pt": "Ela estabeleceu regras para tornar o grupo um lugar acolhedor."
+              },
+              {
+                "en": "The rules say the group must be respectful and kind.",
+                "pt": "As regras determinam que o grupo deve ser respeitoso e gentil."
+              },
+              {
+                "en": "In 2020, the group changed because of the pandemic.",
+                "pt": "Em 2020, o grupo mudou devido à pandemia."
+              }
+            ],
+            [
+              {
+                "en": "In 2020, Rocha and Milan held an auction to raise money.",
+                "pt": "Em 2020, Rocha e Milan realizaram um leilão para arrecadar fundos."
+              },
+              {
+                "en": "The auction was great, and they sent 500,000 dollars to groups.",
+                "pt": "O leilão foi um sucesso, e eles enviaram 500 mil dólares para organizações."
+              },
+              {
+                "en": "Rocha helped organize the printing and distribution of whistles.",
+                "pt": "Rocha ajudou a organizar a impressão e a distribuição de apitos."
+              },
+              {
+                "en": "Rocha helped organize the 3-D printing and distribution of whistles to fight ICE.",
+                "pt": "Rocha ajudou a organizar a impressão 3D e a distribuição de apitos para combater o ICE."
+              }
+            ],
+            [
+              {
+                "en": "The books are about power, so talking about them was political.",
+                "pt": "Os livros são sobre poder, por isso falar sobre eles era político."
+              },
+              {
+                "en": "Now, the group looks for ways to help others.",
+                "pt": "Agora, o grupo busca formas de ajudar os outros."
+              },
+              {
+                "en": "People are surprised when the romance group helps.",
+                "pt": "As pessoas se surpreendem quando o grupo de romance ajuda."
+              },
+              {
+                "en": "We feel like a curiosity that seems out of place.",
+                "pt": "Sentimo-nos como uma curiosidade que parece fora de lugar."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "rules",
+              "pt": "regras",
+              "example": "Students must follow the school rules."
+            },
+            {
+              "word": "auction",
+              "pt": "leilão",
+              "example": "He bought a painting at the auction."
+            },
+            {
+              "word": "raise",
+              "pt": "arrecadar",
+              "example": "They want to raise money for the school."
+            },
+            {
+              "word": "whistles",
+              "pt": "apitos",
+              "example": "The referee uses whistles during the game."
+            },
+            {
+              "word": "fight",
+              "pt": "combater",
+              "example": "They fight to protect the forest."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What did Kit Rocha create?",
+              "options": [
+                "A small book",
+                "A new school",
+                "A digital community"
+              ],
+              "answer": 2,
+              "explanation_pt": "Kit Rocha criou uma comunidade digital de leitores e voluntários."
+            },
+            {
+              "question": "How much money did they send to groups in 2020?",
+              "options": [
+                "5,000,000 dollars",
+                "500,000 dollars",
+                "50,000 dollars"
+              ],
+              "answer": 1,
+              "explanation_pt": "Eles enviaram 500 mil dólares para organizações."
+            },
+            {
+              "question": "What did Rocha help organize to fight ICE?",
+              "options": [
+                "Printing of posters",
+                "3-D printing of whistles",
+                "Printing of books"
+              ],
+              "answer": 1,
+              "explanation_pt": "Rocha ajudou a organizar a impressão 3D e a distribuição de apitos."
+            }
+          ]
+        },
+        "B1": {
+          "title": "How romance author Kit Rocha built a community for change",
+          "title_pt": "Como a autora de romances Kit Rocha construiu uma comunidade para a mudança",
+          "paragraphs": [
+            [
+              {
+                "en": "Kit Rocha created a digital community of readers and volunteers that works to help people in real life.",
+                "pt": "Kit Rocha criou uma comunidade digital de leitores e voluntários que trabalha para ajudar pessoas na vida real."
+              },
+              {
+                "en": "She chose to create strict rules so the community could be a supportive place for everyone.",
+                "pt": "Ela optou por criar regras rígidas para que a comunidade pudesse ser um lugar de apoio para todos."
+              },
+              {
+                "en": "The rules say that the space must be respectful and cannot include bigotry, which means intolerance.",
+                "pt": "As regras estabelecem que o espaço deve ser respeitoso e não pode incluir preconceito, o que significa intolerância."
+              },
+              {
+                "en": "In 2020, the community changed because the pandemic caused them to use Discord to share many different strategies.",
+                "pt": "Em 2020, a comunidade mudou porque a pandemia os levou a usar o Discord para compartilhar diversas estratégias diferentes."
+              }
+            ],
+            [
+              {
+                "en": "During the 2020 election, Rocha and Courtney Milan decided to hold an auction to raise money for grassroots organizations.",
+                "pt": "Durante a eleição de 2020, Rocha e Courtney Milan decidiram realizar um leilão para arrecadar fundos para organizações de base."
+              },
+              {
+                "en": "The auction was very successful, and the group sent 500,000 dollars to three different organizations.",
+                "pt": "O leilão foi um grande sucesso, e o grupo enviou 500.000 dólares para três organizações diferentes."
+              },
+              {
+                "en": "Rocha helped with Romancing the Vote to support voting rights and also helped distribute anti-ICE whistles.",
+                "pt": "Rocha ajudou com o Romancing the Vote para apoiar o direito ao voto e também ajudou na distribuição de apitos contra o ICE."
+              },
+              {
+                "en": "Rocha helped organize the 3-D printing and the distribution of whistles to fight ICE.",
+                "pt": "Rocha ajudou a organizar a impressão 3D e a distribuição de apitos para combater o ICE."
+              }
+            ],
+            [
+              {
+                "en": "Because the books are about changing corrupt power structures, talking about them was always political.",
+                "pt": "Como os livros são sobre mudar estruturas de poder corruptas, falar sobre eles sempre foi político."
+              },
+              {
+                "en": "Now, the group always looks for ways to use their skills to meet different needs.",
+                "pt": "Agora, o grupo sempre busca formas de usar suas habilidades para atender a diferentes necessidades."
+              },
+              {
+                "en": "People are often surprised when the romance community shows up organized to help with activism.",
+                "pt": "As pessoas costumam se surpreender quando a comunidade de romances aparece organizada para ajudar no ativismo."
+              },
+              {
+                "en": "The group says they are seen as a curiosity because they seem discordant, or out of place.",
+                "pt": "O grupo diz que é visto como uma curiosidade porque parecem discordantes, ou fora de lugar."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "bigotry",
+              "pt": "preconceito",
+              "example": "The community has zero tolerance for bigotry."
+            },
+            {
+              "word": "auction",
+              "pt": "leilão",
+              "example": "She won a beautiful painting at the auction."
+            },
+            {
+              "word": "grassroots",
+              "pt": "de base",
+              "example": "They support many grassroots movements."
+            },
+            {
+              "word": "rights",
+              "pt": "direito",
+              "example": "Everyone deserves basic human rights."
+            },
+            {
+              "word": "whistles",
+              "pt": "apitos",
+              "example": "The referee blew his whistles to stop the game."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What did Kit Rocha create?",
+              "options": [
+                "A small shop",
+                "A book club",
+                "A digital community"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que ela criou uma comunidade digital de leitores e voluntários."
+            },
+            {
+              "question": "How did the community change in 2020?",
+              "options": [
+                "They used Skype",
+                "They used Zoom",
+                "They used Discord"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que a pandemia os levou a usar o Discord."
+            },
+            {
+              "question": "How much money did the group send to organizations?",
+              "options": [
+                "300,000 dollars",
+                "5,000,000 dollars",
+                "500,000 dollars"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que o grupo enviou 500.000 dólares."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wrist-vibrations-could-let-you-feel-virtual-stuff",
+      "category": "Technology",
+      "source": {
+        "name": "Futurity",
+        "title": "Wrist vibrations could let you ‘feel’ virtual stuff",
+        "url": "https://www.futurity.org/wrist-vibrations-extended-reality-3356372",
+        "author": "Alexandra Becker - Rice U.",
+        "published": "2026-12-10",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "Wrist vibrations help you feel things",
+          "title_pt": "Vibrações no pulso ajudam a sentir objetos",
+          "paragraphs": [
+            [
+              {
+                "en": "Researchers study how hand mechanics create touch sensations.",
+                "pt": "Pesquisadores estudam como a mecânica da mão cria sensações de tato."
+              },
+              {
+                "en": "Vibrations on the wrist create touch feelings.",
+                "pt": "Vibrações no pulso criam sensações táteis."
+              },
+              {
+                "en": "They change the vibration to control touch.",
+                "pt": "Eles alteram a vibração para controlar o tato."
+              },
+              {
+                "en": "This helps make tools for digital worlds.",
+                "pt": "Isso ajuda na criação de ferramentas para mundos digitais."
+              }
+            ],
+            [
+              {
+                "en": "Current tools have some problems.",
+                "pt": "As ferramentas atuais apresentam alguns problemas."
+              },
+              {
+                "en": "Vibrations travel through skin and bones.",
+                "pt": "As vibrações viajam através da pele e dos ossos."
+              },
+              {
+                "en": "The waves create touch away from the wrist.",
+                "pt": "As ondas criam sensações de tato longe do pulso."
+              },
+              {
+                "en": "Vibrations travel well at 200 hertz.",
+                "pt": "As vibrações viajam bem a 200 hertz."
+              }
+            ],
+            [
+              {
+                "en": "The vibrations do not get weaker far from the wrist.",
+                "pt": "As vibrações não perdem força longe do pulso."
+              },
+              {
+                "en": "People felt touch in their palm.",
+                "pt": "As pessoas sentiram o tato na palma da mão."
+              },
+              {
+                "en": "The study shows remote touch is possible.",
+                "pt": "O estudo mostra que o toque remoto é possível."
+              },
+              {
+                "en": "Future studies will use models of each person's hand.",
+                "pt": "Estudos futuros usarão modelos da mão de cada pessoa."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "touch",
+              "pt": "tato",
+              "example": "The baby has soft touch."
+            },
+            {
+              "word": "vibrations",
+              "pt": "vibrações",
+              "example": "The phone vibrations are loud."
+            },
+            {
+              "word": "wrist",
+              "pt": "pulso",
+              "example": "He wears a watch on his wrist."
+            },
+            {
+              "word": "tools",
+              "pt": "ferramentas",
+              "example": "We use tools to build houses."
+            },
+            {
+              "word": "skin",
+              "pt": "pele",
+              "example": "Sun is bad for your skin."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What do researchers study?",
+              "options": [
+                "Digital worlds",
+                "Wrist vibrations",
+                "Hand mechanics"
+              ],
+              "answer": 2,
+              "explanation_pt": "Os pesquisadores estudam como a mecânica da mão cria sensações de tato."
+            },
+            {
+              "question": "How do vibrations travel?",
+              "options": [
+                "Through eyes and ears",
+                "Through hair and nails",
+                "Through skin and bones"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que as vibrações viajam através da pele e dos ossos."
+            },
+            {
+              "question": "At what frequency do vibrations travel well?",
+              "options": [
+                "100 hertz",
+                "200 hertz",
+                "300 hertz"
+              ],
+              "answer": 1,
+              "explanation_pt": "As vibrações viajam bem a 200 hertz."
+            }
+          ]
+        },
+        "A2": {
+          "title": "Wrist vibrations can help you feel virtual things",
+          "title_pt": "Vibrações no pulso podem ajudar a sentir objetos virtuais",
+          "paragraphs": [
+            [
+              {
+                "en": "Researchers at Rice University studied how hand mechanics can create touch sensations.",
+                "pt": "Pesquisadores da Universidade Rice estudaram como a mecânica da mão pode criar sensações de tato."
+              },
+              {
+                "en": "Engineers showed that vibrations on the wrist create touch feelings on the hand.",
+                "pt": "Engenheiros demonstraram que vibrações no pulso criam sensações táteis na mão."
+              },
+              {
+                "en": "They changed the frequency and strength to control where people felt touch.",
+                "pt": "Eles alteraram a frequência e a intensidade para controlar onde as pessoas sentiam o toque."
+              },
+              {
+                "en": "This could help make haptic devices that use touch for digital worlds.",
+                "pt": "Isso pode auxiliar na criação de dispositivos hápticos que utilizam o tato para mundos digitais."
+              }
+            ],
+            [
+              {
+                "en": "Old methods had limits because controllers restricted touch and gloves were awkward.",
+                "pt": "Métodos antigos tinham limitações porque os controles restringiam o toque e as luvas eram desconfortáveis."
+              },
+              {
+                "en": "Vibrations travel through the skin, muscles, and bones.",
+                "pt": "As vibrações viajam através da pele, músculos e ossos."
+              },
+              {
+                "en": "The waves grow stronger and create touch away from the wrist.",
+                "pt": "As ondas se intensificam e criam sensações de toque longe do pulso."
+              },
+              {
+                "en": "Models showed vibrations travel well at 200 hertz.",
+                "pt": "Modelos mostraram que as vibrações viajam bem a 200 hertz."
+              }
+            ],
+            [
+              {
+                "en": "The vibrations did not get weaker far from the wrist because the hand amplifies them.",
+                "pt": "As vibrações não perderam força longe do pulso porque a mão as amplifica."
+              },
+              {
+                "en": "Most people felt touch in their palm at certain frequencies.",
+                "pt": "A maioria das pessoas sentiu o toque na palma da mão em certas frequências."
+              },
+              {
+                "en": "The study shows remote touch is possible, but it needs to be more precise.",
+                "pt": "O estudo mostra que o toque remoto é possível, mas precisa ser mais preciso."
+              },
+              {
+                "en": "Future studies will use models of different hands to understand hand structures.",
+                "pt": "Estudos futuros usarão modelos de diferentes mãos para entender as estruturas manuais."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "vibrations",
+              "pt": "vibrações",
+              "example": "The phone vibrations are very strong."
+            },
+            {
+              "word": "wrist",
+              "pt": "pulso",
+              "example": "He wears a watch on his wrist."
+            },
+            {
+              "word": "strength",
+              "pt": "intensidade",
+              "example": "The strength of the wind is high."
+            },
+            {
+              "word": "awkward",
+              "pt": "desconfortáveis",
+              "example": "The big shoes were awkward to wear."
+            },
+            {
+              "word": "skin",
+              "pt": "pele",
+              "example": "Sunlight can burn your skin."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What did researchers study?",
+              "options": [
+                "Old methods",
+                "Digital worlds",
+                "Hand mechanics"
+              ],
+              "answer": 2,
+              "explanation_pt": "Os pesquisadores estudaram a mecânica da mão para criar sensações de tato."
+            },
+            {
+              "question": "How do engineers control where people feel touch?",
+              "options": [
+                "By changing frequency and strength",
+                "By using gloves",
+                "By using controllers"
+              ],
+              "answer": 0,
+              "explanation_pt": "Eles alteram a frequência e a intensidade para controlar o toque."
+            },
+            {
+              "question": "Why did old methods have limits?",
+              "options": [
+                "Skin and bones",
+                "Controllers and gloves",
+                "Models and waves"
+              ],
+              "answer": 1,
+              "explanation_pt": "Os métodos antigos tinham limites porque os controles restringiam o toque e as luvas eram desconfortáveis."
+            }
+          ]
+        },
+        "B1": {
+          "title": "Wrist vibrations can make you feel virtual objects",
+          "title_pt": "Vibrações no pulso podem fazer você sentir objetos virtuais",
+          "paragraphs": [
+            [
+              {
+                "en": "Researchers at Rice University are studying how the natural mechanics, or physical structure, of the hand can create touch.",
+                "pt": "Pesquisadores da Universidade Rice estão estudando como a mecânica natural, ou estrutura física, da mão pode criar o tato."
+              },
+              {
+                "en": "Rice engineers and Meta Reality Labs showed that vibrations at the wrist create tactile sensations, which are feelings of touch, on the hand.",
+                "pt": "Engenheiros da Rice e da Meta Reality Labs mostraram que vibrações no pulso criam sensações táteis na mão."
+              },
+              {
+                "en": "By changing the speed and strength of these vibrations, they can control where people feel touch.",
+                "pt": "Ao alterar a velocidade e a intensidade dessas vibrações, eles conseguem controlar onde as pessoas sentem o toque."
+              },
+              {
+                "en": "These findings could help create haptic devices, which are tools that use physical touch, for digital worlds.",
+                "pt": "Essas descobertas podem ajudar na criação de dispositivos hápticos, que são ferramentas que utilizam o tato físico, para mundos digitais."
+              }
+            ],
+            [
+              {
+                "en": "Old methods have problems because controllers limit where you feel touch and gloves are difficult to use.",
+                "pt": "Métodos antigos apresentam problemas porque os controles limitam onde você sente o toque e as luvas são difíceis de usar."
+              },
+              {
+                "en": "When vibrations start at the wrist, the energy travels through the skin, muscles, and bones.",
+                "pt": "Quando as vibrações começam no pulso, a energia percorre a pele, os músculos e os ossos."
+              },
+              {
+                "en": "These waves can grow stronger in some areas, so people feel touch away from the wrist.",
+                "pt": "Essas ondas podem se intensificar em certas áreas, fazendo com que as pessoas sintam o toque longe do pulso."
+              },
+              {
+                "en": "Computer models showed that vibrations travel well at 200 hertz, which matched the real tests.",
+                "pt": "Modelos computacionais mostraram que as vibrações se propagam bem a 200 hertz, o que coincidiu com os testes reais."
+              }
+            ],
+            [
+              {
+                "en": "Surprisingly, vibrations did not always get weaker far from the wrist because the hand's structure amplifies them.",
+                "pt": "Surpreendentemente, as vibrações nem sempre enfraqueciam longe do pulso, pois a estrutura da mão as amplifica."
+              },
+              {
+                "en": "Most people felt the sensations in their palm when the vibrations were between 150 and 300 hertz.",
+                "pt": "A maioria das pessoas sentiu as sensações na palma da mão quando as vibrações estavam entre 150 e 300 hertz."
+              },
+              {
+                "en": "The study shows that remote touch is possible, but researchers need to make it more precise.",
+                "pt": "O estudo mostra que o toque remoto é possível, mas os pesquisadores precisam torná-lo mais preciso."
+              },
+              {
+                "en": "Future studies will use models of different hands to understand how hand structures change things.",
+                "pt": "Estudos futuros utilizarão modelos de diferentes mãos para entender como as estruturas manuais alteram o processo."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "vibrations",
+              "pt": "vibrações",
+              "example": "The phone vibrations woke him up."
+            },
+            {
+              "word": "wrist",
+              "pt": "pulso",
+              "example": "She wears a watch on her wrist."
+            },
+            {
+              "word": "tactile",
+              "pt": "táteis",
+              "example": "The fabric has a tactile texture."
+            },
+            {
+              "word": "gloves",
+              "pt": "luvas",
+              "example": "You should wear gloves in the snow."
+            },
+            {
+              "word": "skin",
+              "pt": "pele",
+              "example": "Sunscreen protects your skin."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What are researchers studying to create touch?",
+              "options": [
+                "Natural mechanics of the hand",
+                "Metal sensors",
+                "Digital gloves"
+              ],
+              "answer": 0,
+              "explanation_pt": "Os pesquisadores estudam a mecânica natural da mão para criar o tato."
+            },
+            {
+              "question": "Why are old methods problematic?",
+              "options": [
+                "They are too expensive",
+                "Controllers and gloves have limits",
+                "They are too small"
+              ],
+              "answer": 1,
+              "explanation_pt": "Métodos antigos têm problemas porque controles limitam o toque e luvas são difíceis de usar."
+            },
+            {
+              "question": "How does the energy travel when vibrations start at the wrist?",
+              "options": [
+                "Through blood and nerves",
+                "Through skin, muscles, and bones",
+                "Through air and heat"
+              ],
+              "answer": 1,
+              "explanation_pt": "A energia percorre a pele, os músculos e os ossos."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "counting-down-to-2027-three",
+      "category": "Science",
+      "source": {
+        "name": "NASA",
+        "title": "Counting Down to 2027: Three",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
+        "author": "",
+        "published": "2026-12-29",
+        "license": "domínio público",
+        "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "The Holuhraun eruption ended",
+          "title_pt": "O fim da erupção de Holuhraun",
+          "paragraphs": [
+            [
+              {
+                "en": "Icelandic authorities said the eruption ended.",
+                "pt": "As autoridades islandesas informaram que a erupção chegou ao fim."
+              },
+              {
+                "en": "The eruption made a large lava field.",
+                "pt": "A erupção formou um grande campo de lava."
+              },
+              {
+                "en": "The lava is 10 to 14 meters thick.",
+                "pt": "A lava tem de 10 a 14 metros de espessura."
+              },
+              {
+                "en": "The eruption made a field and craters.",
+                "pt": "A erupção criou um campo e várias crateras."
+              }
+            ],
+            [
+              {
+                "en": "Snow covered the land, but the lava was warm.",
+                "pt": "A neve cobriu o terreno, mas a lava estava quente."
+              },
+              {
+                "en": "New rock is black and lava is orange.",
+                "pt": "A rocha nova é preta e a lava é laranja."
+              },
+              {
+                "en": "A new lake will form from melting water.",
+                "pt": "Um novo lago se formará a partir do degelo."
+              },
+              {
+                "en": "Lava stopped, but it might start again.",
+                "pt": "A lava parou, mas pode recomeçar."
+              }
+            ],
+            [
+              {
+                "en": "A scientist says the caldera is rising.",
+                "pt": "Um cientista afirma que a caldeira está subindo."
+              },
+              {
+                "en": "NASA used infrared and red light to show lava temperature.",
+                "pt": "A NASA utilizou luz infravermelha e vermelha para mostrar a temperatura da lava."
+              },
+              {
+                "en": "This light helps us see through the steam and gas.",
+                "pt": "Essa luz ajuda a enxergar através do vapor e dos gases."
+              },
+              {
+                "en": "Landsat 8 took two images of the lava.",
+                "pt": "O Landsat 8 capturou duas imagens da lava."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "eruption",
+              "pt": "erupção",
+              "example": "The volcano eruption was very big."
+            },
+            {
+              "word": "thick",
+              "pt": "espessura",
+              "example": "This book is very thick."
+            },
+            {
+              "word": "melting",
+              "pt": "degelo",
+              "example": "The melting ice is cold."
+            },
+            {
+              "word": "rising",
+              "pt": "subindo",
+              "example": "The sun is rising now."
+            },
+            {
+              "word": "steam",
+              "pt": "vapor",
+              "example": "The steam is from the water."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What did the eruption make?",
+              "options": [
+                "A lava field",
+                "A new forest",
+                "A big mountain"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que a erupção formou um grande campo de lava."
+            },
+            {
+              "question": "What color is the new rock?",
+              "options": [
+                "Black",
+                "White",
+                "Green"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto afirma que a rocha nova é preta."
+            },
+            {
+              "question": "What will form from melting water?",
+              "options": [
+                "A new lake",
+                "A new river",
+                "A new ocean"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que um novo lago se formará a partir do degelo."
+            }
+          ]
+        },
+        "A2": {
+          "title": "The end of the Holuhraun eruption in Iceland",
+          "title_pt": "O fim da erupção de Holuhraun na Islândia",
+          "paragraphs": [
+            [
+              {
+                "en": "Icelandic authorities said the eruption ended in February 2015.",
+                "pt": "As autoridades islandesas informaram que a erupção terminou em fevereiro de 2015."
+              },
+              {
+                "en": "The eruption made a lava field of 85 square kilometers.",
+                "pt": "A erupção criou um campo de lava de 85 quilômetros quadrados."
+              },
+              {
+                "en": "The lava field is 10 to 14 meters thick.",
+                "pt": "O campo de lava tem de 10 a 14 metros de espessura."
+              },
+              {
+                "en": "The eruption made a lava field and craters.",
+                "pt": "A erupção formou um campo de lava e crateras."
+              }
+            ],
+            [
+              {
+                "en": "In April 2015, snow covered the land, but the lava was warm.",
+                "pt": "Em abril de 2015, a neve cobriu a terra, mas a lava estava quente."
+              },
+              {
+                "en": "New basaltic rock is black and fresh lava is orange.",
+                "pt": "A nova rocha basáltica é preta e a lava fresca é laranja."
+              },
+              {
+                "en": "A new lake will likely form from water melting off the glacier.",
+                "pt": "É provável que um novo lago se forme a partir do degelo da geleira."
+              },
+              {
+                "en": "Lava stopped flowing, but it might start again.",
+                "pt": "O fluxo de lava parou, mas pode recomeçar."
+              }
+            ],
+            [
+              {
+                "en": "A volcanologist said the rising caldera is a sign that magma is collecting.",
+                "pt": "Um vulcanologista disse que a elevação da caldeira é um sinal de que o magma está se acumulando."
+              },
+              {
+                "en": "NASA used different lights to show the lava temperature.",
+                "pt": "A NASA utilizou diferentes tipos de luz para mostrar a temperatura da lava."
+              },
+              {
+                "en": "This light makes it easy to see the steam and gas.",
+                "pt": "Essa luz facilita a visualização do vapor e dos gases."
+              },
+              {
+                "en": "Landsat 8 captured two false-color images of the lava field.",
+                "pt": "O Landsat 8 capturou duas imagens em falsa cor do campo de lava."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "eruption",
+              "pt": "erupção",
+              "example": "The volcano eruption was very loud."
+            },
+            {
+              "word": "lava field",
+              "pt": "campo de lava",
+              "example": "The lava field is very large."
+            },
+            {
+              "word": "thick",
+              "pt": "espessura",
+              "example": "This book is very thick."
+            },
+            {
+              "word": "basaltic rock",
+              "pt": "rocha basáltica",
+              "example": "The ground is made of basaltic rock."
+            },
+            {
+              "word": "glacier",
+              "pt": "geleira",
+              "example": "The glacier is made of ice."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When did the eruption end?",
+              "options": [
+                "In April 2015",
+                "In February 2015",
+                "In January 2015"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que a erupção terminou em fevereiro de 2015."
+            },
+            {
+              "question": "How thick is the lava field?",
+              "options": [
+                "20 to 25 meters",
+                "10 to 14 meters",
+                "5 to 8 meters"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto afirma que o campo de lava tem de 10 a 14 metros de espessura."
+            },
+            {
+              "question": "What color is fresh lava?",
+              "options": [
+                "Red",
+                "Orange",
+                "Black"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que a lava fresca é laranja."
+            }
+          ]
+        },
+        "B1": {
+          "title": "The end of the Holuhraun eruption in Iceland",
+          "title_pt": "O fim da erupção de Holuhraun na Islândia",
+          "paragraphs": [
+            [
+              {
+                "en": "Icelandic authorities said that the eruption ended on February 28, 2015.",
+                "pt": "As autoridades islandesas informaram que a erupção terminou em 28 de fevereiro de 2015."
+              },
+              {
+                "en": "The eruption produced a lava field, which is a large area of melted rock, covering 85 square kilometers.",
+                "pt": "A erupção gerou um campo de lava, uma grande área de rocha derretida, cobrindo 85 quilômetros quadrados."
+              },
+              {
+                "en": "The field is 10 to 14 meters thick, and almost 1.4 cubic kilometers of lava came from the Earth.",
+                "pt": "O campo tem de 10 a 14 metros de espessura, e quase 1,4 quilômetro cúbico de lava saiu da Terra."
+              },
+              {
+                "en": "The eruption created a lava field and several craters, so local authorities are naming these features now.",
+                "pt": "A erupção criou um campo de lava e várias crateras, por isso as autoridades locais estão nomeando essas formações agora."
+              }
+            ],
+            [
+              {
+                "en": "In April 2015, snow covered the land, but the black lava field stayed warm so snow did not stay.",
+                "pt": "Em abril de 2015, a neve cobriu a terra, mas o campo de lava negra permaneceu aquecido, de modo que a neve não ficou."
+              },
+              {
+                "en": "New basaltic rock, which is a dark volcanic rock, is black and fresh lava is bright orange.",
+                "pt": "A nova rocha basáltica, que é uma rocha vulcânica escura, é preta, e a lava fresca é laranja brilhante."
+              },
+              {
+                "en": "A new lake will probably form when water from the nearby Vatnajökull glacier melts in the summer.",
+                "pt": "Um novo lago provavelmente se formará quando a água do glaciar Vatnajökull, próximo dali, derreter no verão."
+              },
+              {
+                "en": "Fresh lava has stopped flowing from Holuhraun, but it is possible that the activity could start again.",
+                "pt": "A lava fresca parou de fluir de Holuhraun, mas é possível que a atividade recomece."
+              }
+            ],
+            [
+              {
+                "en": "A volcanologist says that the caldera, a large volcanic crater, is rising because magma is collecting again.",
+                "pt": "Um vulcanologista afirma que a caldeira, uma grande cratera vulcânica, está subindo porque o magma está se acumulando novamente."
+              },
+              {
+                "en": "NASA used different types of light to show how the temperature of the lava changes.",
+                "pt": "A NASA utilizou diferentes tipos de luz para mostrar como a temperatura da lava muda."
+              },
+              {
+                "en": "This light combination makes it easier to see through the steam and gas rising from the fissure.",
+                "pt": "Essa combinação de luz facilita a visualização através do vapor e dos gases que sobem da fissura."
+              },
+              {
+                "en": "The Operational Land Imager on Landsat 8 captured two false-color images of the Holuhraun lava field.",
+                "pt": "O Operational Land Imager do Landsat 8 capturou duas imagens em falsa cor do campo de lava de Holuhraun."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "eruption",
+              "pt": "erupção",
+              "example": "The volcano eruption was very loud."
+            },
+            {
+              "word": "lava field",
+              "pt": "campo de lava",
+              "example": "The lava field looks like black rock."
+            },
+            {
+              "word": "thick",
+              "pt": "espessura",
+              "example": "This book is very thick."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When did the eruption end?",
+              "options": [
+                "February 28, 2014",
+                "February 28, 2016",
+                "February 28, 2015"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que a erupção terminou em 28 de fevereiro de 2015."
+            },
+            {
+              "question": "How thick is the lava field?",
+              "options": [
+                "10 to 14 meters",
+                "20 to 25 meters",
+                "5 to 8 meters"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto afirma que o campo tem de 10 a 14 metros de espessura."
+            },
+            {
+              "question": "Why did the snow not stay on the lava field?",
+              "options": [
+                "The field stayed warm",
+                "The sun was hot",
+                "The wind was strong"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que o campo de lava permaneceu aquecido."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
