@@ -1,0 +1,1096 @@
+{
+  "date": "2026-12-31",
+  "articles": [
+    {
+      "id": "a-community-fighting-over-lithium-mining-in-portugal-is",
+      "category": "Environment",
+      "source": {
+        "name": "Global Voices",
+        "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+        "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies",
+        "author": "Fernanda Canofre",
+        "published": "2026-12-30",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "People use social media to find allies against mining",
+          "title_pt": "Pessoas usam redes sociais para encontrar aliados contra a mineração",
+          "paragraphs": [
+            [
+              {
+                "en": "People use social media to find allies.",
+                "pt": "Pessoas usam as redes sociais para encontrar aliados."
+              },
+              {
+                "en": "A Portuguese person in England told them.",
+                "pt": "Um português na Inglaterra os contou."
+              },
+              {
+                "en": "They started an association in 2018.",
+                "pt": "Eles fundaram uma associação em 2018."
+              },
+              {
+                "en": "Mining starts in 2027.",
+                "pt": "A mineração começa em 2027."
+              }
+            ],
+            [
+              {
+                "en": "In December 2026, many people answered a poll.",
+                "pt": "Em dezembro de 2026, muitas pessoas responderam a uma enquete."
+              },
+              {
+                "en": "A march is planned for February 2027.",
+                "pt": "Uma marcha está planejada para fevereiro de 2027."
+              },
+              {
+                "en": "They use Instagram to share information.",
+                "pt": "Eles usam o Instagram para compartilhar informações."
+              },
+              {
+                "en": "They use WhatsApp to plan protests.",
+                "pt": "Eles usam o WhatsApp para planejar protestos."
+              }
+            ],
+            [
+              {
+                "en": "The EU called the project strategic.",
+                "pt": "A União Europeia classificou o projeto como estratégico."
+              },
+              {
+                "en": "The projects use much water.",
+                "pt": "Os projetos consomem muita água."
+              },
+              {
+                "en": "The area might change into a mining region.",
+                "pt": "A área pode se transformar em uma região mineradora."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "allies",
+              "pt": "aliados",
+              "example": "They are good allies."
+            },
+            {
+              "word": "mining",
+              "pt": "mineração",
+              "example": "The mining is big."
+            },
+            {
+              "word": "poll",
+              "pt": "enquete",
+              "example": "Answer the poll now."
+            },
+            {
+              "word": "share",
+              "pt": "compartilhar",
+              "example": "I share the photo."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When did they start an association?",
+              "options": [
+                "In 2027",
+                "In 2026",
+                "In 2018"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que eles começaram uma associação em 2018."
+            },
+            {
+              "question": "When does mining start?",
+              "options": [
+                "In 2028",
+                "In 2026",
+                "In 2027"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que a mineração começa em 2027."
+            },
+            {
+              "question": "How do they share information?",
+              "options": [
+                "Twitter",
+                "Instagram",
+                "Facebook"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que eles usam o Instagram para compartilhar informações."
+            }
+          ]
+        },
+        "A2": {
+          "title": "A community in Portugal uses social media to fight lithium mining",
+          "title_pt": "Comunidade em Portugal usa redes sociais para combater a mineração de lítio",
+          "paragraphs": [
+            [
+              {
+                "en": "A community in Portugal uses social media to find new allies against lithium mining.",
+                "pt": "Uma comunidade em Portugal utiliza as redes sociais para encontrar novos aliados contra a mineração de lítio."
+              },
+              {
+                "en": "People in Covas do Barroso heard about mining from a Portuguese person in England.",
+                "pt": "Moradores de Covas do Barroso souberam sobre a mineração por meio de um português que vive na Inglaterra."
+              },
+              {
+                "en": "In early 2018, they started an association to fight the project.",
+                "pt": "No início de 2018, eles criaram uma associação para combater o projeto."
+              },
+              {
+                "en": "Mining starts in 2027, so social media helped their struggle become famous.",
+                "pt": "Como a mineração começa em 2027, as redes sociais ajudaram a dar visibilidade à luta deles."
+              }
+            ],
+            [
+              {
+                "en": "In December 2026, officials opened a poll, and more than 21,400 people answered.",
+                "pt": "Em dezembro de 2026, autoridades abriram uma enquete, e mais de 21.400 pessoas responderam."
+              },
+              {
+                "en": "A national march is planned for February 6, 2027, in Lisbon.",
+                "pt": "Uma marcha nacional está planejada para o dia 6 de fevereiro de 2027, em Lisboa."
+              },
+              {
+                "en": "Gomes says the group uses Instagram to share information with 60,000 followers.",
+                "pt": "Gomes afirma que o grupo usa o Instagram para compartilhar informações com 60.000 seguidores."
+              },
+              {
+                "en": "They use WhatsApp groups to plan protests with other groups.",
+                "pt": "Eles utilizam grupos de WhatsApp para planejar protestos com outros grupos."
+              }
+            ],
+            [
+              {
+                "en": "The company says the European Union called the project strategic.",
+                "pt": "A empresa afirma que a União Europeia classificou o projeto como estratégico."
+              },
+              {
+                "en": "The three projects could use 6 million liters of water daily.",
+                "pt": "Os três projetos podem consumir 6 milhões de litros de água diariamente."
+              },
+              {
+                "en": "The movement says the area might change from farming to mining.",
+                "pt": "O movimento afirma que a região pode deixar de ser uma área agrícola para se tornar uma área de mineração."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "allies",
+              "pt": "aliados",
+              "example": "The two countries are allies."
+            },
+            {
+              "word": "mining",
+              "pt": "mineração",
+              "example": "The mining company is very big."
+            },
+            {
+              "word": "struggle",
+              "pt": "luta",
+              "example": "The struggle for peace is important."
+            },
+            {
+              "word": "poll",
+              "pt": "enquete",
+              "example": "The poll asks for your opinion."
+            },
+            {
+              "word": "followers",
+              "pt": "seguidores",
+              "example": "She has many followers on Instagram."
+            }
+          ],
+          "questions": [
+            {
+              "question": "How did the people in Covas do Barroso hear about the mining?",
+              "options": [
+                "From a Portuguese person in England",
+                "From a local government official",
+                "From a news report online"
+              ],
+              "answer": 0,
+              "explanation_pt": "Eles souberam da mineração por meio de um português que vive na Inglaterra."
+            },
+            {
+              "question": "When will the mining start?",
+              "options": [
+                "In 2026",
+                "In 2028",
+                "In 2027"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que a mineração começa em 2027."
+            },
+            {
+              "question": "How many people answered the poll in December 2026?",
+              "options": [
+                "More than 12,400",
+                "More than 21,000",
+                "More than 21,400"
+              ],
+              "answer": 2,
+              "explanation_pt": "Mais de 21.400 pessoas responderam à enquete."
+            }
+          ]
+        },
+        "B1": {
+          "title": "Community in Portugal fights lithium mining using social media",
+          "title_pt": "Comunidade em Portugal combate mineração de lítio por meio das redes sociais",
+          "paragraphs": [
+            [
+              {
+                "en": "A community in Portugal is using social media to find new supporters for their fight against lithium mining.",
+                "pt": "Uma comunidade em Portugal está usando as redes sociais para encontrar novos apoiadores para sua luta contra a mineração de lítio."
+              },
+              {
+                "en": "The people in Covas do Barroso learned about a possible lithium mining project from a Portuguese person in England.",
+                "pt": "Os moradores de Covas do Barroso souberam de um possível projeto de mineração de lítio por meio de um português que vive na Inglaterra."
+              },
+              {
+                "en": "In early 2018, they decided to oppose the project and started the association Unidos em Defesa de Covas do Barroso.",
+                "pt": "No início de 2018, eles decidiram se opor ao projeto e fundaram a associação Unidos em Defesa de Covas do Barroso."
+              },
+              {
+                "en": "Because mining operations will start in 2027, their local struggle has gained national attention through social media.",
+                "pt": "Como as operações de mineração devem começar em 2027, a luta local ganhou atenção nacional por meio das redes sociais."
+              }
+            ],
+            [
+              {
+                "en": "In December 2026, officials opened a poll for public consultation, and over 21,400 people responded to it.",
+                "pt": "Em dezembro de 2026, autoridades abriram uma enquete para consulta pública, e mais de 21.400 pessoas responderam."
+              },
+              {
+                "en": "A national march called “Barroso goes to the capital” is scheduled for February 6, 2027, in Lisbon.",
+                "pt": "Uma marcha nacional chamada “Barroso vai à capital” está programada para o dia 6 de fevereiro de 2027, em Lisboa."
+              },
+              {
+                "en": "Gomes says the organization uses its Instagram page, which has over 60,000 followers, to share information.",
+                "pt": "Gomes afirma que a organização utiliza sua página no Instagram, que possui mais de 60.000 seguidores, para compartilhar informações."
+              },
+              {
+                "en": "They also use WhatsApp groups to coordinate protest actions with other movements and organizations.",
+                "pt": "Eles também utilizam grupos de WhatsApp para coordenar ações de protesto com outros movimentos e organizações."
+              }
+            ],
+            [
+              {
+                "en": "Savannah, the company that owns the mining rights, says it is important to separate environmental evaluations from personal opinions.",
+                "pt": "A Savannah, empresa detentora dos direitos de mineração, afirma que é importante separar as avaliações ambientais de opiniões pessoais."
+              },
+              {
+                "en": "The company's website says the European Union classified the project as strategic, which means it is important for the EU.",
+                "pt": "O site da empresa afirma que a União Europeia classificou o projeto como estratégico, o que significa que ele é importante para a UE."
+              },
+              {
+                "en": "The three strategic projects could use up to 6 million liters of water every day.",
+                "pt": "Os três projetos estratégicos podem consumir até 6 milhões de litros de água por dia."
+              },
+              {
+                "en": "The movement says the region might change from an agricultural and pastoral area into a mining area.",
+                "pt": "O movimento afirma que a região pode deixar de ser uma área agrícola e de pastagem para se tornar uma área de mineração."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "mining",
+              "pt": "mineração",
+              "example": "Coal mining is a dangerous job."
+            },
+            {
+              "word": "oppose",
+              "pt": "se opor",
+              "example": "They oppose the new law."
+            },
+            {
+              "word": "struggle",
+              "pt": "luta",
+              "example": "It was a long struggle for peace."
+            },
+            {
+              "word": "poll",
+              "pt": "enquete",
+              "example": "The poll shows what people want."
+            },
+            {
+              "word": "rights",
+              "pt": "direitos",
+              "example": "Everyone has human rights."
+            }
+          ],
+          "questions": [
+            {
+              "question": "How did the community learn about the lithium project?",
+              "options": [
+                "From a Portuguese person in England",
+                "From a news report",
+                "From a local official"
+              ],
+              "answer": 0,
+              "explanation_pt": "A comunidade soube do projeto por meio de um português na Inglaterra."
+            },
+            {
+              "question": "How many people responded to the public consultation poll?",
+              "options": [
+                "Over 21,400",
+                "Over 60,000",
+                "Over 6,000"
+              ],
+              "answer": 0,
+              "explanation_pt": "Mais de 21.400 pessoas responderam à enquete de consulta pública."
+            },
+            {
+              "question": "What social media platform does the organization use to share information?",
+              "options": [
+                "Facebook",
+                "Twitter",
+                "Instagram"
+              ],
+              "answer": 2,
+              "explanation_pt": "A organização usa o Instagram para compartilhar informações."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "team-finds-eyes-in-unexpected-places-in-the-brain",
+      "category": "Science",
+      "source": {
+        "name": "Futurity",
+        "title": "Team finds ‘eyes’ in unexpected places in the brain",
+        "url": "https://www.futurity.org/brain-visual-information-3357142",
+        "author": "Georgia Tech",
+        "published": "2026-12-30",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "Scientists find visual information in unexpected brain areas",
+          "title_pt": "Cientistas encontram informações visuais em áreas inesperadas do cérebro",
+          "paragraphs": [
+            [
+              {
+                "en": "Lien and Haider found visual details in frontal brain areas.",
+                "pt": "Lien e Haider encontraram detalhes visuais em áreas frontais do cérebro."
+              },
+              {
+                "en": "The signals came from movement areas.",
+                "pt": "Os sinais vieram de áreas de movimento."
+              },
+              {
+                "en": "The information was very detailed.",
+                "pt": "A informação era muito detalhada."
+              },
+              {
+                "en": "The detail was very surprising.",
+                "pt": "O nível de detalhe foi muito surpreendente."
+              }
+            ],
+            [
+              {
+                "en": "They recorded brain cells in mice.",
+                "pt": "Eles registraram células cerebrais em camundongos."
+              },
+              {
+                "en": "Ten percent of neurons responded.",
+                "pt": "Dez por cento dos neurônios responderam."
+              },
+              {
+                "en": "The cells were sensitive like the retina.",
+                "pt": "As células eram sensíveis como a retina."
+              },
+              {
+                "en": "The first stage sent the strongest signals.",
+                "pt": "O primeiro estágio enviou os sinais mais fortes."
+              }
+            ],
+            [
+              {
+                "en": "AI uses skip connections to move information.",
+                "pt": "A IA utiliza conexões de salto para mover informações."
+              },
+              {
+                "en": "Brains might use skip connections too.",
+                "pt": "O cérebro também pode utilizar conexões de salto."
+              },
+              {
+                "en": "This research can help AI and brains.",
+                "pt": "Esta pesquisa pode ajudar a IA e o entendimento do cérebro."
+              },
+              {
+                "en": "Several organizations supported this research.",
+                "pt": "Diversas organizações apoiaram esta pesquisa."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "brain",
+              "pt": "cérebro",
+              "example": "The brain is very important."
+            },
+            {
+              "word": "mice",
+              "pt": "camundongos",
+              "example": "The mice eat cheese."
+            },
+            {
+              "word": "skip",
+              "pt": "salto",
+              "example": "They skip the difficult part."
+            },
+            {
+              "word": "research",
+              "pt": "pesquisa",
+              "example": "The research is new."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Where did Lien and Haider find visual details?",
+              "options": [
+                "The retina",
+                "Movement areas",
+                "Frontal brain areas"
+              ],
+              "answer": 2,
+              "explanation_pt": "Eles encontraram detalhes visuais em áreas frontais do cérebro."
+            },
+            {
+              "question": "What animals did they use for the study?",
+              "options": [
+                "Cats",
+                "Dogs",
+                "Mice"
+              ],
+              "answer": 2,
+              "explanation_pt": "Eles registraram células cerebrais em camundongos."
+            },
+            {
+              "question": "How many neurons responded to the signals?",
+              "options": [
+                "One hundred percent",
+                "Fifty percent",
+                "Ten percent"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que dez por cento dos neurônios responderam."
+            }
+          ]
+        },
+        "A2": {
+          "title": "Scientists find visual information in new brain areas",
+          "title_pt": "Cientistas encontram informações visuais em novas áreas do cérebro",
+          "paragraphs": [
+            [
+              {
+                "en": "Lien and Haider found visual information in new parts of the brain.",
+                "pt": "Lien e Haider encontraram informações visuais em novas partes do cérebro."
+              },
+              {
+                "en": "The signals came from areas for movement and attention.",
+                "pt": "Os sinais vieram de áreas de movimento e atenção."
+              },
+              {
+                "en": "The researchers found very detailed visual information.",
+                "pt": "Os pesquisadores encontraram informações visuais muito detalhadas."
+              },
+              {
+                "en": "The most surprising thing was the amount of detail.",
+                "pt": "O mais surpreendente foi a quantidade de detalhes."
+              }
+            ],
+            [
+              {
+                "en": "The researchers recorded brain cells in mice.",
+                "pt": "Os pesquisadores registraram células cerebrais em camundongos."
+              },
+              {
+                "en": "About 10% of the cells responded to visual stimuli.",
+                "pt": "Cerca de 10% das células responderam a estímulos visuais."
+              },
+              {
+                "en": "The cells were sensitive like the retina.",
+                "pt": "As células eram sensíveis como a retina."
+              },
+              {
+                "en": "The strongest part of the signals came from the first stage of vision.",
+                "pt": "A parte mais forte dos sinais veio do primeiro estágio da visão."
+              }
+            ],
+            [
+              {
+                "en": "In AI, skip connections move information directly from early layers to later layers.",
+                "pt": "Na IA, conexões de salto (skip connections) movem informações diretamente das camadas iniciais para as camadas posteriores."
+              },
+              {
+                "en": "Haider says that brains might use skip connections too.",
+                "pt": "Haider diz que os cérebros também podem usar conexões de salto."
+              },
+              {
+                "en": "This research helps us understand biological and artificial intelligence.",
+                "pt": "Esta pesquisa nos ajuda a entender a inteligência biológica e artificial."
+              },
+              {
+                "en": "The National Institutes of Health and the Simons Foundation helped.",
+                "pt": "Os Institutos Nacionais de Saúde e a Simons Foundation ajudaram."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "brain",
+              "pt": "cérebro",
+              "example": "The brain is very important."
+            },
+            {
+              "word": "attention",
+              "pt": "atenção",
+              "example": "Please pay attention to the teacher."
+            },
+            {
+              "word": "mice",
+              "pt": "camundongos",
+              "example": "The mice are eating cheese."
+            },
+            {
+              "word": "stimuli",
+              "pt": "estímulos",
+              "example": "The lights are new stimuli."
+            },
+            {
+              "word": "layers",
+              "pt": "camadas",
+              "example": "The cake has many layers."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Where did the signals come from?",
+              "options": [
+                "areas for hearing and smell",
+                "areas for sleep and rest",
+                "areas for movement and attention"
+              ],
+              "answer": 2,
+              "explanation_pt": "Os sinais vieram de áreas de movimento e atenção."
+            },
+            {
+              "question": "What animals did the researchers study?",
+              "options": [
+                "dogs",
+                "mice",
+                "cats"
+              ],
+              "answer": 1,
+              "explanation_pt": "Os pesquisadores registraram células cerebrais em camundongos."
+            },
+            {
+              "question": "How many cells responded to visual stimuli?",
+              "options": [
+                "About 50%",
+                "About 10%",
+                "About 90%"
+              ],
+              "answer": 1,
+              "explanation_pt": "Cerca de 10% das células responderam a estímulos visuais."
+            }
+          ]
+        },
+        "B1": {
+          "title": "Scientists find unexpected visual information in the brain",
+          "title_pt": "Cientistas encontram informações visuais inesperadas no cérebro",
+          "paragraphs": [
+            [
+              {
+                "en": "Researchers led by Lien and Haider found detailed visual information in parts of the brain not usually linked to sight.",
+                "pt": "Pesquisadores liderados por Lien e Haider encontraram informações visuais detalhadas em partes do cérebro que não costumam estar ligadas à visão."
+              },
+              {
+                "en": "The signals came from frontal regions, which are areas that control movement and attention.",
+                "pt": "Os sinais vieram de regiões frontais, que são áreas que controlam o movimento e a atenção."
+              },
+              {
+                "en": "The researchers discovered that these frontal areas contain very detailed visual information.",
+                "pt": "Os pesquisadores descobriram que essas áreas frontais contêm informações visuais muito detalhadas."
+              },
+              {
+                "en": "The most surprising thing was how much detail the information kept.",
+                "pt": "O mais surpreendente foi o nível de detalhamento que a informação manteve."
+              }
+            ],
+            [
+              {
+                "en": "The researchers recorded neurons, or brain cells, in mice while they looked at simple visual things.",
+                "pt": "Os pesquisadores registraram neurônios, ou células cerebrais, em camundongos enquanto eles olhavam para estímulos visuais simples."
+              },
+              {
+                "en": "About 10% of the neurons responded only when something appeared in a specific part of the view.",
+                "pt": "Cerca de 10% dos neurônios respondiam apenas quando algo aparecia em uma parte específica do campo de visão."
+              },
+              {
+                "en": "The sensitivity of these neurons is similar to the retina, which is the part of the eye.",
+                "pt": "A sensibilidade desses neurônios é semelhante à da retina, que é a parte do olho."
+              },
+              {
+                "en": "The strongest signals came directly from V1, the first stage of visual processing in the brain.",
+                "pt": "Os sinais mais fortes vieram diretamente do V1, o primeiro estágio do processamento visual no cérebro."
+              }
+            ],
+            [
+              {
+                "en": "In modern AI, skip connections allow information to move directly from early stages to later layers.",
+                "pt": "Na IA moderna, as conexões de salto (skip connections) permitem que a informação se mova diretamente dos estágios iniciais para as camadas posteriores."
+              },
+              {
+                "en": "Haider says that biological intelligence might also use these skip connections.",
+                "pt": "Haider afirma que a inteligência biológica também pode usar essas conexões de salto."
+              },
+              {
+                "en": "This research can help people understand biological intelligence and provide insights for artificial intelligence.",
+                "pt": "Esta pesquisa pode ajudar as pessoas a entenderem a inteligência biológica e fornecer insights para a inteligência artificial."
+              },
+              {
+                "en": "The National Institutes of Health and the Simons Foundation supported this research.",
+                "pt": "Os Institutos Nacionais de Saúde e a Fundação Simons apoiaram esta pesquisa."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "led",
+              "pt": "liderados",
+              "example": "The team was led by a young doctor."
+            },
+            {
+              "word": "sight",
+              "pt": "visão",
+              "example": "He lost his sight in an accident."
+            },
+            {
+              "word": "skip connections",
+              "pt": "conexões de salto",
+              "example": "The programmer used skip connections in the code."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What did researchers find in the frontal regions of the brain?",
+              "options": [
+                "Movement and attention",
+                "Detailed visual information",
+                "Simple visual signals"
+              ],
+              "answer": 1,
+              "explanation_pt": "Os pesquisadores encontraram informações visuais detalhadas nas regiões frontais."
+            },
+            {
+              "question": "How did the researchers record the brain cells?",
+              "options": [
+                "In birds",
+                "In humans",
+                "In mice"
+              ],
+              "answer": 2,
+              "explanation_pt": "Os pesquisadores registraram os neurônios em camundongos."
+            },
+            {
+              "question": "Where did the strongest signals come from?",
+              "options": [
+                "From the retina",
+                "From the frontal areas",
+                "Directly from V1"
+              ],
+              "answer": 2,
+              "explanation_pt": "Os sinais mais fortes vieram diretamente do V1."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nasas-artemis-iii-short-stack-tanking-test-countdown",
+      "category": "Science",
+      "source": {
+        "name": "NASA",
+        "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+        "author": "Antonia Jaramillo",
+        "published": "2026-12-30",
+        "license": "domínio público",
+        "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "NASA plans a rocket test",
+          "title_pt": "NASA planeja teste de foguete",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA will test the rocket in January.",
+                "pt": "A NASA testará o foguete em janeiro."
+              },
+              {
+                "en": "The rocket has no spacecraft.",
+                "pt": "O foguete não possui espaçonave."
+              },
+              {
+                "en": "The test helps the teams.",
+                "pt": "O teste auxilia as equipes."
+              },
+              {
+                "en": "Teams put cold fuel in the rocket.",
+                "pt": "As equipes abastecem o foguete com combustível frio."
+              }
+            ],
+            [
+              {
+                "en": "Engineers check for leaks.",
+                "pt": "Engenheiros verificam possíveis vazamentos."
+              },
+              {
+                "en": "The launch sequencer changes to an automated one to make systems safe.",
+                "pt": "O sequenciador de lançamento muda para um sistema automatizado para garantir a segurança dos sistemas."
+              },
+              {
+                "en": "The teams reset the clock.",
+                "pt": "As equipes reiniciam a contagem regressiva."
+              },
+              {
+                "en": "They test a way to stop contamination in the cold pipes.",
+                "pt": "Eles testam uma forma de evitar a contaminação nos tubos criogênicos."
+              }
+            ],
+            [
+              {
+                "en": "The teams practice backup plans.",
+                "pt": "As equipes praticam planos de contingência."
+              },
+              {
+                "en": "The team arrives at their stations.",
+                "pt": "A equipe chega aos seus postos."
+              },
+              {
+                "en": "The clock starts.",
+                "pt": "A contagem regressiva começa."
+              },
+              {
+                "en": "The clock stops for a pause.",
+                "pt": "O cronômetro para para uma pausa planejada."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "rocket",
+              "pt": "foguete",
+              "example": "The rocket goes to space."
+            },
+            {
+              "word": "spacecraft",
+              "pt": "espaçonave",
+              "example": "The spacecraft is very big."
+            },
+            {
+              "word": "leaks",
+              "pt": "vazamentos",
+              "example": "The water leaks from the pipe."
+            },
+            {
+              "word": "pipes",
+              "pt": "tubos",
+              "example": "The water flows through the pipes."
+            },
+            {
+              "word": "backup plans",
+              "pt": "planos de contingência",
+              "example": "We always have backup plans."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When will the rocket test happen?",
+              "options": [
+                "In December",
+                "In January",
+                "In February"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que o teste será em janeiro."
+            },
+            {
+              "question": "Does the rocket have a spacecraft?",
+              "options": [
+                "No",
+                "Maybe",
+                "Yes"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto afirma que o foguete não possui espaçonave."
+            },
+            {
+              "question": "What do engineers check for?",
+              "options": [
+                "Leaks",
+                "Noise",
+                "Fuel"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que os engenheiros verificam vazamentos."
+            }
+          ]
+        },
+        "A2": {
+          "title": "NASA plans a rocket test in January",
+          "title_pt": "NASA planeja um teste de foguete em janeiro",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA might test the rocket by filling it with fuel on January 6.",
+                "pt": "A NASA poderá testar o foguete abastecendo-o com combustível no dia 6 de janeiro."
+              },
+              {
+                "en": "The rocket has a core and two boosters, but no spacecraft.",
+                "pt": "O foguete possui um estágio central e dois propulsores, mas não tem uma espaçonave."
+              },
+              {
+                "en": "The test helps teams check the rocket and improve their work.",
+                "pt": "O teste ajuda as equipes a verificar o foguete e a melhorar seus procedimentos."
+              },
+              {
+                "en": "Teams will put cold fuel into the rocket to test new parts.",
+                "pt": "As equipes colocarão combustível frio no foguete para testar novas peças."
+              }
+            ],
+            [
+              {
+                "en": "Engineers will check for leaks to keep the fuel inside.",
+                "pt": "Engenheiros verificarão vazamentos para manter o combustível no interior."
+              },
+              {
+                "en": "At T-30 seconds, a computer takes control to make the systems safe.",
+                "pt": "Em T-30 segundos, um computador assume o controle para garantir a segurança dos sistemas."
+              },
+              {
+                "en": "The teams reset the clock to T-10 minutes for more tests.",
+                "pt": "As equipes reiniciam a contagem regressiva para T-10 minutos para realizar mais testes."
+              },
+              {
+                "en": "They will test a method to stop contamination in the cold pipes.",
+                "pt": "Eles testarão um método para evitar a contaminação nos tubos criogênicos."
+              }
+            ],
+            [
+              {
+                "en": "The teams will practice plans for when problems happen.",
+                "pt": "As equipes praticarão planos de contingência para quando surgirem problemas."
+              },
+              {
+                "en": "The team arrived at their stations 32 hours and 50 minutes before liftoff.",
+                "pt": "A equipe chegou aos seus postos 32 horas e 50 minutos antes do lançamento."
+              },
+              {
+                "en": "The countdown clock started 32 hours and 40 minutes before liftoff.",
+                "pt": "A contagem regressiva começou 32 horas e 40 minutos antes do lançamento."
+              },
+              {
+                "en": "There is a planned pause for 1 hour and 45 minutes.",
+                "pt": "Há uma pausa planejada de 1 hora e 45 minutos."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "boosters",
+              "pt": "propulsores",
+              "example": "The rocket uses extra boosters to fly higher."
+            },
+            {
+              "word": "spacecraft",
+              "pt": "espaçonave",
+              "example": "The spacecraft travels to the moon."
+            },
+            {
+              "word": "leaks",
+              "pt": "vazamentos",
+              "example": "Water leaks from the old pipe."
+            },
+            {
+              "word": "pipes",
+              "pt": "tubos",
+              "example": "The water flows through the pipes."
+            },
+            {
+              "word": "liftoff",
+              "pt": "lançamento",
+              "example": "The plane prepares for liftoff."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When might NASA test the rocket?",
+              "options": [
+                "January 16",
+                "January 10",
+                "January 6"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o teste pode ocorrer no dia 6 de janeiro."
+            },
+            {
+              "question": "What is missing from the rocket?",
+              "options": [
+                "A core",
+                "A spacecraft",
+                "A booster"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto afirma que o foguete não tem uma espaçonave."
+            },
+            {
+              "question": "What will engineers check for?",
+              "options": [
+                "Fuel",
+                "Parts",
+                "Leaks"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que os engenheiros verificarão vazamentos."
+            }
+          ]
+        },
+        "B1": {
+          "title": "NASA plans a rocket test for January 6",
+          "title_pt": "NASA planeja teste de foguete para 6 de janeiro",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA teams will perform a tanking test, which means filling the rocket with fuel, on or after January 6.",
+                "pt": "As equipes da NASA realizarão um teste de abastecimento, ou seja, o preenchimento do foguete com combustível, no dia 6 de janeiro ou após essa data."
+              },
+              {
+                "en": "This short stack rocket includes the core stage and two boosters, but it does not have the Orion spacecraft.",
+                "pt": "Este foguete de empilhamento curto inclui o estágio central e dois propulsores, mas não possui a espaçonave Orion."
+              },
+              {
+                "en": "This test is an opportunity to check the rocket and the ground systems to improve launch procedures.",
+                "pt": "Este teste é uma oportunidade para verificar o foguete e os sistemas terrestres para aprimorar os procedimentos de lançamento."
+              },
+              {
+                "en": "Teams will load the core stage with very cold fuel to test new parts called quick disconnect interfaces.",
+                "pt": "As equipes carregarão o estágio central com combustível muito frio para testar novas peças chamadas interfaces de desconexão rápida."
+              }
+            ],
+            [
+              {
+                "en": "Engineers will check for leaks at the interfaces to ensure any leakage stays within safe, allowed limits.",
+                "pt": "Os engenheiros verificarão se há vazamentos nas interfaces para garantir que qualquer escape permaneça dentro dos limites seguros e permitidos."
+              },
+              {
+                "en": "At T-30 seconds, the ground launch sequencer changes to an automated system to make everything safe.",
+                "pt": "Em T-30 segundos, o sequenciador de lançamento terrestre muda para um sistema automatizado para garantir a segurança de tudo."
+              },
+              {
+                "en": "After the T-30 second cutoff, the teams reset the clock to T-10 minutes for more tests.",
+                "pt": "Após a interrupção de T-30 segundos, as equipes reiniciam o cronômetro para T-10 minutos para realizar mais testes."
+              },
+              {
+                "en": "This includes a test of the cryogenic lines, which are pipes for very cold liquids, to prevent contamination.",
+                "pt": "Isso inclui um teste nas linhas criogênicas, que são tubulações para líquidos muito frios, para evitar contaminação."
+              }
+            ],
+            [
+              {
+                "en": "The teams will also practice contingency operations, which are plans for when things go wrong.",
+                "pt": "As equipes também praticarão operações de contingência, que são planos para quando algo der errado."
+              },
+              {
+                "en": "The launch team arrives at their stations 32 hours and 50 minutes before the scheduled liftoff.",
+                "pt": "A equipe de lançamento chega às suas estações 32 horas e 50 minutos antes do lançamento programado."
+              },
+              {
+                "en": "The countdown clock starts 32 hours and 40 minutes before the rocket is supposed to lift off.",
+                "pt": "A contagem regressiva começa 32 horas e 40 minutos antes do horário previsto para o foguete decolar."
+              },
+              {
+                "en": "A built-in hold, which is a planned pause, lasts for 1 hour and 45 minutes.",
+                "pt": "Uma pausa programada, que é uma interrupção planejada, dura 1 hora e 45 minutos."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "tanking",
+              "pt": "abastecimento",
+              "example": "The ship is tanking for its long journey."
+            },
+            {
+              "word": "boosters",
+              "pt": "propulsores",
+              "example": "The rocket uses boosters to go higher."
+            },
+            {
+              "word": "leaks",
+              "pt": "vazamentos",
+              "example": "We need to fix the leaks in the pipe."
+            },
+            {
+              "word": "cutoff",
+              "pt": "interrupção",
+              "example": "The power cutoff happened very suddenly."
+            },
+            {
+              "word": "liftoff",
+              "pt": "lançamento",
+              "example": "The plane prepared for liftoff on the runway."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What will the teams do on or after January 6?",
+              "options": [
+                "A launch test",
+                "A tanking test",
+                "A flight test"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que as equipes realizarão um teste de abastecimento."
+            },
+            {
+              "question": "What is missing from this short stack rocket?",
+              "options": [
+                "The two boosters",
+                "The core stage",
+                "The Orion spacecraft"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que o foguete não possui a espaçonave Orion."
+            },
+            {
+              "question": "Why will engineers check the interfaces?",
+              "options": [
+                "To ensure safe leakage limits",
+                "To check fuel temperature",
+                "To test new engines"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que os engenheiros verificarão vazamentos para garantir limites seguros."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

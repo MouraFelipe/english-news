@@ -1,6 +1,32 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "articles": [
+        {
+          "id": "a-community-fighting-over-lithium-mining-in-portugal-is",
+          "category": "Environment",
+          "title": "A community in Portugal uses social media to fight lithium mining",
+          "source": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies"
+        },
+        {
+          "id": "team-finds-eyes-in-unexpected-places-in-the-brain",
+          "category": "Science",
+          "title": "Scientists find visual information in new brain areas",
+          "source": "Futurity",
+          "url": "https://www.futurity.org/brain-visual-information-3357142"
+        },
+        {
+          "id": "nasas-artemis-iii-short-stack-tanking-test-countdown",
+          "category": "Science",
+          "title": "NASA plans a rocket test in January",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "articles": [
         {
