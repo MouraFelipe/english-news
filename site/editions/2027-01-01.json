@@ -1,0 +1,1096 @@
+{
+  "date": "2027-01-01",
+  "articles": [
+    {
+      "id": "preserving-the-past-shaping-the-future-narendra-raj-prasais",
+      "category": "Culture",
+      "source": {
+        "name": "Global Voices",
+        "title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+        "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature",
+        "author": "Sangita Swechcha",
+        "published": "2026-12-31",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "Narendra Raj Prasai is a writer",
+          "title_pt": "Narendra Raj Prasai é escritor",
+          "paragraphs": [
+            [
+              {
+                "en": "Narendra Raj Prasai is a writer from Nepal. He was born in 1955.",
+                "pt": "Narendra Raj Prasai é um escritor do Nepal. Ele nasceu em 1955."
+              },
+              {
+                "en": "He wrote many books and articles.",
+                "pt": "Ele escreveu muitos livros e artigos."
+              },
+              {
+                "en": "His mother inspired his writing.",
+                "pt": "Sua mãe o inspirou a escrever."
+              },
+              {
+                "en": "He wrote about famous people.",
+                "pt": "Ele escreveu sobre pessoas famosas."
+              }
+            ],
+            [
+              {
+                "en": "He started groups to help Nepali literature.",
+                "pt": "Ele fundou grupos para ajudar a literatura nepalesa."
+              },
+              {
+                "en": "He helped start a conference for professors.",
+                "pt": "Ele ajudou a criar uma conferência para professores."
+              },
+              {
+                "en": "The conference aimed to create a history of the language.",
+                "pt": "A conferência tinha como objetivo criar uma história da língua."
+              },
+              {
+                "en": "The academy needs more money for big projects.",
+                "pt": "A academia precisa de mais dinheiro para grandes projetos."
+              }
+            ],
+            [
+              {
+                "en": "In 2022, the bank made special coins.",
+                "pt": "Em 2022, o banco fabricou moedas especiais."
+              },
+              {
+                "en": "The bank honored a literary group with these coins.",
+                "pt": "O banco homenageou um grupo literário com essas moedas."
+              },
+              {
+                "en": "It is our job to record history.",
+                "pt": "É nosso dever registrar a história."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "writer",
+              "pt": "escritor",
+              "example": "She is a famous writer."
+            },
+            {
+              "word": "born",
+              "pt": "nasceu",
+              "example": "The baby was born today."
+            },
+            {
+              "word": "inspired",
+              "pt": "inspirou",
+              "example": "Music inspired the artist."
+            },
+            {
+              "word": "aimed",
+              "pt": "tinha como objetivo",
+              "example": "The plan aimed to help."
+            },
+            {
+              "word": "honored",
+              "pt": "homenageou",
+              "example": "They honored the hero."
+            }
+          ],
+          "questions": [
+            {
+              "question": "Who is Narendra Raj Prasai?",
+              "options": [
+                "A doctor",
+                "A teacher",
+                "A writer"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que Narendra Raj Prasai é um escritor."
+            },
+            {
+              "question": "What inspired his writing?",
+              "options": [
+                "His books",
+                "His mother",
+                "His father"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que a mãe dele o inspirou a escrever."
+            },
+            {
+              "question": "What was the goal of the conference?",
+              "options": [
+                "Create a language history",
+                "Write many books",
+                "Teach new students"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que a conferência tinha como objetivo criar uma história da língua."
+            }
+          ]
+        },
+        "A2": {
+          "title": "The life of Nepali writer Narendra Raj Prasai",
+          "title_pt": "A vida do escritor nepalês Narendra Raj Prasai",
+          "paragraphs": [
+            [
+              {
+                "en": "Narendra Raj Prasai is a famous writer from Nepal. He was born in 1955.",
+                "pt": "Narendra Raj Prasai é um escritor famoso do Nepal. Ele nasceu em 1955."
+              },
+              {
+                "en": "He wrote and edited 96 books and often wrote articles about famous people.",
+                "pt": "Ele escreveu e editou 96 livros e frequentemente escrevia artigos sobre pessoas famosas."
+              },
+              {
+                "en": "His mother inspired him to become a writer.",
+                "pt": "Sua mãe o inspirou a se tornar escritor."
+              },
+              {
+                "en": "He wrote many books about the lives of famous people.",
+                "pt": "Ele escreveu muitos livros sobre a vida de pessoas famosas."
+              }
+            ],
+            [
+              {
+                "en": "He started groups to help Nepali literature.",
+                "pt": "Ele fundou grupos para ajudar a literatura nepalesa."
+              },
+              {
+                "en": "He helped start a conference for professors from Nepal and India.",
+                "pt": "Ele ajudou a criar uma conferência para professores do Nepal e da Índia."
+              },
+              {
+                "en": "The conference aimed to show the history of the Nepali language.",
+                "pt": "A conferência tinha como objetivo mostrar a história da língua nepalesa."
+              },
+              {
+                "en": "Nai Academy does not have enough money for big work.",
+                "pt": "A Nai Academy não tem dinheiro suficiente para grandes trabalhos."
+              }
+            ],
+            [
+              {
+                "en": "He said the government did not take strong steps to help Nepali writers.",
+                "pt": "Ele disse que o governo não tomou medidas firmes para ajudar os escritores nepaleses."
+              },
+              {
+                "en": "In 2022, the bank made special coins with the Nai Academy logo.",
+                "pt": "Em 2022, o banco fabricou moedas especiais com o logotipo da Nai Academy."
+              },
+              {
+                "en": "It was the first time the bank made coins for a literary group.",
+                "pt": "Foi a primeira vez que o banco fabricou moedas para um grupo literário."
+              },
+              {
+                "en": "He says they must write down history.",
+                "pt": "Ele diz que eles devem registrar a história."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "writer",
+              "pt": "escritor",
+              "example": "She is a famous writer."
+            },
+            {
+              "word": "edited",
+              "pt": "editou",
+              "example": "He edited the new book."
+            },
+            {
+              "word": "articles",
+              "pt": "artigos",
+              "example": "I read many articles online."
+            },
+            {
+              "word": "aimed",
+              "pt": "tinha como objetivo",
+              "example": "The project aimed to help kids."
+            },
+            {
+              "word": "steps",
+              "pt": "medidas",
+              "example": "We must take small steps."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When was Narendra Raj Prasai born?",
+              "options": [
+                "In 1975",
+                "In 1955",
+                "In 1965"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que ele nasceu em 1955."
+            },
+            {
+              "question": "What inspired him to become a writer?",
+              "options": [
+                "His teacher",
+                "His mother",
+                "His father"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que a mãe dele o inspirou."
+            },
+            {
+              "question": "What was the goal of the conference?",
+              "options": [
+                "Teach Nepali literature",
+                "Help Nepali professors",
+                "Show Nepali language history"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o objetivo era mostrar a história da língua nepalesa."
+            }
+          ]
+        },
+        "B1": {
+          "title": "The life and work of Nepali writer Narendra Raj Prasai",
+          "title_pt": "A vida e a obra do escritor nepalês Narendra Raj Prasai",
+          "paragraphs": [
+            [
+              {
+                "en": "Narendra Raj Prasai is a famous Nepali writer and critic who was born in 1955.",
+                "pt": "Narendra Raj Prasai é um famoso escritor e crítico nepalês, nascido em 1955."
+              },
+              {
+                "en": "He has written or edited 96 books and published over 850 articles, often writing about famous cultural figures.",
+                "pt": "Ele escreveu ou editou 96 livros e publicou mais de 850 artigos, escrevendo frequentemente sobre figuras culturais famosas."
+              },
+              {
+                "en": "His mother, Bhagiratha Prasai, was the person who inspired him to write.",
+                "pt": "Sua mãe, Bhagiratha Prasai, foi a pessoa que o inspirou a escrever."
+              },
+              {
+                "en": "He spent much of his career writing about the lives of important Nepali writers and cultural figures.",
+                "pt": "Ele passou grande parte de sua carreira escrevendo sobre a vida de importantes escritores e figuras culturais do Nepal."
+              }
+            ],
+            [
+              {
+                "en": "He started several organisations, like Nai Academy, to protect and promote Nepali literature.",
+                "pt": "Ele fundou diversas organizações, como a Nai Academy, para proteger e promover a literatura nepalesa."
+              },
+              {
+                "en": "He helped start a conference for university professors from Nepal and India.",
+                "pt": "Ele ajudou a fundar uma conferência para professores universitários do Nepal e da Índia."
+              },
+              {
+                "en": "The conference aimed to create a complete history of the Nepali language.",
+                "pt": "A conferência tinha como objetivo criar uma história completa da língua nepalesa."
+              },
+              {
+                "en": "Nai Academy does not have enough money for these large projects.",
+                "pt": "A Nai Academy não possui recursos financeiros suficientes para esses grandes projetos."
+              }
+            ],
+            [
+              {
+                "en": "He says the government needs to take action, but they have not done it.",
+                "pt": "Ele afirma que o governo precisa tomar providências, mas eles não o fizeram."
+              },
+              {
+                "en": "In 2022, the bank made 10,000 special coins with the Nai Academy logo.",
+                "pt": "Em 2022, o banco cunhou 10.000 moedas especiais com o logotipo da Nai Academy."
+              },
+              {
+                "en": "This was the first time the bank made coins to honour a literary institution.",
+                "pt": "Esta foi a primeira vez que o banco produziu moedas para homenagear uma instituição literária."
+              },
+              {
+                "en": "He says that it is their responsibility to record history.",
+                "pt": "Ele afirma que é responsabilidade deles registrar a história."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "aimed",
+              "pt": "tinha como objetivo",
+              "example": "The project aimed to help poor children."
+            },
+            {
+              "word": "language",
+              "pt": "língua",
+              "example": "Learning a new language is very useful."
+            },
+            {
+              "word": "enough",
+              "pt": "suficientes",
+              "example": "I do not have enough time to finish."
+            },
+            {
+              "word": "action",
+              "pt": "providências",
+              "example": "The police must take action immediately."
+            },
+            {
+              "word": "honour",
+              "pt": "homenagear",
+              "example": "The city wants to honour the brave soldier."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When was Narendra Raj Prasai born?",
+              "options": [
+                "In 1975",
+                "In 1965",
+                "In 1955"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que ele nasceu em 1955."
+            },
+            {
+              "question": "Who inspired him to write?",
+              "options": [
+                "His teacher",
+                "His mother",
+                "His friend"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que sua mãe o inspirou a escrever."
+            },
+            {
+              "question": "What was the goal of the conference?",
+              "options": [
+                "Create a history of the Nepali language",
+                "Promote Nepali writers",
+                "Protect Nepali literature"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que o objetivo era criar uma história completa da língua nepalesa."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "can-ai-spot-cancer-in-dogs",
+      "category": "Science",
+      "source": {
+        "name": "Futurity",
+        "title": "Can AI spot cancer in dogs?",
+        "url": "https://www.futurity.org/ai-lymphoma-dogs-3357122",
+        "author": "Texas A&M University",
+        "published": "2026-12-30",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "AI shows promise in finding lymphoma in dogs",
+          "title_pt": "IA mostra potencial para identificar linfoma em cães",
+          "paragraphs": [
+            [
+              {
+                "en": "Researchers use AI and phones to help find lymphoma in dogs.",
+                "pt": "Pesquisadores utilizam IA e celulares para ajudar a identificar linfoma em cães."
+              },
+              {
+                "en": "AI might help find lymphoma in dogs.",
+                "pt": "A IA pode ajudar a encontrar linfoma em cães."
+              },
+              {
+                "en": "The team trained an AI to see cells.",
+                "pt": "A equipe treinou uma IA para identificar células."
+              },
+              {
+                "en": "The AI identified lymphoma in all test samples.",
+                "pt": "A IA identificou linfoma em todas as amostras de teste."
+              }
+            ],
+            [
+              {
+                "en": "The researchers used samples with extra tests.",
+                "pt": "Os pesquisadores utilizaram amostras com testes complementares."
+              },
+              {
+                "en": "The team took photos of slides with phones.",
+                "pt": "A equipe tirou fotos de lâminas com celulares."
+              },
+              {
+                "en": "The AI counted cells and made mistakes.",
+                "pt": "A IA contou as células e cometeu erros."
+              },
+              {
+                "en": "Chu says the AI is not perfect yet.",
+                "pt": "Chu afirma que a IA ainda não é perfeita."
+              }
+            ],
+            [
+              {
+                "en": "The AI helps specialists see cells.",
+                "pt": "A IA ajuda especialistas a visualizar células."
+              },
+              {
+                "en": "The AI looks at many cells.",
+                "pt": "A IA analisa diversas células."
+              },
+              {
+                "en": "Chu hopes the AI helps specialists.",
+                "pt": "Chu espera que a IA ajude os especialistas."
+              },
+              {
+                "en": "The system needs more tests first.",
+                "pt": "O sistema precisa de mais testes primeiro."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "researchers",
+              "pt": "pesquisadores",
+              "example": "Researchers study the stars."
+            },
+            {
+              "word": "lymphoma",
+              "pt": "linfoma",
+              "example": "The doctor checks for lymphoma."
+            },
+            {
+              "word": "samples",
+              "pt": "amostras",
+              "example": "The lab needs more samples."
+            },
+            {
+              "word": "slides",
+              "pt": "lâminas",
+              "example": "The scientist looks at the slides."
+            },
+            {
+              "word": "mistakes",
+              "pt": "erros",
+              "example": "He makes small mistakes."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What do researchers use to find lymphoma?",
+              "options": [
+                "Cars and planes",
+                "Dogs and cats",
+                "AI and phones"
+              ],
+              "answer": 2,
+              "explanation_pt": "Os pesquisadores usam IA e celulares para ajudar a identificar o linfoma."
+            },
+            {
+              "question": "How did the team take photos of the slides?",
+              "options": [
+                "With phones",
+                "With cameras",
+                "With computers"
+              ],
+              "answer": 0,
+              "explanation_pt": "A equipe tirou fotos das lâminas usando celulares."
+            },
+            {
+              "question": "Does the AI work perfectly?",
+              "options": [
+                "Yes",
+                "No",
+                "Always"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que a IA ainda não é perfeita."
+            }
+          ]
+        },
+        "A2": {
+          "title": "AI shows promise in finding lymphoma in dogs",
+          "title_pt": "IA apresenta potencial para identificar linfoma em cães",
+          "paragraphs": [
+            [
+              {
+                "en": "Researchers at Texas A&M studied how AI could help find lymphoma.",
+                "pt": "Pesquisadores da Texas A&M estudaram como a IA poderia ajudar a encontrar o linfoma."
+              },
+              {
+                "en": "The researchers say AI can help find lymphoma in dogs.",
+                "pt": "Os pesquisadores afirmam que a IA pode ajudar a identificar o linfoma em cães."
+              },
+              {
+                "en": "The team trained an AI to see cells in dog samples.",
+                "pt": "A equipe treinou uma IA para identificar células em amostras de cães."
+              },
+              {
+                "en": "The AI correctly identified lymphoma and non-lymphoma in all test samples.",
+                "pt": "A IA identificou corretamente casos de linfoma e não linfoma em todas as amostras de teste."
+              }
+            ],
+            [
+              {
+                "en": "The team used two smartphones to take photos of the slides.",
+                "pt": "A equipe utilizou dois smartphones para tirar fotos das lâminas."
+              },
+              {
+                "en": "The AI counted cells in the samples, even when it made some mistakes.",
+                "pt": "A IA contou as células nas amostras, mesmo quando cometeu alguns erros."
+              },
+              {
+                "en": "Chu said the AI worked well, but it could not find all types of lymphoma.",
+                "pt": "Chu afirmou que a IA funcionou bem, mas que ainda não consegue identificar todos os tipos de linfoma."
+              }
+            ],
+            [
+              {
+                "en": "The AI can help specialists judge the mix of cells more easily.",
+                "pt": "A IA pode ajudar especialistas a analisar a mistura de células com mais facilidade."
+              },
+              {
+                "en": "The AI can look at many cells to help the specialist.",
+                "pt": "A IA pode examinar muitas células para auxiliar o especialista."
+              },
+              {
+                "en": "Chu hopes the AI helps specialists focus on difficult cases.",
+                "pt": "Chu espera que a IA ajude os especialistas a focarem em casos difíceis."
+              },
+              {
+                "en": "The system needs more tests with different diseases before use.",
+                "pt": "O sistema precisa de mais testes com diferentes doenças antes de ser utilizado."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "lymphoma",
+              "pt": "linfoma",
+              "example": "The doctor is checking for lymphoma."
+            },
+            {
+              "word": "samples",
+              "pt": "amostras",
+              "example": "The lab needs more blood samples."
+            },
+            {
+              "word": "slides",
+              "pt": "lâminas",
+              "example": "The scientist looks at the slides."
+            },
+            {
+              "word": "mistakes",
+              "pt": "erros",
+              "example": "He made some mistakes in the test."
+            },
+            {
+              "word": "mix",
+              "pt": "mistura",
+              "example": "The mix of colors is beautiful."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What did researchers study?",
+              "options": [
+                "How AI helps find lymphoma",
+                "How AI helps dogs",
+                "How AI helps doctors"
+              ],
+              "answer": 0,
+              "explanation_pt": "Os pesquisadores estudaram como a IA pode ajudar a encontrar o linfoma."
+            },
+            {
+              "question": "How did the team take photos of the slides?",
+              "options": [
+                "With one camera",
+                "With many computers",
+                "With two smartphones"
+              ],
+              "answer": 2,
+              "explanation_pt": "A equipe utilizou dois smartphones para tirar as fotos."
+            },
+            {
+              "question": "Can the AI find all types of lymphoma?",
+              "options": [
+                "No",
+                "Sometimes",
+                "Yes"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que a IA não consegue identificar todos os tipos de linfoma."
+            }
+          ]
+        },
+        "B1": {
+          "title": "AI can help diagnose lymphoma in dogs",
+          "title_pt": "IA pode ajudar no diagnóstico de linfoma em cães",
+          "paragraphs": [
+            [
+              {
+                "en": "Researchers at Texas A&M are studying how artificial intelligence can help identify lymphoma, a type of cancer, using smartphone images.",
+                "pt": "Pesquisadores da Texas A&M estão estudando como a inteligência artificial pode ajudar a identificar o linfoma, um tipo de câncer, por meio de imagens de smartphone."
+              },
+              {
+                "en": "The researchers report that AI shows promise in diagnosing lymphoma, which is a type of cancer.",
+                "pt": "Os pesquisadores relatam que a IA é promissora no diagnóstico do linfoma, que é um tipo de câncer."
+              },
+              {
+                "en": "The team trained an AI system to recognize individual cells in images of dog lymph nodes.",
+                "pt": "A equipe treinou um sistema de IA para reconhecer células individuais em imagens de linfonodos de cães."
+              },
+              {
+                "en": "By calculating the proportions of different-sized white blood cells, the system correctly identified lymphoma in all test samples.",
+                "pt": "Ao calcular as proporções de glóbulos brancos de diferentes tamanhos, o sistema identificou corretamente o linfoma em todas as amostras de teste."
+              }
+            ],
+            [
+              {
+                "en": "The researchers chose samples that had both cell assessments and extra tests to confirm the results.",
+                "pt": "Os pesquisadores escolheram amostras que possuíam tanto avaliações celulares quanto testes extras para confirmar os resultados."
+              },
+              {
+                "en": "The team used two smartphones to take photos of microscope slides and labeled the cells for training.",
+                "pt": "A equipe utilizou dois smartphones para tirar fotos de lâminas de microscópio e rotulou as células para o treinamento."
+              },
+              {
+                "en": "The AI assessed the mix of cells in each sample by counting them, even if it made mistakes.",
+                "pt": "A IA avaliou a mistura de células em cada amostra por meio da contagem, mesmo que tenha cometido erros."
+              },
+              {
+                "en": "Chu says the results show potential, but the system cannot diagnose every type of lymphoma yet.",
+                "pt": "Chu afirma que os resultados mostram potencial, mas o sistema ainda não consegue diagnosticar todos os tipos de linfoma."
+              }
+            ],
+            [
+              {
+                "en": "One use is helping pathologists, who are specialists, see cells that are hard to judge by eye.",
+                "pt": "Um dos usos é auxiliar patologistas, que são especialistas, a visualizar células que são difíceis de julgar a olho nu."
+              },
+              {
+                "en": "An AI system could analyze thousands of cells to provide more information for the specialist's assessment.",
+                "pt": "Um sistema de IA poderia analisar milhares de células para fornecer mais informações para a avaliação do especialista."
+              },
+              {
+                "en": "Chu hopes this tool will reduce burnout for pathologists so they can focus on complex cases.",
+                "pt": "Chu espera que essa ferramenta reduza o esgotamento dos patologistas para que eles possam se concentrar em casos complexos."
+              },
+              {
+                "en": "The approach needs more testing with different diseases and samples from many institutions before everyday use.",
+                "pt": "A abordagem precisa de mais testes com diferentes doenças e amostras de diversas instituições antes de ser usada no dia a dia."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "lymphoma",
+              "pt": "linfoma",
+              "example": "The doctor is checking the patient for lymphoma."
+            },
+            {
+              "word": "lymph nodes",
+              "pt": "linfonodos",
+              "example": "The lymph nodes can swell during an infection."
+            },
+            {
+              "word": "white blood cells",
+              "pt": "glóbulos brancos",
+              "example": "White blood cells help fight diseases."
+            },
+            {
+              "word": "microscope slides",
+              "pt": "lâminas de microscópio",
+              "example": "The scientist put the sample on microscope slides."
+            },
+            {
+              "word": "assessment",
+              "pt": "avaliação",
+              "example": "The teacher gave a quick assessment of the students."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What are researchers studying using artificial intelligence?",
+              "options": [
+                "How to use smartphones in labs",
+                "How to treat cancer in humans",
+                "How to identify lymphoma in dogs"
+              ],
+              "answer": 2,
+              "explanation_pt": "Os pesquisadores estudam como a IA pode ajudar a identificar o linfoma em cães."
+            },
+            {
+              "question": "How did the AI system identify the cancer in the test samples?",
+              "options": [
+                "By looking at dog behavior",
+                "By checking heart rates",
+                "By calculating white blood cell proportions"
+              ],
+              "answer": 2,
+              "explanation_pt": "O sistema identificou o linfoma calculando as proporções de glóbulos brancos."
+            },
+            {
+              "question": "What tool did the team use to take photos of the samples?",
+              "options": [
+                "Two tablets",
+                "Two smartphones",
+                "Two cameras"
+              ],
+              "answer": 1,
+              "explanation_pt": "A equipe utilizou dois smartphones para tirar as fotos."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nasa-applauds-president-trump-signing-bipartisan-2026",
+      "category": "Science",
+      "source": {
+        "name": "NASA",
+        "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+        "url": "https://www.nasa.gov/news-release/nasa",
+        "author": "Jennifer M. Dooren",
+        "published": "2027-01-01",
+        "license": "domínio público",
+        "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "Trump signs a new law for NASA",
+          "title_pt": "Trump assina nova lei para a NASA",
+          "paragraphs": [
+            [
+              {
+                "en": "Trump signed a new law on December 30.",
+                "pt": "Trump assinou uma nova lei em 30 de dezembro."
+              },
+              {
+                "en": "The law gives NASA money for 2027.",
+                "pt": "A lei destina recursos para a NASA em 2027."
+              },
+              {
+                "en": "The law helps US space science.",
+                "pt": "A lei auxilia a ciência espacial dos EUA."
+              },
+              {
+                "en": "It helps astronauts go to the Moon.",
+                "pt": "Ela ajuda astronautas a irem para a Lua."
+              }
+            ],
+            [
+              {
+                "en": "NASA plans a mission to build a Moon Base.",
+                "pt": "A NASA planeja uma missão para construir uma base lunar."
+              },
+              {
+                "en": "Companies will send science to the Moon.",
+                "pt": "Empresas enviarão ciência para a Lua."
+              },
+              {
+                "en": "NASA has commercial programs near Earth.",
+                "pt": "A NASA possui programas comerciais próximos à Terra."
+              },
+              {
+                "en": "Research moves to new platforms.",
+                "pt": "Pesquisas serão transferidas para novas plataformas."
+              }
+            ],
+            [
+              {
+                "en": "The US will use the Space Station until 2032.",
+                "pt": "Os EUA utilizarão a Estação Espacial até 2032."
+              },
+              {
+                "en": "NASA can change to commercial space stations.",
+                "pt": "A NASA poderá migrar para estações espaciais comerciais."
+              },
+              {
+                "en": "NASA works on nuclear power for space.",
+                "pt": "A NASA trabalha com energia nuclear para o espaço."
+              },
+              {
+                "en": "This follows the President's policy.",
+                "pt": "Isso segue a política do Presidente."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "signed",
+              "pt": "assinou",
+              "example": "The teacher signed the paper."
+            },
+            {
+              "word": "gives",
+              "pt": "destina",
+              "example": "The bank gives money to people."
+            },
+            {
+              "word": "helps",
+              "pt": "auxilia",
+              "example": "Music helps me relax."
+            },
+            {
+              "word": "build",
+              "pt": "construir",
+              "example": "They want to build a house."
+            },
+            {
+              "word": "near",
+              "pt": "próximos à",
+              "example": "My school is near my house."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When did Trump sign the new law?",
+              "options": [
+                "December 31",
+                "December 30",
+                "December 20"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que ele assinou a lei em 30 de dezembro."
+            },
+            {
+              "question": "What does NASA plan to build on the Moon?",
+              "options": [
+                "A Moon Hotel",
+                "A Moon Base",
+                "A Moon Park"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que a NASA planeja construir uma base lunar."
+            },
+            {
+              "question": "Until when will the US use the Space Station?",
+              "options": [
+                "2030",
+                "2027",
+                "2032"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que os EUA usarão a estação até 2032."
+            }
+          ]
+        },
+        "A2": {
+          "title": "Trump signs a new law for NASA",
+          "title_pt": "Trump assina nova lei para a NASA",
+          "paragraphs": [
+            [
+              {
+                "en": "President Trump signed a new law on December 30.",
+                "pt": "O presidente Trump assinou uma nova lei em 30 de dezembro."
+              },
+              {
+                "en": "This law gives NASA money for the 2027 fiscal year.",
+                "pt": "Esta lei destina recursos à NASA para o ano fiscal de 2027."
+              },
+              {
+                "en": "The law helps the US lead in space science and flight.",
+                "pt": "A lei ajuda os EUA a liderarem em ciência espacial e aviação."
+              },
+              {
+                "en": "It helps send astronauts to the Moon and build a base.",
+                "pt": "Ela auxilia no envio de astronautas à Lua e na construção de uma base."
+              }
+            ],
+            [
+              {
+                "en": "NASA plans to launch Moon Base-1 to build a long-term presence on the Moon.",
+                "pt": "A NASA planeja lançar a Moon Base-1 para estabelecer uma presença de longo prazo na Lua."
+              },
+              {
+                "en": "The law supported buying science and technology demonstrations for the Moon.",
+                "pt": "A lei apoiou a compra de demonstrações de ciência e tecnologia para a Lua."
+              },
+              {
+                "en": "The law supports NASA's commercial program near Earth.",
+                "pt": "A lei apoia o programa comercial da NASA em órbita terrestre próxima."
+              },
+              {
+                "en": "It moves research from the Space Station to new platforms.",
+                "pt": "Ela transfere pesquisas da Estação Espacial para novas plataformas."
+              }
+            ],
+            [
+              {
+                "en": "The US will use the Space Station until 2032.",
+                "pt": "Os EUA utilizarão a Estação Espacial até 2032."
+              },
+              {
+                "en": "But NASA can change to commercial space stations.",
+                "pt": "Mas a NASA poderá mudar para estações espaciais comerciais."
+              },
+              {
+                "en": "The law helps NASA develop nuclear power for space.",
+                "pt": "A lei ajuda a NASA a desenvolver energia nuclear para o espaço."
+              },
+              {
+                "en": "This work follows the President's space policy.",
+                "pt": "Este trabalho segue a política espacial do presidente."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "signed",
+              "pt": "assinou",
+              "example": "The manager signed the contract today."
+            },
+            {
+              "word": "flight",
+              "pt": "aviação",
+              "example": "The pilot is training for long flight."
+            },
+            {
+              "word": "near",
+              "pt": "próxima",
+              "example": "My house is near the park."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When did President Trump sign the new law?",
+              "options": [
+                "December 20",
+                "December 10",
+                "December 30"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o presidente assinou a lei em 30 de dezembro."
+            },
+            {
+              "question": "What is the goal of Moon Base-1?",
+              "options": [
+                "A new planet",
+                "A short trip",
+                "A long-term presence"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que a base planeja estabelecer uma presença de longo prazo na Lua."
+            },
+            {
+              "question": "Until when will the US use the Space Station?",
+              "options": [
+                "2030",
+                "2032",
+                "2027"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que os EUA usarão a Estação Espacial até 2032."
+            }
+          ]
+        },
+        "B1": {
+          "title": "Trump signs new law for NASA funding",
+          "title_pt": "Trump assina nova lei para financiamento da NASA",
+          "paragraphs": [
+            [
+              {
+                "en": "President Trump signed a new law for NASA on December 30.",
+                "pt": "O presidente Trump assinou uma nova lei para a NASA em 30 de dezembro."
+              },
+              {
+                "en": "This law gives NASA money and direction for the 2027 fiscal year, which is the financial year.",
+                "pt": "Esta lei destina recursos e diretrizes para a NASA para o ano fiscal de 2027."
+              },
+              {
+                "en": "The law helps the United States lead in space science and aeronautics, which is the study of flight.",
+                "pt": "A lei ajuda os Estados Unidos a liderarem em ciência espacial e aeronáutica, que é o estudo do voo."
+              },
+              {
+                "en": "It supports the goal of sending astronauts back to the Moon and building a base there.",
+                "pt": "Ela apoia o objetivo de enviar astronautas de volta à Lua e construir uma base lá."
+              }
+            ],
+            [
+              {
+                "en": "NASA plans to launch Moon Base-1 to start building a long-lasting American presence on the Moon.",
+                "pt": "A NASA planeja lançar a Moon Base-1 para começar a construir uma presença americana duradoura na Lua."
+              },
+              {
+                "en": "The law supports the CLPS program, which buys science deliveries from private companies to the Moon.",
+                "pt": "A lei apoia o programa CLPS, que compra entregas científicas de empresas privadas para a Lua."
+              },
+              {
+                "en": "The law also supports NASA's program for commercial activities in low Earth orbit.",
+                "pt": "A lei também apoia o programa da NASA para atividades comerciais em órbita terrestre baixa."
+              },
+              {
+                "en": "It helps move research from the International Space Station to new commercial platforms.",
+                "pt": "Ela ajuda a transferir pesquisas da Estação Espacial Internacional para novas plataformas comerciais."
+              }
+            ],
+            [
+              {
+                "en": "The law allows the United States to use the International Space Station until 2032.",
+                "pt": "A lei permite que os Estados Unidos utilizem a Estação Espacial Internacional até 2032."
+              },
+              {
+                "en": "But NASA can still change to using commercial space stations in the future.",
+                "pt": "Mas a NASA ainda poderá mudar para o uso de estações espaciais comerciais no futuro."
+              },
+              {
+                "en": "The law also helps NASA develop nuclear power and propulsion, which is moving things with engines.",
+                "pt": "A lei também ajuda a NASA a desenvolver energia nuclear e propulsão, que é o deslocamento de objetos por meio de motores."
+              },
+              {
+                "en": "This work follows the National Space Policy of the President.",
+                "pt": "Este trabalho segue a Política Espacial Nacional do Presidente."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "fiscal year",
+              "pt": "ano fiscal",
+              "example": "Our budget changes every fiscal year."
+            },
+            {
+              "word": "aeronautics",
+              "pt": "aeronáutica",
+              "example": "He studies aeronautics to design planes."
+            },
+            {
+              "word": "deliveries",
+              "pt": "entregas",
+              "example": "The driver makes many deliveries every day."
+            }
+          ],
+          "questions": [
+            {
+              "question": "When did President Trump sign the new law?",
+              "options": [
+                "December 27",
+                "December 31",
+                "December 30"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o presidente assinou a lei em 30 de dezembro."
+            },
+            {
+              "question": "What is the goal of sending astronauts back to the Moon?",
+              "options": [
+                "Building a base",
+                "Finding water",
+                "Studying rocks"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que o objetivo é construir uma base na Lua."
+            },
+            {
+              "question": "Until when can the United States use the International Space Station?",
+              "options": [
+                "2027",
+                "2030",
+                "2032"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que os EUA podem usar a estação até 2032."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

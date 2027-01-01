@@ -1,6 +1,32 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "articles": [
+        {
+          "id": "preserving-the-past-shaping-the-future-narendra-raj-prasais",
+          "category": "Culture",
+          "title": "The life of Nepali writer Narendra Raj Prasai",
+          "source": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        },
+        {
+          "id": "can-ai-spot-cancer-in-dogs",
+          "category": "Science",
+          "title": "AI shows promise in finding lymphoma in dogs",
+          "source": "Futurity",
+          "url": "https://www.futurity.org/ai-lymphoma-dogs-3357122"
+        },
+        {
+          "id": "nasa-applauds-president-trump-signing-bipartisan-2026",
+          "category": "Science",
+          "title": "Trump signs a new law for NASA",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "articles": [
         {
