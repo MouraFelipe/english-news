@@ -1,6 +1,32 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "articles": [
+        {
+          "id": "piecing-taiwan-into-the-world-one-puzzle-at-a-time",
+          "category": "Society",
+          "title": "Hsiao-Wen Lo uses puzzles to show Taiwan to the world",
+          "source": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time"
+        },
+        {
+          "id": "a-sensor-in-your-mouth-could-let-you-talk-to-ai",
+          "category": "Technology",
+          "title": "A small sensor could let you talk to AI",
+          "source": "Futurity",
+          "url": "https://www.futurity.org/tooth-implant-talk-to-ai-3357202"
+        },
+        {
+          "id": "2027-and-still-counting",
+          "category": "Science",
+          "title": "NASA shows shapes that look like numbers",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "articles": [
         {

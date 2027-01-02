@@ -1,0 +1,1111 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "id": "piecing-taiwan-into-the-world-one-puzzle-at-a-time",
+      "category": "Society",
+      "source": {
+        "name": "Global Voices",
+        "title": "Piecing Taiwan into the world, one puzzle at a time",
+        "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time",
+        "author": "Yanne C.",
+        "published": "2026-12-30",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "Hsiao-Wen Lo uses puzzles to show Taiwan",
+          "title_pt": "Hsiao-Wen Lo usa quebra-cabeças para mostrar Taiwan",
+          "paragraphs": [
+            [
+              {
+                "en": "Hsiao-Wen Lo is a psychologist. She uses puzzles to show Taiwan.",
+                "pt": "Hsiao-Wen Lo é psicóloga. Ela usa quebra-cabeças para mostrar Taiwan."
+              },
+              {
+                "en": "She was born in Taiwan. She lives in the USA.",
+                "pt": "Ela nasceu em Taiwan. Ela mora nos EUA."
+              },
+              {
+                "en": "Her project brings puzzles to homes and libraries.",
+                "pt": "Seu projeto leva quebra-cabeças para casas e bibliotecas."
+              },
+              {
+                "en": "She was worried about China's actions toward Taiwan.",
+                "pt": "Ela estava preocupada com as ações da China em relação a Taiwan."
+              }
+            ],
+            [
+              {
+                "en": "China says Taiwan is part of China.",
+                "pt": "A China diz que Taiwan faz parte da China."
+              },
+              {
+                "en": "She says Taiwan belongs to Taiwanese people.",
+                "pt": "Ela diz que Taiwan pertence ao povo taiwanês."
+              },
+              {
+                "en": "Puzzles are easy to use together.",
+                "pt": "Quebra-cabeças são fáceis de usar em conjunto."
+              },
+              {
+                "en": "She wanted people to see Taiwan through puzzles.",
+                "pt": "Ela queria que as pessoas vissem Taiwan por meio de quebra-cabeças."
+              }
+            ],
+            [
+              {
+                "en": "She found an artist. They worked together.",
+                "pt": "Ela encontrou um artista. Eles trabalharam juntos."
+              },
+              {
+                "en": "She learned to make, pay for, and send the puzzles.",
+                "pt": "Ela aprendeu a fabricar, custear e distribuir os quebra-cabeças."
+              },
+              {
+                "en": "She hopes people learn about Taiwan.",
+                "pt": "Ela espera que as pessoas aprendam sobre Taiwan."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "puzzles",
+              "pt": "quebra-cabeças",
+              "example": "Children love playing with puzzles."
+            },
+            {
+              "word": "worried",
+              "pt": "preocupada",
+              "example": "She is worried about the exam."
+            },
+            {
+              "word": "actions",
+              "pt": "ações",
+              "example": "His actions are very good."
+            },
+            {
+              "word": "belongs",
+              "pt": "pertence",
+              "example": "This book belongs to me."
+            },
+            {
+              "word": "together",
+              "pt": "em conjunto",
+              "example": "We study together every day."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What is Hsiao-Wen Lo's job?",
+              "options": [
+                "A doctor",
+                "A psychologist",
+                "A teacher"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que ela é psicóloga."
+            },
+            {
+              "question": "Where does she live?",
+              "options": [
+                "In China",
+                "In the USA",
+                "In Taiwan"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que ela mora nos EUA."
+            },
+            {
+              "question": "Why was she worried?",
+              "options": [
+                "China's actions",
+                "The artist",
+                "The puzzles"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que ela estava preocupada com as ações da China."
+            }
+          ]
+        },
+        "A2": {
+          "title": "Hsiao-Wen Lo uses puzzles to show Taiwan to the world",
+          "title_pt": "Hsiao-Wen Lo usa quebra-cabeças para mostrar Taiwan ao mundo",
+          "paragraphs": [
+            [
+              {
+                "en": "Hsiao-Wen Lo is a psychologist. She uses puzzles to show Taiwan to the world.",
+                "pt": "Hsiao-Wen Lo é psicóloga. Ela usa quebra-cabeças para mostrar Taiwan ao mundo."
+              },
+              {
+                "en": "She was born in Taiwan. Now she lives in the USA.",
+                "pt": "Ela nasceu em Taiwan. Agora ela mora nos EUA."
+              },
+              {
+                "en": "Her project brings Taiwan puzzles to homes and libraries in North America.",
+                "pt": "Seu projeto leva quebra-cabeças de Taiwan para casas e bibliotecas na América do Norte."
+              },
+              {
+                "en": "She was worried about China's aggression toward Taiwan.",
+                "pt": "Ela estava preocupada com a agressão da China contra Taiwan."
+              }
+            ],
+            [
+              {
+                "en": "She says China says Taiwan is part of China.",
+                "pt": "Ela diz que a China afirma que Taiwan faz parte da China."
+              },
+              {
+                "en": "She wanted to show that Taiwan belongs to the Taiwanese people.",
+                "pt": "Ela queria mostrar que Taiwan pertence ao povo taiwanês."
+              },
+              {
+                "en": "Puzzles are easy for people to use together.",
+                "pt": "Quebra-cabeças são fáceis de serem usados em conjunto."
+              },
+              {
+                "en": "She wanted people to find her puzzles in American homes and libraries.",
+                "pt": "Ela queria que as pessoas encontrassem seus quebra-cabeças em casas e bibliotecas americanas."
+              }
+            ],
+            [
+              {
+                "en": "She contacted 18 companies and some artists, but many did not answer.",
+                "pt": "Ela contatou 18 empresas e alguns artistas, mas muitos não responderam."
+              },
+              {
+                "en": "She found a Taiwanese artist. They worked together on the project.",
+                "pt": "Ela encontrou um artista taiwanês. Eles trabalharam juntos no projeto."
+              },
+              {
+                "en": "She was not a manufacturer, so she learned how to make, fund, and sell puzzles.",
+                "pt": "Ela não era fabricante, então aprendeu como produzir, financiar e vender quebra-cabeças."
+              },
+              {
+                "en": "She hopes people will learn about Taiwan and why it is important.",
+                "pt": "Ela espera que as pessoas aprendam sobre Taiwan e por que ele é importante."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "puzzles",
+              "pt": "quebra-cabeças",
+              "example": "Children love to play with puzzles."
+            },
+            {
+              "word": "belongs",
+              "pt": "pertence",
+              "example": "This book belongs to the teacher."
+            },
+            {
+              "word": "together",
+              "pt": "em conjunto",
+              "example": "We can study together."
+            },
+            {
+              "word": "contacted",
+              "pt": "contatou",
+              "example": "She contacted her doctor yesterday."
+            },
+            {
+              "word": "manufacturer",
+              "pt": "fabricante",
+              "example": "The manufacturer makes many cars."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What is Hsiao-Wen Lo's profession?",
+              "options": [
+                "A doctor",
+                "A psychologist",
+                "A teacher"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que ela é psicóloga."
+            },
+            {
+              "question": "Where does she want her puzzles to be found?",
+              "options": [
+                "In Asia",
+                "In Europe",
+                "In North America"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que ela quer levar os quebra-cabeças para a América do Norte."
+            },
+            {
+              "question": "Why did she start this project?",
+              "options": [
+                "To learn English",
+                "To show Taiwan belongs to its people",
+                "To make money"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que ela queria mostrar que Taiwan pertence ao povo taiwanês."
+            }
+          ]
+        },
+        "B1": {
+          "title": "Hsiao-Wen Lo uses puzzles to show Taiwan to the world",
+          "title_pt": "Hsiao-Wen Lo usa quebra-cabeças para mostrar Taiwan ao mundo",
+          "paragraphs": [
+            [
+              {
+                "en": "Hsiao-Wen Lo is a psychologist who uses jigsaw puzzles to introduce Taiwan to the world.",
+                "pt": "Hsiao-Wen Lo é uma psicóloga que utiliza quebra-cabeças para apresentar Taiwan ao mundo."
+              },
+              {
+                "en": "She is a psychologist from Taiwan who lives in the United States.",
+                "pt": "Ela é uma psicóloga de Taiwan que vive nos Estados Unidos."
+              },
+              {
+                "en": "Her project, Piecing Taiwan into the World, brings Taiwan-themed puzzles to homes and libraries in North America.",
+                "pt": "Seu projeto, 'Piecing Taiwan into the World', leva quebra-cabeças com temática de Taiwan para casas e bibliotecas na América do Norte."
+              },
+              {
+                "en": "She became worried about China's aggression, which means using force, toward her homeland, Taiwan.",
+                "pt": "Ela ficou preocupada com a agressão da China, que significa o uso da força, contra sua terra natal, Taiwan."
+              }
+            ],
+            [
+              {
+                "en": "She realized that China uses the claim that Taiwan is part of China as a strategy.",
+                "pt": "Ela percebeu que a China utiliza a reivindicação de que Taiwan faz parte da China como uma estratégia."
+              },
+              {
+                "en": "She wanted to counter this false narrative, or story, to show that Taiwan belongs to Taiwanese people.",
+                "pt": "Ela quis combater essa narrativa falsa, ou história, para mostrar que Taiwan pertence ao povo taiwanês."
+              },
+              {
+                "en": "She chose puzzles because they are familiar and easy for people to use together.",
+                "pt": "Ela escolheu quebra-cabeças porque são familiares e fáceis de as pessoas usarem juntas."
+              },
+              {
+                "en": "She imagined her Taiwan-themed puzzles being found in American homes and public libraries.",
+                "pt": "Ela imaginou seus quebra-cabeças com temática de Taiwan sendo encontrados em casas e bibliotecas públicas americanas."
+              }
+            ],
+            [
+              {
+                "en": "She contacted 18 puzzle companies and some artists, but they did not answer or they said no.",
+                "pt": "Ela contatou 18 empresas de quebra-cabeças e alguns artistas, mas eles não responderam ou disseram não."
+              },
+              {
+                "en": "Finally, she found a Taiwanese artist who was excited about the project to work with.",
+                "pt": "Finalmente, ela encontrou um artista taiwanês entusiasmado com o projeto para trabalhar em parceria."
+              },
+              {
+                "en": "Since she is a psychologist and not a manufacturer, she had to learn how to produce, fund, and distribute puzzles.",
+                "pt": "Como ela é psicóloga e não fabricante, teve que aprender como produzir, financiar e distribuir quebra-cabeças."
+              },
+              {
+                "en": "She hopes that more people around the world will learn about Taiwan and its importance.",
+                "pt": "Ela espera que mais pessoas ao redor do mundo conheçam Taiwan e sua importância."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "jigsaw puzzles",
+              "pt": "quebra-cabeças",
+              "example": "Children love playing with jigsaw puzzles."
+            },
+            {
+              "word": "claim",
+              "pt": "reivindicação",
+              "example": "The company made a claim about its product."
+            },
+            {
+              "word": "counter",
+              "pt": "combater",
+              "example": "He tried to counter the argument."
+            },
+            {
+              "word": "manufacturer",
+              "pt": "fabricante",
+              "example": "The manufacturer produces many different cars."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What does Hsiao-Wen Lo use to introduce Taiwan to the world?",
+              "options": [
+                "paintings",
+                "books",
+                "jigsaw puzzles"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que ela usa quebra-cabeças para apresentar Taiwan ao mundo."
+            },
+            {
+              "question": "Why did she start this project?",
+              "options": [
+                "to make money",
+                "to find a job",
+                "to counter a false narrative"
+              ],
+              "answer": 2,
+              "explanation_pt": "Ela queria combater a narrativa falsa de que Taiwan faz parte da China."
+            },
+            {
+              "question": "How many puzzle companies did she contact?",
+              "options": [
+                "18",
+                "20",
+                "10"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto afirma que ela contatou 18 empresas de quebra-cabeças."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "a-sensor-in-your-mouth-could-let-you-talk-to-ai",
+      "category": "Technology",
+      "source": {
+        "name": "Futurity",
+        "title": "A sensor in your mouth could let you talk to AI",
+        "url": "https://www.futurity.org/tooth-implant-talk-to-ai-3357202",
+        "author": "ETH Zurich",
+        "published": "2026-12-30",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "A sensor in your mouth could let you talk to AI",
+          "title_pt": "Um sensor na boca pode permitir que você fale com a IA",
+          "paragraphs": [
+            [
+              {
+                "en": "A sensor helps people talk to AI.",
+                "pt": "Um sensor ajuda as pessoas a falarem com a IA."
+              },
+              {
+                "en": "Christian Holz and his team made it.",
+                "pt": "Christian Holz e sua equipe o desenvolveram."
+              },
+              {
+                "en": "It is a small brace in the mouth.",
+                "pt": "É um pequeno aparelho ortodôntico na boca."
+              },
+              {
+                "en": "It has a sensor and a battery.",
+                "pt": "Ele possui um sensor e uma bateria."
+              }
+            ],
+            [
+              {
+                "en": "The user moves their tongue silently.",
+                "pt": "O usuário move a língua silenciosamente."
+              },
+              {
+                "en": "The sensor sends data to a phone.",
+                "pt": "O sensor envia dados para um celular."
+              },
+              {
+                "en": "Background noise does not change the results much.",
+                "pt": "O ruído de fundo não altera muito os resultados."
+              }
+            ],
+            [
+              {
+                "en": "People can talk to AI while moving.",
+                "pt": "As pessoas podem falar com a IA enquanto se movimentam."
+              },
+              {
+                "en": "Users hear answers in earphones.",
+                "pt": "Os usuários ouvem as respostas por fones de ouvido."
+              },
+              {
+                "en": "The team wants to make it better.",
+                "pt": "A equipe quer aprimorá-lo."
+              },
+              {
+                "en": "They work to make it good for daily life.",
+                "pt": "Eles trabalham para torná-lo adequado para o uso cotidiano."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "brace",
+              "pt": "aparelho ortodôntico",
+              "example": "The dentist puts a brace on my teeth."
+            },
+            {
+              "word": "tongue",
+              "pt": "língua",
+              "example": "I use my tongue to taste food."
+            },
+            {
+              "word": "silently",
+              "pt": "silenciosamente",
+              "example": "She walks silently in the hall."
+            },
+            {
+              "word": "noise",
+              "pt": "ruído",
+              "example": "There is a loud noise outside."
+            },
+            {
+              "word": "earphones",
+              "pt": "fones de ouvido",
+              "example": "I listen to music with earphones."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What helps people talk to AI?",
+              "options": [
+                "A phone",
+                "A battery",
+                "A sensor"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que um sensor ajuda as pessoas a falarem com a IA."
+            },
+            {
+              "question": "Where is the sensor located?",
+              "options": [
+                "In the hand",
+                "In the ear",
+                "In the mouth"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o sensor é um pequeno aparelho na boca."
+            },
+            {
+              "question": "How does the user communicate?",
+              "options": [
+                "Writing words",
+                "Speaking loudly",
+                "Moving the tongue"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o usuário move a língua silenciosamente."
+            }
+          ]
+        },
+        "A2": {
+          "title": "A small sensor could let you talk to AI",
+          "title_pt": "Um pequeno sensor pode permitir que você fale com a IA",
+          "paragraphs": [
+            [
+              {
+                "en": "Researchers say a small sensor on a tooth helps people talk to AI.",
+                "pt": "Pesquisadores afirmam que um pequeno sensor em um dente ajuda as pessoas a falarem com a IA."
+              },
+              {
+                "en": "Christian Holz and his team at ETH Zurich made InvisiSpeech.",
+                "pt": "Christian Holz e sua equipe na ETH Zurich criaram o InvisiSpeech."
+              },
+              {
+                "en": "The device is a small brace that stays hidden in the mouth.",
+                "pt": "O dispositivo é um pequeno aparelho que permanece escondido na boca."
+              },
+              {
+                "en": "The device has a sensor, a battery, and electronics to send data.",
+                "pt": "O dispositivo possui um sensor, uma bateria e componentes eletrônicos para enviar dados."
+              }
+            ],
+            [
+              {
+                "en": "The user moves their tongue but does not make a sound.",
+                "pt": "O usuário move a língua, mas não emite nenhum som."
+              },
+              {
+                "en": "The sensor sends data to a phone to decode the speech.",
+                "pt": "O sensor envia dados para um celular para decodificar a fala."
+              },
+              {
+                "en": "In a study, the system understood 90% of the commands.",
+                "pt": "Em um estudo, o sistema compreendeu 90% dos comandos."
+              },
+              {
+                "en": "The system works well even with loud background noise.",
+                "pt": "O sistema funciona bem mesmo com ruído de fundo alto."
+              }
+            ],
+            [
+              {
+                "en": "The researchers want to make conversations with AI possible while moving.",
+                "pt": "Os pesquisadores querem possibilitar conversas com a IA enquanto as pessoas se movimentam."
+              },
+              {
+                "en": "Users speak silently and hear answers in earphones.",
+                "pt": "Os usuários falam silenciosamente e ouvem as respostas por fones de ouvido."
+              },
+              {
+                "en": "The team wants to make it work for long sentences.",
+                "pt": "A equipe quer fazer com que ele funcione para frases longas."
+              },
+              {
+                "en": "The researchers are working to make it ready for daily use.",
+                "pt": "Os pesquisadores estão trabalhando para torná-lo pronto para o uso diário."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "brace",
+              "pt": "aparelho",
+              "example": "The dentist puts a brace on the teeth."
+            },
+            {
+              "word": "stays",
+              "pt": "permanece",
+              "example": "The cat stays in the house."
+            },
+            {
+              "word": "decode",
+              "pt": "decodificar",
+              "example": "We need to decode the secret message."
+            },
+            {
+              "word": "speech",
+              "pt": "fala",
+              "example": "The teacher has great speech."
+            },
+            {
+              "word": "noise",
+              "pt": "ruído",
+              "example": "There is too much noise in the street."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What is InvisiSpeech?",
+              "options": [
+                "A big phone",
+                "A new computer",
+                "A small sensor"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que o InvisiSpeech é um pequeno sensor."
+            },
+            {
+              "question": "How does the device work?",
+              "options": [
+                "The user shouts loud",
+                "The user moves their tongue",
+                "The user sings songs"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto explica que o usuário move a língua sem fazer som."
+            },
+            {
+              "question": "How much of the commands did the system understand?",
+              "options": [
+                "80%",
+                "50%",
+                "90%"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto afirma que o sistema entendeu 90% dos comandos."
+            }
+          ]
+        },
+        "B1": {
+          "title": "A new sensor lets you talk to AI silently",
+          "title_pt": "Um novo sensor permite que você converse com a IA silenciosamente",
+          "paragraphs": [
+            [
+              {
+                "en": "Researchers say a small sensor on a tooth can let people talk to AI silently.",
+                "pt": "Pesquisadores afirmam que um pequeno sensor em um dente pode permitir que as pessoas falem com a IA silenciosamente."
+              },
+              {
+                "en": "Christian Holz and his team at ETH Zurich developed this technology called InvisiSpeech.",
+                "pt": "Christian Holz e sua equipe na ETH Zurich desenvolveram essa tecnologia chamada InvisiSpeech."
+              },
+              {
+                "en": "The device is like a small dental brace that stays hidden inside the mouth.",
+                "pt": "O dispositivo é como um pequeno aparelho ortodôntico que permanece escondido dentro da boca."
+              },
+              {
+                "en": "This small device contains a sensor, a battery, and electronics to send data without wires.",
+                "pt": "Este pequeno dispositivo contém um sensor, uma bateria e componentes eletrônicos para enviar dados sem fios."
+              }
+            ],
+            [
+              {
+                "en": "The user moves their tongue to form words without making any sound or moving their lips.",
+                "pt": "O usuário move a língua para formar palavras sem emitir qualquer som ou mover os lábios."
+              },
+              {
+                "en": "The sensor sends data to a smartphone, where an AI model decodes the silent speech.",
+                "pt": "O sensor envia dados para um smartphone, onde um modelo de IA decodifica a fala silenciosa."
+              },
+              {
+                "en": "In a study with 15 people, the system correctly understood about 90% of the commands.",
+                "pt": "Em um estudo com 15 pessoas, o sistema compreendeu corretamente cerca de 90% dos comandos."
+              },
+              {
+                "en": "The researchers say this system works well even when there is a lot of background noise.",
+                "pt": "Os pesquisadores afirmam que o sistema funciona bem mesmo quando há muito ruído de fundo."
+              }
+            ],
+            [
+              {
+                "en": "The researchers want to make natural conversations with AI possible while people are moving.",
+                "pt": "Os pesquisadores querem tornar possíveis conversas naturais com a IA enquanto as pessoas se movimentam."
+              },
+              {
+                "en": "Users can speak silently with their tongue and hear the AI answers through earphones.",
+                "pt": "Os usuários podem falar silenciosamente com a língua e ouvir as respostas da IA através de fones de ouvido."
+              },
+              {
+                "en": "The team needs to make the device work for longer sentences and fast movement.",
+                "pt": "A equipe precisa fazer o dispositivo funcionar para frases mais longas e movimentos rápidos."
+              },
+              {
+                "en": "The researchers are working to make InvisiSpeech ready for everyday use.",
+                "pt": "Os pesquisadores estão trabalhando para deixar o InvisiSpeech pronto para o uso cotidiano."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "brace",
+              "pt": "aparelho ortodôntico",
+              "example": "She wears a metal brace on her teeth."
+            },
+            {
+              "word": "tongue",
+              "pt": "língua",
+              "example": "Use your tongue to taste the food."
+            },
+            {
+              "word": "decodes",
+              "pt": "decodifica",
+              "example": "The computer decodes the secret message."
+            },
+            {
+              "word": "background noise",
+              "pt": "ruído de fundo",
+              "example": "I cannot hear you because of the background noise."
+            },
+            {
+              "word": "earphones",
+              "pt": "fones de ouvido",
+              "example": "He is listening to music with earphones."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What is the name of the new technology?",
+              "options": [
+                "SmartSpeech",
+                "SilentTalk",
+                "InvisiSpeech"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que a tecnologia se chama InvisiSpeech."
+            },
+            {
+              "question": "How does the user form words?",
+              "options": [
+                "By moving their lips",
+                "By moving their tongue",
+                "By making sounds"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto explica que o usuário move a língua para formar as palavras."
+            },
+            {
+              "question": "How many people participated in the study?",
+              "options": [
+                "15 people",
+                "20 people",
+                "10 people"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto menciona que o estudo foi feito com 15 pessoas."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2027-and-still-counting",
+      "category": "Science",
+      "source": {
+        "name": "NASA",
+        "title": "2027 and Still Counting",
+        "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+        "author": "",
+        "published": "2027-01-01",
+        "license": "domínio público",
+        "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "adapted_by": "Gemma 4 26B",
+      "levels": {
+        "A1": {
+          "title": "NASA shows shapes like numbers",
+          "title_pt": "NASA mostra formas que lembram números",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA showed natural events like numbers.",
+                "pt": "A NASA mostrou fenômenos naturais que se assemelham a números."
+              },
+              {
+                "en": "In December 2026, two cyclones looked like a two.",
+                "pt": "Em dezembro de 2026, dois ciclones pareciam o número dois."
+              },
+              {
+                "en": "In March 2026, a place in Africa looked like a zero.",
+                "pt": "Em março de 2026, um local na África parecia um zero."
+              },
+              {
+                "en": "In February 2020, dirt in the lake looked like a two.",
+                "pt": "Em fevereiro de 2020, sedimentos no lago pareciam um dois."
+              }
+            ],
+            [
+              {
+                "en": "In October 2008, snow looked like a seven.",
+                "pt": "Em outubro de 2008, a neve parecia um sete."
+              },
+              {
+                "en": "The photos show the number 2027.",
+                "pt": "As fotos formam o número 2027."
+              },
+              {
+                "en": "On May 4, Aqua will be 25 years old.",
+                "pt": "Em 4 de maio, o Aqua completará 25 anos."
+              },
+              {
+                "en": "On July 23, Landsat 1 will be 55 years old.",
+                "pt": "Em 23 de julho, o Landsat 1 completará 55 anos."
+              }
+            ],
+            [
+              {
+                "en": "In September, a treaty is 40.",
+                "pt": "Em setembro, um tratado completará 40 anos."
+              },
+              {
+                "en": "In 2027, it is 30 years since El Niño began.",
+                "pt": "Em 2027, fará 30 anos que o El Niño começou."
+              },
+              {
+                "en": "A strong El Niño is happening now.",
+                "pt": "Um El Niño forte está ocorrendo agora."
+              },
+              {
+                "en": "NASA satellites showed a large ozone hole.",
+                "pt": "Satélites da NASA mostraram um grande buraco na camada de ozônio."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "looked like",
+              "pt": "pareciam",
+              "example": "The clouds looked like animals."
+            },
+            {
+              "word": "dirt",
+              "pt": "sedimentos",
+              "example": "There is dirt on the floor."
+            },
+            {
+              "word": "snow",
+              "pt": "neve",
+              "example": "The snow is very white."
+            },
+            {
+              "word": "treaty",
+              "pt": "tratado",
+              "example": "The leaders signed a new treaty."
+            },
+            {
+              "word": "began",
+              "pt": "começou",
+              "example": "The movie began at eight."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What did the cyclones look like in December 2026?",
+              "options": [
+                "a zero",
+                "a seven",
+                "a two"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que dois ciclones pareciam o número dois."
+            },
+            {
+              "question": "What did the snow look like in October 2008?",
+              "options": [
+                "a two",
+                "a zero",
+                "a seven"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que a neve parecia um sete."
+            },
+            {
+              "question": "How old will Aqua be on May 4?",
+              "options": [
+                "40 years old",
+                "25 years old",
+                "30 years old"
+              ],
+              "answer": 1,
+              "explanation_pt": "O texto diz que o Aqua completará 25 anos."
+            }
+          ]
+        },
+        "A2": {
+          "title": "NASA shows shapes that look like numbers",
+          "title_pt": "NASA mostra formas que se parecem com números",
+          "paragraphs": [
+            [
+              {
+                "en": "A series showed satellite images of natural events shaped like numbers.",
+                "pt": "Uma série exibiu imagens de satélite de fenômenos naturais com formatos de números."
+              },
+              {
+                "en": "In December 2026, two cyclones looked like a two.",
+                "pt": "Em dezembro de 2026, dois ciclones pareciam o número dois."
+              },
+              {
+                "en": "In March 2026, a place in Africa looked like a zero.",
+                "pt": "Em março de 2026, um local na África parecia um zero."
+              },
+              {
+                "en": "In February 2020, dirt in Lake Skadar looked like a two.",
+                "pt": "Em fevereiro de 2020, sedimentos no Lago Skadar pareciam um dois."
+              }
+            ],
+            [
+              {
+                "en": "In October 2008, snow looked like a seven.",
+                "pt": "Em outubro de 2008, a neve parecia um sete."
+              },
+              {
+                "en": "Satellites and astronauts took these photos over many years.",
+                "pt": "Satélites e astronautas tiraram essas fotos ao longo de muitos anos."
+              },
+              {
+                "en": "On May 4, the Aqua satellite will be 25 years old.",
+                "pt": "No dia 4 de maio, o satélite Aqua completará 25 anos."
+              },
+              {
+                "en": "On July 23, Landsat 1 will be 55 years old.",
+                "pt": "No dia 23 de julho, o Landsat 1 completará 55 anos."
+              }
+            ],
+            [
+              {
+                "en": "In September, a treaty called the Montreal Protocol is 40.",
+                "pt": "Em setembro, um tratado chamado Protocolo de Montreal completará 40 anos."
+              },
+              {
+                "en": "In 2027, it will be 30 years since the strong El Niño began.",
+                "pt": "Em 2027, fará 30 anos que o forte El Niño começou."
+              },
+              {
+                "en": "A strong El Niño is happening in 2027.",
+                "pt": "Um forte El Niño está ocorrendo em 2027."
+              },
+              {
+                "en": "NASA satellites showed a large ozone hole.",
+                "pt": "Satélites da NASA mostraram um grande buraco na camada de ozônio."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "dirt",
+              "pt": "sedimentos",
+              "example": "The dirt is at the bottom of the lake."
+            },
+            {
+              "word": "snow",
+              "pt": "neve",
+              "example": "The snow is white and cold."
+            },
+            {
+              "word": "treaty",
+              "pt": "tratado",
+              "example": "The leaders signed a new treaty."
+            },
+            {
+              "word": "strong",
+              "pt": "forte",
+              "example": "He is a strong man."
+            },
+            {
+              "word": "ozone hole",
+              "pt": "buraco na camada de ozônio",
+              "example": "The ozone hole is a big problem."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What did NASA show in a series?",
+              "options": [
+                "star maps",
+                "space photos",
+                "satellite images"
+              ],
+              "answer": 2,
+              "explanation_pt": "A série exibiu imagens de satélite."
+            },
+            {
+              "question": "When did snow look like a seven?",
+              "options": [
+                "In October 2008",
+                "In October 2020",
+                "In October 2026"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto diz que a neve parecia um sete em outubro de 2008."
+            },
+            {
+              "question": "How old will the Aqua satellite be on May 4?",
+              "options": [
+                "20 years old",
+                "30 years old",
+                "25 years old"
+              ],
+              "answer": 2,
+              "explanation_pt": "O satélite Aqua completará 25 anos no dia 4 de maio."
+            }
+          ]
+        },
+        "B1": {
+          "title": "NASA shows natural shapes that look like numbers",
+          "title_pt": "NASA mostra formas naturais que se parecem com números",
+          "paragraphs": [
+            [
+              {
+                "en": "NASA finished a series about natural phenomena, which are events in nature, that look like numbers.",
+                "pt": "A NASA concluiu uma série sobre fenômenos naturais que se assemelham a números."
+              },
+              {
+                "en": "In December 2026, two cyclones in the Indian Ocean moved in a shape like the number two.",
+                "pt": "Em dezembro de 2026, dois ciclones no Oceano Índico se moveram em um formato parecido com o número dois."
+              },
+              {
+                "en": "The Richat Structure in Africa looked like a giant zero in a satellite image from March 2026.",
+                "pt": "A Estrutura de Richat, na África, parecia um zero gigante em uma imagem de satélite de março de 2026."
+              },
+              {
+                "en": "In February 2020, swirls of sediment, which is sand or dirt, in Lake Skadar looked like a two.",
+                "pt": "Em fevereiro de 2020, redemoinhos de sedimentos, compostos por areia ou terra, no Lago Skadar pareciam um dois."
+              }
+            ],
+            [
+              {
+                "en": "In October 2008, snow in the Northeast looked like the number seven.",
+                "pt": "Em outubro de 2008, a neve no Nordeste parecia o número sete."
+              },
+              {
+                "en": "Satellites and astronauts took these images over nearly twenty years; if you line them up, they form 2027.",
+                "pt": "Satélites e astronautas tiraram essas imagens ao longo de quase vinte anos; se você as alinhar, elas formam 2027."
+              },
+              {
+                "en": "On May 4, it will be 25 years since NASA launched the Aqua satellite.",
+                "pt": "Em 4 de maio, fará 25 anos que a NASA lançou o satélite Aqua."
+              },
+              {
+                "en": "On July 23, it will be 55 years since the Landsat 1 satellite launched.",
+                "pt": "Em 23 de julho, fará 55 anos que o satélite Landsat 1 foi lançado."
+              }
+            ],
+            [
+              {
+                "en": "In September, the Montreal Protocol, a treaty to stop using bad chemicals, turns 40.",
+                "pt": "Em setembro, o Protocolo de Montreal, um tratado para interromper o uso de substâncias químicas nocivas, completa 40 anos."
+              },
+              {
+                "en": "It will be 30 years since the strong El Niño event began in 1997.",
+                "pt": "Fará 30 anos que o forte evento El Niño começou, em 1997."
+              },
+              {
+                "en": "A very strong El Niño is still happening as 2027 begins.",
+                "pt": "Um El Niño muito forte ainda estará ocorrendo quando 2027 começar."
+              },
+              {
+                "en": "NASA satellites showed that the ozone hole, a gap in the atmosphere, was very large.",
+                "pt": "Satélites da NASA mostraram que o buraco na camada de ozônio, uma lacuna na atmosfera, estava muito grande."
+              }
+            ]
+          ],
+          "vocabulary": [
+            {
+              "word": "phenomena",
+              "pt": "fenômenos",
+              "example": "Natural phenomena can be beautiful."
+            },
+            {
+              "word": "swirls",
+              "pt": "redemoinhos",
+              "example": "The water has small swirls."
+            },
+            {
+              "word": "treaty",
+              "pt": "tratado",
+              "example": "The countries signed a new treaty."
+            },
+            {
+              "word": "ozone hole",
+              "pt": "buraco na camada de ozônio",
+              "example": "The ozone hole is a problem."
+            },
+            {
+              "word": "gap",
+              "pt": "lacuna",
+              "example": "There is a gap in the fence."
+            }
+          ],
+          "questions": [
+            {
+              "question": "What did two cyclones in the Indian Ocean look like in December 2026?",
+              "options": [
+                "The number zero",
+                "The number seven",
+                "The number two"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que os ciclones se moveram em um formato parecido com o número dois."
+            },
+            {
+              "question": "What did the Richat Structure look like in a satellite image?",
+              "options": [
+                "A giant zero",
+                "A giant two",
+                "A giant one"
+              ],
+              "answer": 0,
+              "explanation_pt": "O texto afirma que a Estrutura de Richat parecia um zero gigante."
+            },
+            {
+              "question": "How many years will it be since NASA launched the Aqua satellite on May 4?",
+              "options": [
+                "20 years",
+                "30 years",
+                "25 years"
+              ],
+              "answer": 2,
+              "explanation_pt": "O texto diz que fará 25 anos que a NASA lançou o satélite Aqua."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
